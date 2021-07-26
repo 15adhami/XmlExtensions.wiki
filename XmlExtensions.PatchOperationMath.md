@@ -2,9 +2,9 @@
 
 This patch operations computes a unary operation on a node given by an xpath, or a binary operation on the xpath and a given input, and stores it into the node given by the xpath. Parameters:
 
-`string xpath`: This is the xpath of the node you want to edit and replace.
+`string xpath`: The xpath of the node you want to edit and replace.
 
-`string value = 0`: This is the second value that will be used if doing a binary operation. Will be interpreted as either a float, an xpath, or a string depending on `operation` and `fromXml`. (WIP)
+`string value = 0`: This is the second value that will be used if doing a binary operation. Will be interpreted as either a float, an xpath, or a string depending on `operation` and `fromXml`.
 
 `string operation = "+"`: Determines the mathematical operation that will be applied. If doing a unary operation, `value` will be ignored. Operations listed below.
 
