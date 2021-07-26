@@ -1,0 +1,1 @@
+XML Extensions includes many patch operations to allow you to edit in-game definitions exactly as you want to.
