@@ -16,5 +16,19 @@ The parameters for `XmlExtensions.ForEach` are as follows:
 
 # Example:
 
-An example using `XmlExtensions.ForEach' is as follows
+Here is an example of halving the hunger rate of every herbivore animal in the game:
+
+`
+<Operation Class="XmlExtended.ForEach">
+	<xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+	<storeIn>DEF</storeIn>
+	<apply> 
+		<Operation Class="XmlExtended.PatchOperationMath">
+			<xpath>{DEF}/race/baseHungerRate</xpath>
+			<value>2</value>
+			<operation>/</operation>
+		</Operation>
+	</apply>
+</Operation>
+`
 
