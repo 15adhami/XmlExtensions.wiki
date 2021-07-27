@@ -17,9 +17,9 @@
 # Parameters
 * `PatchOperationBoolean condition`: The condition for the if statement. Will only accept one of the patch operations listed as a `PatchOperationBoolean`. If the condition evaluates `true`, apply the patch operations under `caseTrue`, otherwise apply the operations under `caseFalse`.
 
-* `XmlContainer caseTrue`: If `condition` evaluates `true`, all patch operations under this container will be applied.
+* `XmlContainer caseTrue = null`: If `condition` evaluates `true`, all patch operations under this container will be applied.
 
-* `XmlContainer caseFalse`: If `condition` evaluates `False`, all patch operations under this container will be applied.
+* `XmlContainer caseFalse = null`: If `condition` evaluates `false`, all patch operations under this container will be applied.
 
 # Example
 
