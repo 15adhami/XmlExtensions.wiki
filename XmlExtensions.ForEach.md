@@ -19,11 +19,11 @@ The parameters for `XmlExtensions.ForEach` are as follows:
 
 `XmlContainer apply`: The patch operations in this container will be run at every iteration of the loop, while the variable with the current iterator value. The first `prefixLength` number of components from the xpath are stored as a string within the variable created from `brackets` and `storeIn`.
 
-`string storeIn = "DEF"`: This is the name of the variable that you want to store the prefix of each xpath in.
+`string storeIn = "DEF"`: This is name of the variable that the prefix of each xpath will be stored in.
 
 `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-`int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of parts of the xpath are stored into `storeIn`.
+`int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`.
 
 # Example
 Here is an example of halving the hunger rate of every herbivorous animal in the game:
