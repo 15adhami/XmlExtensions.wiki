@@ -1,3 +1,14 @@
+```xml
+<Operation Class="XmlExtensions.ForEach">
+	<xpath></xpath>
+	<storeIn>default = DEF</storeIn>
+        <brackets>default = {}</brackets>
+        <prefixLength>default = 2</prefixLength>
+	<apply> 
+                <!--Patch operations here-->
+	</apply>
+</Operation>
+```
 # Description
 `XmlExtensions.ForEach` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the definition so the modder may use it.
 
@@ -31,3 +42,4 @@ Here is an example of halving the hunger rate of every herbivorous animal in the
 	</apply>
 </Operation>
 ```
+
