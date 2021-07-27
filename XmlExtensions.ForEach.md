@@ -15,15 +15,13 @@
 Every node referenced by an xpath will be iterated through. At each iteration, the xpath is broken into components, by splitting the xpath based on the '/' character. The first `prefixLength` number of components from the xpath are stored as a string within a variable that can be referenced by the modder. The variable is referenced by using the first character of `brackets` followed by the string in `storeIn`, finally followed by the second character of `brackets`. Every occurrence of this variable in the `XmlContainer` `apply` is replaced by the prefix, then the resulting patch operation is applied. This iterates until every node referenced by the xpath has been considered.
 
 # Parameters
-The parameters for `XmlExtensions.ForEach` are as follows:
+* `XmlContainer apply`: The patch operations in this container will be run at every iteration of the loop, while the variable with the current iterator value. The first `prefixLength` number of components from the xpath are stored as a string within the variable created from `brackets` and `storeIn`.
 
-`XmlContainer apply`: The patch operations in this container will be run at every iteration of the loop, while the variable with the current iterator value. The first `prefixLength` number of components from the xpath are stored as a string within the variable created from `brackets` and `storeIn`.
+* `string storeIn = "DEF"`: This is name of the variable that the prefix of each xpath will be stored in.
 
-`string storeIn = "DEF"`: This is name of the variable that the prefix of each xpath will be stored in.
+* `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-`string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
-
-`int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`.
+* `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`.
 
 # Example
 Here is an example of halving the hunger rate of every herbivorous animal in the game:
