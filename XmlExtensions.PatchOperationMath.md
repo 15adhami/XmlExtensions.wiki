@@ -10,16 +10,30 @@ This patch operation computes a unary operation on the value stored in a node gi
 
 * `bool fromXml = false`: If `true`, then the string stored in `value` will be interpreted as the xpath to a node instead.
 
-## Possible operations:
+### Possible operations:
 * `+`: `{xpath} = {xpath} + value`
 
 * `-`: `{xpath} = {xpath} - value`
+
+* `-2`: `{xpath} = value - {xpath}`
 
 * `*`: `{xpath} = {xpath} * value`
 
 * `/`: `{xpath} = {xpath} / value`
 
+* `/2`: `{xpath} = value / {xpath}`
+
 * `%`: `{xpath} = {xpath} % value`
+
+* `%2`: `{xpath} = value % {xpath}`
+
+* `^`: `{xpath} = {xpath} ^ value`
+
+* `^2: `{xpath} = value ^ {xpath}`
+
+* `log: `{xpath} = log({xpath}) with base value`
+
+* `log2: `{xpath} = log(value) with base {xpath}`
 
 * `min`: `{xpath} = Min({xpath}, value)`
 
@@ -27,7 +41,9 @@ This patch operation computes a unary operation on the value stored in a node gi
 
 * `average`: `{xpath} = ({xpath} + value) / 2`
 
-* `concat`: `{xpath} = {xpath} || value` where `||` represents concatenation.
+* `concat`: `{xpath} = {xpath} | value` where `|` represents concatenation.
+
+* `concat2`: `{xpath} = value | {xpath}`.
 
 # Example
 Here is an example of ha
