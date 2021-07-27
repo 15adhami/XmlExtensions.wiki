@@ -1,4 +1,4 @@
-```
+```xml
 <Operation Class="XmlExtensions.PatchOperationMath">
 	<xpath></xpath>
 	<value>default = 0</value>
