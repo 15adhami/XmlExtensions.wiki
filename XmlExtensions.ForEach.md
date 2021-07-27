@@ -16,14 +16,14 @@ The parameters for `XmlExtensions.ForEach` are as follows:
 
 # Example:
 
-Here is an example of halving the hunger rate of every herbivore animal in the game:
+Here is an example of halving the hunger rate of every herbivorous animal in the game:
 
 ```xml
-<Operation Class="XmlExtended.ForEach">
+<Operation Class="XmlExtensions.ForEach">
 	<xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
 	<storeIn>DEF</storeIn>
 	<apply> 
-		<Operation Class="XmlExtended.PatchOperationMath">
+		<Operation Class="XmlExtensions.PatchOperationMath">
 			<xpath>{DEF}/race/baseHungerRate</xpath>
 			<value>2</value>
 			<operation>/</operation>
