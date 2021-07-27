@@ -12,7 +12,7 @@ This patch operation computes a unary operation on the value stored in a node gi
 # Parameters
 * `string xpath`: The xpath of the node you want to edit and replace.
 
-* `string value = 0`: This is the second value that will be used if doing a binary operation. Will be interpreted as either a float, an xpath, or a string depending on `operation` and `fromXml`.
+* `string value = 0`: This is the second value that will be used if doing a binary operation. Will be interpreted as either a numeric value, an xpath, or a string depending on `operation` and `fromXml`.
 
 * `string operation = "+"`: Determines the mathematical operation that will be applied. If doing a unary operation, `value` will be ignored. Operations listed below.
 
