@@ -12,7 +12,7 @@ List of patch operations included as follows:
 ### Boolean operations:
 `XmlExtensions.Comparision`
 
-`XmlExtensions.And
+`XmlExtensions.And`
 
 `XmlExtensions.Or`
 
