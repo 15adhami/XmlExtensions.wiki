@@ -1,0 +1,2 @@
+# Control Operations
+XML Extensions includes a few patch operations in order to add control statements. These operations allow the modder to perform operations for every node in an xpath, or to decide whether or not to apply patch based on an if statement. 
