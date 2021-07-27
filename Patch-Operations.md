@@ -1,2 +1,3 @@
-### Patch operations
-`XmlExtensions.PatchOperationMath`
+XML Extensions only includes one patch operation that can directly alter XML data. The reason is because the control statements combined with the data operations and the vanilla `PathOperationReplace` patch is sufficient. Nonetheless, the following patch can be used to save a bit of typing on occasion:
+
+`XmlExtensions.PatchOperationMath` - Performs a mathematical operation between the value referenced by an xpath and a given value, and stores the result in the node given by the xpath. Essentially is `XmlExtensions.Math` combined with `PatchOperationReplace`.
