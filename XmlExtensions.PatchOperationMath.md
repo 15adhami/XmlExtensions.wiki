@@ -29,11 +29,11 @@ This patch operation computes a unary operation on the value stored in a node gi
 
 * `^`: `{xpath} = {xpath} ^ value`
 
-* `^2: `{xpath} = value ^ {xpath}`
+* `^2`: `{xpath} = value ^ {xpath}`
 
-* `log: `{xpath} = log({xpath}) with base value`
+* `log`: `{xpath} = log({xpath}) with base value`
 
-* `log2: `{xpath} = log(value) with base {xpath}`
+* `log2`: `{xpath} = log(value) with base {xpath}`
 
 * `min`: `{xpath} = Min({xpath}, value)`
 
