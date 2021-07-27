@@ -1,3 +1,11 @@
+```
+<Operation Class="XmlExtensions.PatchOperationMath">
+	<xpath></xpath>
+	<value>default = 0</value>
+	<operation>default = +</operation>
+        <fromXml>default = false</fromXml>
+</Operation>
+```
 # Description
 This patch operation computes a unary operation on the value stored in a node given by an xpath, or a binary operation between the value in the xpath and a given value, and stores them into the node referenced by the xpath.
 
@@ -46,4 +54,17 @@ This patch operation computes a unary operation on the value stored in a node gi
 * `concat2`: `{xpath} = value | {xpath}`.
 
 # Example
-Here is an example of ha
+Here is an example of halving the hunger rate of every herbivorous animal in the game:
+```xml
+<Operation Class="XmlExtensions.ForEach">
+	<xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+	<storeIn>DEF</storeIn>
+	<apply> 
+		<Operation Class="XmlExtensions.PatchOperationMath">
+			<xpath>{DEF}/race/baseHungerRate</xpath>
+			<value>2</value>
+			<operation>/</operation>
+		</Operation>
+	</apply>
+</Operation>
+```
