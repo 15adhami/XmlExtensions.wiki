@@ -1,7 +1,8 @@
 ```xml
 <Operation Class="XmlExtensions.CreateVariable">
-    <storeIn>default = DEF</storeIn>
-    <brackets>default = {}</brackets>
+    <XmlContainer apply>
+    <string storeIn>default = DEF</storeIn>
+    <string brackets>default = {}</brackets>
     <prefixLength>default = 2</prefixLength>
     <apply> 
         <!--Patch operations here-->
