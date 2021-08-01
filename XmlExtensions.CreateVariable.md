@@ -2,11 +2,10 @@
 <Operation Class="XmlExtensions.CreateVariable">
     <storeIn>default = DEF</storeIn>
     <brackets>default = {}</brackets>
-       
-        <prefixLength>default = 2</prefixLength>
-	<apply> 
-                <!--Patch operations here-->
-	</apply>
+    <prefixLength>default = 2</prefixLength>
+    <apply> 
+        <!--Patch operations here-->
+    </apply>
 </Operation>
 ```
 # Description
