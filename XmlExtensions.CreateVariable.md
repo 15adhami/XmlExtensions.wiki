@@ -35,39 +35,27 @@ The string that is stored in `value` will be placed into the variable defined by
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
 ### Possible operations:
-* `+`: `{xpath} = {xpath} + value`
+* `+`: `var = value + value2`
 
-* `-`: `{xpath} = {xpath} - value`
+* `-`: `var = value - value2`
 
-* `-2`: `{xpath} = value - {xpath}`
+* `*`: `var = value * value2`
 
-* `*`: `{xpath} = {xpath} * value`
+* `/`: `var = value / value2`
 
-* `/`: `{xpath} = {xpath} / value`
+* `%`: `var = value % value2`
 
-* `/2`: `{xpath} = value / {xpath}`
+* `^`: `var = value ^ value2`
 
-* `%`: `{xpath} = {xpath} % value`
+* `log`: `var = log(value) with base value2`
 
-* `%2`: `{xpath} = value % {xpath}`
+* `min`: `var = Min(value, value2)`
 
-* `^`: `{xpath} = {xpath} ^ value`
+* `max`: `var = Max(value, value2)`
 
-* `^2`: `{xpath} = value ^ {xpath}`
+* `average`: `var = (value + value2) / 2`
 
-* `log`: `{xpath} = log({xpath}) with base value`
-
-* `log2`: `{xpath} = log(value) with base {xpath}`
-
-* `min`: `{xpath} = Min({xpath}, value)`
-
-* `max`: `{xpath} = Max({xpath}, value)`
-
-* `average`: `{xpath} = ({xpath} + value) / 2`
-
-* `concat`: `{xpath} = {xpath} | value` where `|` represents concatenation
-
-* `concat2`: `{xpath} = value | {xpath}`
+* `concat`: `var = value | value2` where `|` represents concatenation
 
 # Example
 Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
