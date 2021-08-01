@@ -1,0 +1,6 @@
+* "Home":https://github.com/15adhami/XmlExtensions/wiki
+* "Control Operations":https://github.com/15adhami/XmlExtensions/wiki/Control-Operations
+** "XmlExtensions.ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
+** "XmlExtensions.ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
+** "XmlExtensions.IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
+* "Data Operations":https://github.com/15adhami/XmlExtensions/wiki/Data-Operations
