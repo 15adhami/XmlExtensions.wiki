@@ -1,18 +1,21 @@
 ```xml
 <Operation Class="XmlExtensions.CreateVariable">
-    <apply></apply>
-    <storeIn>default = DEF</storeIn>
+    <storeIn></storeIn>
     <brackets>default = {}</brackets>
-    <prefixLength>default = 2</prefixLength>
+    <value></value>
+    <value2>default = ""</value2>
+    <fromXml>default = false</fromXml>
+    <fromXml2>default = false</fromXml2>
+    <operation>default = ""</operation>
     <apply> 
         <!--Patch operations here-->
     </apply>
 </Operation>
 ```
 # Description
-`XmlExtensions.ForEach` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the definition so the modder may use it.
+`XmlExtensions.CreateVariable` is a patch operation that is meant to allow the modder to reference some data, potentially apply a mathematical operation to it, then store it into a variable to use later. This operation can also be used to simply apply a mathematical operation between any two values. This contrasts with `XmlExtensions.PatchOperationMath` because in that operation one of the two inputs to the mathematical operation must the xpath of the node you are trying to edit.
 
-Every node referenced by an xpath will be iterated through. At each iteration, the xpath is broken into components, by splitting the xpath based on the '/' character. The first `prefixLength` number of components from the xpath are stored as a string within a variable that can be referenced by the modder. The variable is referenced by using the first character of `brackets` followed by the string in `storeIn`, finally followed by the second character of `brackets`. Every occurrence of this variable in the `XmlContainer` `apply` is replaced by the prefix, then the resulting patch operation is applied. This iterates until every node referenced by the xpath has been considered.
+The string that is stored in `value` will be placed into the variable defined by `storeIn` and `brackets`. If `fromXml = true`, then value will be interpreted as an xpath to an `XmlNode`, and the value stored in there will be used instead. If `value2` is also given, then the mathematical operation given by `operation` will be applied to both values and stored in the variable. Finally, all occurrences of the variable in the `XmlContainer` `apply` will be replaced by the value the operation returned, and then every patch operation in `apply` is run. 
 
 # Parameters
 * `XmlContainer apply`: The patch operations in this container will be run at every iteration of the loop, while the variable with the current iterator value. The first `prefixLength` number of components from the xpath are stored as a string within the variable created from `brackets` and `storeIn`.
