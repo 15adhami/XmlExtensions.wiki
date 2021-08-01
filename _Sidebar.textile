@@ -3,4 +3,9 @@
 ** "XmlExtensions.ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
 ** "XmlExtensions.ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
 ** "XmlExtensions.IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
+* "XmlExtensions.Boolean":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean
+** "XmlExtensions.Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
+** "XmlExtensions.Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
+** "XmlExtensions.Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
+** "XmlExtensions.Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
 * "Data Operations":https://github.com/15adhami/XmlExtensions/wiki/Data-Operations
