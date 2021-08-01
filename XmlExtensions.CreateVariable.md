@@ -18,7 +18,7 @@
 The string that is stored in `value` will be placed into the variable defined by `storeIn` and `brackets`. If `fromXml = true`, then `value` will be interpreted as an xpath to an `XmlNode`, and the value stored in there will be used instead. If `value2` is also given, then the mathematical operation given by `operation` will be applied to both values and stored in the variable. Finally, all occurrences of the variable in `apply` will be replaced by the value the operation returned, and then every patch operation in `apply` is run. Compatible with all patch operations, including those introduced by other mods.
 
 # Parameters
-* `string storeIn: This is name of the variable that the final value will be stored in.
+* `string storeIn`: This is name of the variable that the final value will be stored in.
 
 * `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
@@ -33,6 +33,41 @@ The string that is stored in `value` will be placed into the variable defined by
 * `string operation = ""` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
+
+### Possible operations:
+* `+`: `{xpath} = {xpath} + value`
+
+* `-`: `{xpath} = {xpath} - value`
+
+* `-2`: `{xpath} = value - {xpath}`
+
+* `*`: `{xpath} = {xpath} * value`
+
+* `/`: `{xpath} = {xpath} / value`
+
+* `/2`: `{xpath} = value / {xpath}`
+
+* `%`: `{xpath} = {xpath} % value`
+
+* `%2`: `{xpath} = value % {xpath}`
+
+* `^`: `{xpath} = {xpath} ^ value`
+
+* `^2`: `{xpath} = value ^ {xpath}`
+
+* `log`: `{xpath} = log({xpath}) with base value`
+
+* `log2`: `{xpath} = log(value) with base {xpath}`
+
+* `min`: `{xpath} = Min({xpath}, value)`
+
+* `max`: `{xpath} = Max({xpath}, value)`
+
+* `average`: `{xpath} = ({xpath} + value) / 2`
+
+* `concat`: `{xpath} = {xpath} | value` where `|` represents concatenation
+
+* `concat2`: `{xpath} = value | {xpath}`
 
 # Example
 Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
