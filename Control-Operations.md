@@ -6,7 +6,7 @@ XML Extensions includes a few patch operations in order to add control statement
 
 `XmlExtensions.IfStatement` - Applies a given patch based on the value returned by a given `PatchOperationBoolean`.
 
-***
+***  
 
 
 # `XmlExtensions.ForEach`
