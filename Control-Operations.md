@@ -8,6 +8,7 @@ XML Extensions includes a few patch operations in order to add control statement
 
 ***
 
+
 # `XmlExtensions.ForEach`
 ```xml
 <Operation Class="XmlExtensions.ForEach">
