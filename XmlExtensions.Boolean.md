@@ -1,4 +1,4 @@
-These patches are only used when a different patch operation requires a `PatchOperationBoolean`. None of these operations do anything by themselves.
+These patches are only used when a different patch operation requires a `XmlExtensions.Boolean`. None of these operations do anything by themselves.
 
 `XmlExtensions.And` - Returns `true` if both of the given `PatchOperationBoolean` statements return `true`.
 
