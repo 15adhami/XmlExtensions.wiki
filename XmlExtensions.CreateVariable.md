@@ -28,7 +28,7 @@ The string that is stored in `value` will be placed into the variable defined by
 
 * `bool fromXml = false`: If this is `true`, then `value` will be interpreted as an xpath to an `XmlNode` containing a value.
 
-* `bool fromXml = true`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` containing a value.
+* `bool fromXml2 = false`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` containing a value.
 
 * `string operation = ""` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
 
