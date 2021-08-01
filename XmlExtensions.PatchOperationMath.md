@@ -49,9 +49,9 @@ This patch operation computes a unary operation on the value stored in a node gi
 
 * `average`: `{xpath} = ({xpath} + value) / 2`
 
-* `concat`: `{xpath} = {xpath} | value` where `|` represents concatenation.
+* `concat`: `{xpath} = {xpath} | value` where `|` represents concatenation
 
-* `concat2`: `{xpath} = value | {xpath}`.
+* `concat2`: `{xpath} = value | {xpath}`
 
 # Example
 Here is an example of halving the hunger rate of every herbivorous animal in the game:
