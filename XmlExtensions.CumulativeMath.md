@@ -10,47 +10,33 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.CumulativeMath` is a patch operation that allows you to apply mathematical operations to all nodes returned by a given xpath, and store the result into a variable to use later. 
+`XmlExtensions.CumulativeMath` is a patch operation that allows you to apply mathematical operations to all nodes returned by a given xpath, and store the result into a variable which can be used in any patch operation in `apply`.
 
 # Parameters
-* `string storeIn`: This is name of the variable that the final value will be stored in.
+* `string xpath`: xpath of the set of nodes you want to compute on.
+
+* `string storeIn`: This is name of the variable that the final result will be stored in.
 
 * `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-* `string value`: This is the value that will be stored in the variable. If `value2` is also defined, then the mathematical operation given by `operation` will be applied to both of these values.
-
-* `string value2 = ""`: If this is given, then the mathematical operation given by `operation` will be applied to both of these values.
-
-* `bool fromXml = false`: If this is `true`, then `value` will be interpreted as an xpath to an `XmlNode` containing a value.
-
-* `bool fromXml2 = false`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` containing a value.
-
-* `string operation = ""` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
+* `string operation = ""` The operation that you want to apply to the set of nodes in the xpath. List of operation detailed below.
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
 ### Possible operations:
-* `+`: `var = value + value2`
+* `+`: computes the total sum of every value stored in all the nodes
 
-* `-`: `var = value - value2`
+* `-`: is the negative of `+`
 
-* `*`: `var = value * value2`
+* `*`: computes the total sum of every value stored in all the nodes
 
-* `/`: `var = value / value2`
+* `average`: computes average of all the values stored in all the nodes
 
-* `%`: `var = value % value2`
+* `count`: returns the number of nodes referenced by the xpath
 
-* `^`: `var = value ^ value2`
+* `max`: returns the maximum of all the values
 
-* `log`: `var = log(value) with base value2`
-
-* `min`: `var = Min(value, value2)`
-
-* `max`: `var = Max(value, value2)`
-
-* `average`: `var = (value + value2) / 2`
-
-* `concat`: `var = value | value2` where `|` represents concatenation
+* `min`: returns the minimum of all the values
 
 # Example
 Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
