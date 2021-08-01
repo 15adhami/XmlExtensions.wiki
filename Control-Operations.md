@@ -4,8 +4,8 @@ XML Extensions includes a few patch operations in order to add control statement
 
 `XmlExtensions.ForEach` - Loops through all the nodes referenced by a given xpath, and applies an operation for each one while giving the modder access to the specific nodes.
 
-`XmlExtensions.IfStatement` - Applies a given patch based on the value returned by a given `PatchOperationBoolean`.
-  <br/>
+`XmlExtensions.IfStatement` - Applies a given patch based on the value returned by a given `PatchOperationBoolean`.  <br/>
+
 
 ***
   <br/>
