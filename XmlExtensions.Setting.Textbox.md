@@ -1,0 +1,20 @@
+```xml
+<Operation Class="XmlExtensions.Setting.Textbox">
+    <key></key>
+    <label></label>
+    <defaultValue></defaultValue>
+</Operation>
+```
+# Description
+`XmlExtensions.Setting.Textbox` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a textbox that saves its string into the value associated with `key`. It will create a new string setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
+
+# Parameters
+* `string key`: This is the key of the string you want to assign to this textbox.
+
+* `string label`: This string is printed next to the textbox.
+
+* `string defaultValue`: the default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
+
+# Example
+
+
