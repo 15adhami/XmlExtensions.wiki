@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.Boolean.Not">
-    <condition Class=XmlExtensions.Boolean.Something> 
-        <!--XmlExtensions.Boolean code here-->
+    <condition Class="XmlExtensions.Boolean.Something"> 
+        <!--XmlExtensions.Boolean.Something code here-->
     </condition>
 </Operation>
 ```
