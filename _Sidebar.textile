@@ -12,7 +12,7 @@
 * "Data Operations":https://github.com/15adhami/XmlExtensions/wiki/Data-Operations
 ** "XmlExtensions.CreateVariable":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable
 ** "XmlExtensions.CumulativeMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath
-* "Mod Settings":
+* Mod Settings
 ** "XmlExtensions.CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
 ** "XmlExtensions.UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
 * "XmlExtensions.Setting":
