@@ -4,10 +4,10 @@
     <label></label>
     <defaultSpacing>default = 2</defaultSpacing>
     <settings>
+        <!--List of settings here-->
         <li Class="XmlExtensions.Setting.Something">
             <!-- Setting code here-->
-        </li>
-        <!--List of settings here-->
+        </li>        
     </settings>
 </Operation>
 ```
