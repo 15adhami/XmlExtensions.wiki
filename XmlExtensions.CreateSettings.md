@@ -4,6 +4,9 @@
     <label></label>
     <defaultSpacing>default = 2</defaultSpacing>
     <settings>
+        <li Class="XmlExtensions.Setting.Something"
+            <!-- Setting code here-->
+        </li>
         <!--List of settings here-->
     </settings>
 </Operation>
