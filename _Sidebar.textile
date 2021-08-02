@@ -1,5 +1,5 @@
 * "Home":https://github.com/15adhami/XmlExtensions/wiki
-* "How to Use Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Use-Mod-Settings
+* "How to Create Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings
 * "Control Operations":https://github.com/15adhami/XmlExtensions/wiki/Control-Operations
 ** "XmlExtensions.ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
 ** "XmlExtensions.ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
