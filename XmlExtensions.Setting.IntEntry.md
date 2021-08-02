@@ -1,0 +1,20 @@
+```xml
+<Operation Class="XmlExtensions.Setting.IntEntry">
+    <key></key>
+    <defaultValue></defaultValue>
+    <multiplier>default = 1</multiplier>
+</Operation>
+```
+# Description
+`XmlExtensions.Setting.IntEntry` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a textbox in the mod settings window, to edit the integer associated with `key`. The textbox will have buttons on either side of it that will increment or decrement the value by either 1 or 10. It will create a new integer setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
+
+# Parameters
+* `string key`: This is they key of the float you want to assign to this slider.
+
+* `int defaultValue`: the default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
+
+* `int multiplier`: Multiplies to button values. The default values allow the user to increment or decrement the value by either 1 or 10.
+
+# Example
+
+
