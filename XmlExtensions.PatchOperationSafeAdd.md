@@ -20,7 +20,18 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 * `bool forceAddLeafNodes`: If this is true, then all the leaf nodes in `value` will always be added. Useful for adding elements to lists. Note that if this is false and you are trying to add an element to a list, it will likely fail since there will probably already be a `<li>` node.
 
 # Example
-The following patch begins by navigating to the node for the ThingDef with `defName = "someDef"`. From here, it checks to see if it has a node named "comps". If it does, then it will add the `<li Class="...">` node it, since `<forceAddLeafNodes>` is set to true and the `<li>` node is a leaf node (it contains no child nodes). If it did not have the `<comps>` node, then it will add the entire `<comps>` node from `<value>` to the ThingDef.
+
+In this example, every plant is checked to see if it contains a skill level requirement. If it does not, then one is added with a value of 2.
+```
+<Operation Class="XmlExtensions.PatchOperationSafeAdd">
+    <xpath>Defs/ThingDef/plant</xpath>
+    <value>
+        <sowMinSkill>2</sowMinSkill>
+    </value>
+</Operation>
+```
+
+The following patch creates a `<comps>` node in the ThingDef for "someDef" if one doesn't already yet exist. Then the comp "someCompClass" is added to that `<comps>` node.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef[defName="someDef"]</xpath>
@@ -34,4 +45,6 @@ The following patch begins by navigating to the node for the ThingDef with `defN
     </value>
 </Operation>
 ```
+
+
 
