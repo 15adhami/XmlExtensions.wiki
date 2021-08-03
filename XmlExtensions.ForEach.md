@@ -21,7 +21,7 @@ Every node referenced by an xpath will be iterated through. At each iteration, t
 
 * `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-* `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`.
+* `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`. Default value is 2 because that will save the definition itself.
 
 # Example
 Here is an example of halving the hunger rate of every herbivorous animal in the game:
