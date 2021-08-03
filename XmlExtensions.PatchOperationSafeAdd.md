@@ -20,7 +20,7 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 * `bool forceAddLeafNodes`: If this is true, then all the leaf nodes in `value` will always be added. Useful for adding elements to lists. Note that if this is false and you are trying to add an element to a list, it will likely fail since there will probably already be a `<li>` node.
 
 # Example
-The following patch begins by navigating to the node for the ThingDef with `defName = "someDef"`. From here, it checks to see if has a node named "comps". If it does, then it will add the `<li Class="...">` node it, since `<forceAddLeafNodes>` is set to true and the `<li>` node is a leaf node (it contains no other child nodes). If it did not have the `<comps>` node, then it will add the entire `<comps>` from `<value>` to the ThingDef.
+The following patch begins by navigating to the node for the ThingDef with `defName = "someDef"`. From here, it checks to see if it has a node named "comps". If it does, then it will add the `<li Class="...">` node it, since `<forceAddLeafNodes>` is set to true and the `<li>` node is a leaf node (it contains no other child nodes). If it did not have the `<comps>` node, then it will add the entire `<comps>` from `<value>` to the ThingDef.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef[defName="someDef"]</xpath>
