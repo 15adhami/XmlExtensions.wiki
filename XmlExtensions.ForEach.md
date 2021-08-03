@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.ForEach` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the definition so the modder may use it.
+`XmlExtensions.ForEach` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the definition so the modder may reference it.
 
 Every node referenced by an xpath will be iterated through. At each iteration, the xpath is broken into components, by splitting the xpath based on the '/' character. The first `prefixLength` number of components from the xpath are stored as a string within a variable that can be referenced by the modder. The variable is referenced by using the first character of `brackets` followed by the string in `storeIn`, finally followed by the second character of `brackets`. Every occurrence of this variable in the `XmlContainer` `apply` is replaced by the prefix, then the resulting patch operation is applied. This iterates until every node referenced by the xpath has been considered.
 
