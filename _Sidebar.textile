@@ -2,30 +2,30 @@
 * "How to Create Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings
 * Reference
 ** Patch Operations
-*** "XmlExtensions.PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
-*** "XmlExtensions.PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
+*** "PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
+*** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
 ** "Control Operations":https://github.com/15adhami/XmlExtensions/wiki/Control-Operations
-*** "XmlExtensions.ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
-*** "XmlExtensions.ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
-*** "XmlExtensions.IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
-** "XmlExtensions.Boolean":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean
-*** "XmlExtensions.Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
-*** "XmlExtensions.Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
-*** "XmlExtensions.Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
-*** "XmlExtensions.Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
+*** "ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
+*** "ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
+*** "IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
+** "Boolean":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean
+*** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
+*** "Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
+*** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
+*** "Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
 ** "Data Operations":https://github.com/15adhami/XmlExtensions/wiki/Data-Operations
-*** "XmlExtensions.CreateVariable":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable
-*** "XmlExtensions.CumulativeMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath
+*** "CreateVariable":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable
+*** "CumulativeMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath
 ** Mod Settings
-*** "XmlExtensions.CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
-*** "XmlExtensions.UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
-** "XmlExtensions.Setting":
-*** "XmlExtensions.Setting.Checkbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox
-*** "XmlExtensions.Setting.Gap":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap
-*** "XmlExtensions.Setting.IntAdjuster":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntAdjuster
-*** "XmlExtensions.Setting.IntEntry":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry
-*** "XmlExtensions.Setting.Numeric":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric
-*** "XmlExtensions.Setting.Range":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range
-*** "XmlExtensions.Setting.Slider":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider
-*** "XmlExtensions.Setting.Text":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text
-*** "XmlExtensions.Setting.Textbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox
+*** "CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
+*** "UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
+** "Setting":
+*** "Setting.Checkbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox
+*** "Setting.Gap":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap
+*** "Setting.IntAdjuster":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntAdjuster
+*** "Setting.IntEntry":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry
+*** "Setting.Numeric":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric
+*** "Setting.Range":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range
+*** "Setting.Slider":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider
+*** "Setting.Text":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text
+*** "Setting.Textbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox
