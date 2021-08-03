@@ -22,7 +22,7 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 # Example
 
 In this example, every plant is checked to see if it contains a skill level requirement. If it does not, then one is added with a value of 2.
-```
+```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef/plant</xpath>
     <value>
