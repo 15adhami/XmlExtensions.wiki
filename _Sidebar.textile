@@ -9,10 +9,10 @@
 *** "ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
 *** "IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
 ** "Boolean":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean
-*** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
 *** "Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
-*** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
 *** "Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
+*** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
+*** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
 ** "Data Operations":https://github.com/15adhami/XmlExtensions/wiki/Data-Operations
 *** "CreateVariable":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable
 *** "CumulativeMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath
