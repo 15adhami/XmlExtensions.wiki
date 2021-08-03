@@ -14,7 +14,7 @@
 # Description
 `XmlExtensions.CreateSettings` allows you to create a mod settings window for your mod. The mod settings window will appear under "More Mod Settings" under the normal "Mod Settings" window. You must provide the `modId` for your mod. The name of your mod in the settings window will appear as whatever you enter in `label`. If you use this operation multiple times, then it will start appending more settings to your mod settings screen if they all have the same `modId`. This can be useful if you are trying to add settings using a loop.
 
-This operation only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using ```C# XmlExtensions.XmlMod.GetSetting(string modId, string key)```, which will return the value as a string.
+This operation only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using ```c# XmlExtensions.XmlMod.GetSetting(string modId, string key)```, which will return the value as a string.
 
 # Parameters
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
