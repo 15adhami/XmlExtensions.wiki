@@ -12,7 +12,7 @@ Let's say that in your mod you are editing the cost of the recurve bow research 
 </Operation>
 ```
 
-If you wanted to instead make it a mod setting which the user can edit, you first need to tell the patch operation that you want to use a setting. You do this by changing the operation to this:
+If you wanted to instead make the value a mod setting which the user can edit, you first need to tell the patch operation that you want to use a setting. You do this by changing the operation to this:
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
     <modId>exampleMod</modId> <!--String that XML Extensions can identify your mod with-->
