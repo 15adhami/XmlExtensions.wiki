@@ -1,6 +1,7 @@
-One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Let's take a look at an example to see how:
+One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Let's take a look at an example to see how.
 
-Let's say that in your mod you are editing the cost of the recurve bow research project too 500 via the following patch operation:
+# Quick Example
+Let's say that in your mod you are editing the cost of the recurve bow research project to be 500 via the following patch operation:
 
 ```xml
 <Operation Class="PatchOperationReplace">
@@ -11,12 +12,12 @@ Let's say that in your mod you are editing the cost of the recurve bow research 
 </Operation>
 ```
 
-If you wanted to instead make it a mod setting which the user can edit, you first need to change the operation to this:
+If you wanted to instead make it a mod setting which the user can edit, you first need to tell the patch operation that. You do this by changing the operation to this:
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
-    <modId>exampleMod</modId>
-    <key>cost</key>
-    <defaultValue>500</defaultValue>
+    <modId>exampleMod</modId> <!--String that XML Extensions can identify your mod with-->
+    <key>cost</key> <!--Name to identify the setting (only used internally, invisible to user)-->
+    <defaultValue>500</defaultValue> <!--What you want the default value of the setting to be-->
     <apply>
         <Operation Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
@@ -27,3 +28,17 @@ If you wanted to instead make it a mod setting which the user can edit, you firs
     </apply>
 </Operation>
 ```
+Next, you need to give the user a way to edit the setting `cost` via a settings menu. Add the following patch operation anywhere in your mod:
+```xml
+<Operation Class="XmlExtensions.CreateSettings">
+    <modId>exampleMod</modId>
+    <label>Example Mod</label> <!-- This is what displays as your mod's name-->
+    <settings> <!--This is where you define what settings are in the settings menu-->
+        <li Class="XmlExtensions.Setting.Textbox"> <!--Can use any class from XmlExtensions.Setting-->
+            <key>cost</key>
+            <label>Recurve bow research cost</label>
+        </li>
+    </settings>
+</Operation>
+```
+And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, and create a way for the user to edit it by adding another setting to the `<settings>` list node of `XmlExtensions.CreateSettings`. If you want to create a mod setting, but want to use it in your C# code rather than a patch operation, just simply call the function `XmlExtensions.GetSetting(string ModId, string key)`, it will return the value to you as a string.
