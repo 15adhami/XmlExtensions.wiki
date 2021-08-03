@@ -21,7 +21,7 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 
 # Example
 
-In this example, every plant is checked to see if it contains a skill level requirement. If it does not, then one is added with a value of 2.
+1. In this example, every plant is checked to see if it contains a skill level requirement. If it does not, then one is added with a value of 2.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef/plant</xpath>
@@ -31,7 +31,7 @@ In this example, every plant is checked to see if it contains a skill level requ
 </Operation>
 ```
 
-The following patch creates a `<comps>` node in the ThingDef for "someDef" if one doesn't already yet exist. Then the comp "someCompClass" is added to that `<comps>` node.
+2. The following patch creates a `<comps>` node in the ThingDef for "someDef" if one doesn't already yet exist. Then the comp "someCompClass" is added to that `<comps>` node.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef[defName="someDef"]</xpath>
