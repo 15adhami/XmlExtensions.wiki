@@ -28,7 +28,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
     </apply>
 </Operation>
 ```
-Next, you need to give the user a way to edit the setting `cost` via a settings menu. Add the following patch operation anywhere in your mod:
+Next, you need to give the user a way to edit the setting via a settings menu. Add the following patch operation anywhere in your mod:
 ```xml
 <Operation Class="XmlExtensions.CreateSettings">
     <modId>exampleMod</modId>
