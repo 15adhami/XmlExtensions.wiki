@@ -58,9 +58,9 @@ This patch operation computes a binary operation between the value in the xpath 
 # Example
 Here is an example of halving the hunger rate of every herbivorous animal in the game:
 ```xml
-    <Operation Class="XmlExtensions.PatchOperationMath">
-        <xpath>{DEF}/race[foodType="VegetarianRoughAnimal"]/baseHungerRate</xpath>
-        <value>2</value>
-	<operation>/</operation>
-    </Operation>
+<Operation Class="XmlExtensions.PatchOperationMath">
+    <xpath>{DEF}/race[foodType="VegetarianRoughAnimal"]/baseHungerRate</xpath>
+    <value>2</value>
+    <operation>/</operation>
+</Operation>
 ```
