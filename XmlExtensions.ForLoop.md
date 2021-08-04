@@ -24,9 +24,9 @@ The variable defined by `storeIn` and `brackets` is iterated starting from the l
 
 * `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-* `int from = 0`: The starting value of the iterator variable.
+* `int from`: The starting value of the iterator variable.
 
-* `int to = 1`: The ending value of the iterator variable. The variable does not end up equaling this value, but stops one value earlier instead.
+* `int to`: The ending value of the iterator variable. The variable does not end up equaling this value, but stops one value earlier instead.
 
 * `int increment = 1`: This value gets added to the iterator at the end of every iteration. If this value is negative, then the iterator starts from `from - 1` and goes down to `to`. 
 # Example:
