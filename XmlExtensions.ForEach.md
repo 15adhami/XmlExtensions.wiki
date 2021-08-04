@@ -1,12 +1,12 @@
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-	<xpath></xpath>
-	<storeIn>default = DEF</storeIn>
-        <brackets>default = {}</brackets>
-        <prefixLength>default = 2</prefixLength>
-	<apply> 
-                <!--Patch operations here-->
-	</apply>
+    <xpath></xpath>
+    <storeIn>default = DEF</storeIn>
+    <brackets>default = {}</brackets>
+    <prefixLength>default = 2</prefixLength>
+    <apply> 
+        <!--Patch operations here-->
+    </apply>
 </Operation>
 ```
 Warning: Depending on how its used, this operation may have an impact on loading times.
