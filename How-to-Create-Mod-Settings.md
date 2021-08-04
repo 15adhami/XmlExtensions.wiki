@@ -41,7 +41,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
     </settings>
 </Operation>
 ```
-And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, and create a way for the user to edit it by adding another setting to the `<settings>` list node of `XmlExtensions.CreateSettings`. If you want to create a mod setting, but want to use it in your C# code rather than a patch operation, just simply call the function `XmlExtensions.XmlMod.GetSetting(string ModId, string key)`, it will return the value to you as a string.
+And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, and create a way for the user to edit it by adding another setting to the `<settings>` list of `XmlExtensions.CreateSettings`. If you want to create a mod setting, but want to use it in your C# code rather than a patch operation, just simply call the function `XmlExtensions.XmlMod.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
 # More Examples
 The example above is very basic, but there are more things you can do with these two patch operations. Check the their documentation to see everything they can do. Below is a list of some more advanced examples.
