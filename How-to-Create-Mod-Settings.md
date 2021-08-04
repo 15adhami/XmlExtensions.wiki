@@ -46,3 +46,64 @@ And that's it! Your patch operation is now using a mod setting that the user can
 # More Examples
 The example above is very basic, but there are more things you can do with these two patch operations. Check the their documentation to see everything they can do. Below is a list of some more advanced examples.
 
+```xml
+<Operation Class="XmlExtensions.CreateSettings">
+    <modId>newBalance</modId>
+    <label>New Balance</label>
+    <defaultSpacing>0</defaultSpacing>
+    <settings>
+	<li Class="XmlExtensions.Setting.IntAdjuster">
+	    <key>testInt</key>
+	    <label>this is label for IntAdjuster</label>
+	    <min>1</min>
+	    <countChange>2</countChange>
+	</li>
+	<li Class="XmlExtensions.Setting.Range">
+	    <key>testRange</key>
+	    <label>this is label for range</label>
+	    <min>0</min>
+	    <max>6</max>
+	</li>
+	<li Class="XmlExtensions.Setting.Slider">
+	    <key>testFloat</key>
+	    <label>this is label for slider</label>
+	    <min>0</min>
+	    <max>6</max>
+	</li>
+	<li Class="XmlExtensions.Setting.IntEntry">
+	    <key>testInt</key>
+	    <label>this is label for IntEntry</label>
+	    <multiplier>1</multiplier>
+	</li>
+	<li Class="XmlExtensions.Setting.IntAdjuster">
+	    <key>testInt</key>
+	    <label>this is label for IntAdjuster</label>
+	    <min>1</min>
+	    <countChange>2</countChange>
+	</li>			
+	<li Class="XmlExtensions.Setting.Numeric">
+	    <key>testFloat</key>
+	    <label>this is label for Numeric</label>
+	    <min>0</min>
+	    <max>6</max>
+	</li>	
+        <li Class="XmlExtensions.Setting.Textbox">
+	    <key>testInt</key>
+	    <label>this is label for Textbox</label>
+	</li>
+	<li Class="XmlExtensions.Setting.Gap">
+	    <spacing>50</spacing>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>this is label for Text</text>
+	</li>
+	<li Class="XmlExtensions.Setting.Checkbox">
+	    <key>testBool</key>
+	    <label>this is label for Checkbox</label>
+	    <tooltip>tip for bool</tooltip>
+	</li>
+	<li Class="XmlExtensions.Setting.ResetSettings">
+	</li>
+    </settings>
+</Operation>
+```
