@@ -46,7 +46,7 @@ And that's it! Your patch operation is now using a mod setting that the user can
 All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings. Whenever I figure out a way to make them appear in the normal mod settings menu, I will implement it.
 
 Here is an image of every type of setting and how the menu looks like:
-![Settings](/images/Example_Settings.png)
+![Settings](wiki/images/Example_Settings.png)
 
 # Advanced Example
 The example above is very basic, but there are more things you can do with these two patch operations. Check the documentation to see everything they can do.
