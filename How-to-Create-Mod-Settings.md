@@ -51,34 +51,34 @@ If you use `XmlExtensions.CreateSettings` more than once with the same `modId`, 
 The reason why `PatchOperationConditional` is needed, is because some animals inherit from a parent definition, and those parent definition don't have a `defName` we can access. Hares are one such animal. 
 
 ```xml
-<Operation Class = "XmlExtensions.ForEach">
+<Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
     <storeIn>DEF</storeIn>
     <apply>
-	<Operation Class = "PatchOperationConditional">
+	<Operation Class="PatchOperationConditional">
 	    <xpath>{DEF}/defName</xpath>
-	    <match Class = "XmlExtensions.CreateVariable">
+	    <match Class="XmlExtensions.CreateVariable">
 		<storeIn>defName</storeIn>
 		<value>{DEF}/defName</value>
 		<fromXml>true</fromXml>
 		<apply>
-		    <Operation Class = "XmlExtensions.UseSetting">
+		    <Operation Class="XmlExtensions.UseSetting">
 			<modId>exampleMod</modId>
 			<key>{defName}Multiplier</key>
 		        <defaultValue>0.5</defaultValue>
 			<apply>
-		            <Operation Class = "XmlExtensions.PatchOperationMath">
+		            <Operation Class="XmlExtensions.PatchOperationMath">
 				<xpath>{DEF}/race/baseHungerRate</xpath>
 				<value>{{defName}Multiplier}</value>
 		                <operation>*</operation>
 			    </Operation>
 			</apply>
 		    </Operation>
-	            <Operation Class = "XmlExtensions.CreateSettings">
+	            <Operation Class="XmlExtensions.CreateSettings">
 			<modId>exampleMod</modId>
 			<label>Exampkle Mod</label>
 			<settings>
-			    <li Class = "XmlExtensions.Setting.Numeric">
+			    <li Class="XmlExtensions.Setting.Numeric">
 				<key>{defName}Multiplier</key>
 				<label>{defName} multiplier</label>
 				<min>0</min>
