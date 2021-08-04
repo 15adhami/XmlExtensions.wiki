@@ -26,18 +26,18 @@ Every node referenced by an xpath will be iterated through. At each iteration, t
 * `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`. Default value is 2 because that will save the definition itself.
 
 # Example
-Here is an example of halving the hunger rate of every herbivorous animal in the game:
+Here is an example of halving the hunger rate of every herbivorous animal in the game. In this example the ForEach loop is useless since you can just make a smarter. See advanced settings examples to see an useful use of this operation.
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-	<xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
-	<storeIn>DEF</storeIn>
-	<apply> 
-		<Operation Class="XmlExtensions.PatchOperationMath">
-			<xpath>{DEF}/race/baseHungerRate</xpath>
-			<value>2</value>
-			<operation>/</operation>
-		</Operation>
-	</apply>
+    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+    <storeIn>DEF</storeIn>
+    <apply> 
+	<Operation Class="XmlExtensions.PatchOperationMath">
+	    <xpath>{DEF}/race/baseHungerRate</xpath>
+	    <value>2</value>
+	    <operation>/</operation>
+	</Operation>
+    </apply>
 </Operation>
 ```
 
