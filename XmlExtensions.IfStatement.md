@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.IfStatement">
-    <condition Class="SomePatchOperationBoolean">
-        <!--PatchOperationBoolean values here-->
+    <condition Class="XmlExtensions.Boolean.Something">
+        <!--XmlExtensions.Boolean.Something patch here-->
     </condition>
     <caseTrue> 
         <!--Patch operations here-->
@@ -15,7 +15,7 @@
 `XmlExtensions.IfStatement` is a patch operation that is meant to imitate the if statement that is standard in most programming languages. It takes a `PatchOperationBoolean` as input, and depending what it evaluates to, runs the patches in the `XmlContainer` `caseTrue` or `caseFalse`.
 
 # Parameters
-* `PatchOperationBoolean condition`: The condition for the if statement. Will only accept one of the patch operations listed as a `PatchOperationBoolean`. If the condition evaluates `true`, apply the patch operations under `caseTrue`, otherwise apply the operations under `caseFalse`.
+* `XmlExtensions.Boolean condition`: The condition for the if statement. Will only accept one of the patch operations listed under `XmlExtensions.Boolean`. If the condition evaluates `true`, apply the patch operations under `caseTrue`, otherwise apply the operations under `caseFalse`.
 
 * `XmlContainer caseTrue = null`: If `condition` evaluates `true`, all patch operations under this container will be applied.
 
