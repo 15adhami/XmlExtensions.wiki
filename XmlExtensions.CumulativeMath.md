@@ -3,7 +3,7 @@
     <xpath></xpath>
     <storeIn></storeIn>
     <brackets>default = {}</brackets>
-    <operation>default = ""</operation>
+    <operation></operation>
     <apply> 
         <!--Patch operations here-->
     </apply>
@@ -19,7 +19,7 @@
 
 * `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
-* `string operation = ""` The operation that you want to apply to the set of nodes in the xpath. List of operation detailed below.
+* `string operation` The operation that you want to apply to the set of nodes in the xpath. List of operations detailed below.
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
