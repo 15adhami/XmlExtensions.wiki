@@ -1,14 +1,14 @@
 ```xml
 <Operation Class="XmlExtensions.IfStatement">
-	<condition Class="SomePatchOperationBoolean">
-                <!--PatchOperationBoolean values here-->
-        </condition>
-	<caseTrue> 
-                <!--Patch operations here-->
-	</caseTrue>
-        <caseFalse> 
-                <!--Patch operations here-->
-	</caseFalse>
+    <condition Class="SomePatchOperationBoolean">
+        <!--PatchOperationBoolean values here-->
+    </condition>
+    <caseTrue> 
+        <!--Patch operations here-->
+    </caseTrue>
+    <caseFalse> 
+        <!--Patch operations here-->
+    </caseFalse>
 </Operation>
 ```
 # Description
