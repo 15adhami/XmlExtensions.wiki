@@ -43,67 +43,52 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
 ```
 And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, and create a way for the user to edit it by adding another setting to the `<settings>` list of `XmlExtensions.CreateSettings`. If you want to create a mod setting, but want to use it in your C# code rather than a patch operation, just simply call the function `XmlExtensions.XmlMod.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
-# More Examples
-The example above is very basic, but there are more things you can do with these two patch operations. Check the their documentation to see everything they can do. Below is a list of some more advanced examples.
+# Advanced Example
+The example above is very basic, but there are more things you can do with these two patch operations. Check the documentation to see everything they can do.
+
+If you use `XmlExtensions.CreateSettings` more than once with the same `modId`, then it will start appending settings to that menu. Below is an example of multiplying the hunger rate of every vegetarian animal by a user-configurable multiplier, where the user can pick a different value for every animal independently. It will even be automatically compatible with every mod that adds new animals.
+
+The reason why `PatchOperationConditional` is needed, is because some animals inherit from a parent definition, and those parent definition don't have a `defName` we can access. Hares are one such animal. 
 
 ```xml
-<Operation Class="XmlExtensions.CreateSettings">
-    <modId>newBalance</modId>
-    <label>New Balance</label>
-    <defaultSpacing>0</defaultSpacing>
-    <settings>
-	<li Class="XmlExtensions.Setting.IntAdjuster">
-	    <key>testInt</key>
-	    <label>this is label for IntAdjuster</label>
-	    <min>1</min>
-	    <countChange>2</countChange>
-	</li>
-	<li Class="XmlExtensions.Setting.Range">
-	    <key>testRange</key>
-	    <label>this is label for range</label>
-	    <min>0</min>
-	    <max>6</max>
-	</li>
-	<li Class="XmlExtensions.Setting.Slider">
-	    <key>testFloat</key>
-	    <label>this is label for slider</label>
-	    <min>0</min>
-	    <max>6</max>
-	</li>
-	<li Class="XmlExtensions.Setting.IntEntry">
-	    <key>testInt</key>
-	    <label>this is label for IntEntry</label>
-	    <multiplier>1</multiplier>
-	</li>
-	<li Class="XmlExtensions.Setting.IntAdjuster">
-	    <key>testInt</key>
-	    <label>this is label for IntAdjuster</label>
-	    <min>1</min>
-	    <countChange>2</countChange>
-	</li>			
-	<li Class="XmlExtensions.Setting.Numeric">
-	    <key>testFloat</key>
-	    <label>this is label for Numeric</label>
-	    <min>0</min>
-	    <max>6</max>
-	</li>	
-        <li Class="XmlExtensions.Setting.Textbox">
-	    <key>testInt</key>
-	    <label>this is label for Textbox</label>
-	</li>
-	<li Class="XmlExtensions.Setting.Gap">
-	    <spacing>50</spacing>
-	</li>
-	<li Class="XmlExtensions.Setting.Text">
-	    <text>this is label for Text</text>
-	</li>
-	<li Class="XmlExtensions.Setting.Checkbox">
-	    <key>testBool</key>
-	    <label>this is label for Checkbox</label>
-	    <tooltip>tip for bool</tooltip>
-	</li>
-	<li Class="XmlExtensions.Setting.ResetSettings">
-	</li>
-    </settings>
+<Operation Class = "XmlExtensions.ForEach">
+    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+    <storeIn>DEF</storeIn>
+    <apply>
+	<Operation Class = "PatchOperationConditional">
+	    <xpath>{DEF}/defName</xpath>
+	    <match Class = "XmlExtensions.CreateVariable">
+		<storeIn>defName</storeIn>
+		<value>{DEF}/defName</value>
+		<fromXml>true</fromXml>
+		<apply>
+		    <Operation Class = "XmlExtensions.UseSetting">
+			<modId>exampleMod</modId>
+			<key>{defName}Multiplier</key>
+		        <defaultValue>0.5</defaultValue>
+			<apply>
+		            <Operation Class = "XmlExtensions.PatchOperationMath">
+				<xpath>{DEF}/race/baseHungerRate</xpath>
+				<value>{{defName}Multiplier}</value>
+		                <operation>*</operation>
+			    </Operation>
+			</apply>
+		    </Operation>
+	            <Operation Class = "XmlExtensions.CreateSettings">
+			<modId>exampleMod</modId>
+			<label>Exampkle Mod</label>
+			<settings>
+			    <li Class = "XmlExtensions.Setting.Numeric">
+				<key>{defName}Multiplier</key>
+				<label>{defName} multiplier</label>
+				<min>0</min>
+			        <max>20</max>
+			    </li>
+		        </settings>
+		    </Operation>
+		</apply>
+            </match>				
+        </Operation>
+    </apply>
 </Operation>
 ```
