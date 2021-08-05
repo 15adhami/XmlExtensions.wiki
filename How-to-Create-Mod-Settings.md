@@ -54,7 +54,7 @@ The example above is very basic, but there are more things you can do with these
 
 If you use `XmlExtensions.CreateSettings` more than once with the same `modId`, then it will start appending settings to that menu. Below is an example of multiplying the hunger rate of every vegetarian animal by a user-configurable multiplier, where the user can pick a different value for every animal independently. It will even be automatically compatible with every mod that adds new animals.
 
-The reason why `PatchOperationConditional` is needed, is because some animals inherit from a parent definition, and those parent definition don't have a `defName` we can access. Hares are one such animal. 
+Using `XmlExtensions.ForEach`, this patch operation loops through every vegetarian animal, and stores the definition's xpath into `{DEF}`. Then it checks to see if that definition has a defName (some animals like hares inherit its foodType from an abstract base class, and that parent class may not have a defName given). Then it stores the name of the animal into a variable called `{defName}`. `XmlExtensions.UseSetting` is then used to create the setting. The `key` has `defName` in its value, which is how we are able to create a setting for each animal separately. In the `XmlExtensions.PatchOperationMath`, the `value` is set to `{{defName}Multiplier}`. So the variable's name is based on the variable `defName`, which is how the patch knows which multiplier to use for which animal. In the `apply` node of `XmlExtensions.CreateVariable` is `XmlExtensions.CreateSettings`. Since we are calling this patch with the same modId every time, it will append the settings to the settings window. So in summary, in every iteration of the for loop, a setting is created which is used to multiply the hunger rate of the current animal. In addition, a new setting is created in the settings window.
 
 ```xml
 <Operation Class="XmlExtensions.ForEach">
@@ -82,13 +82,11 @@ The reason why `PatchOperationConditional` is needed, is because some animals in
 		    </Operation>
 	            <Operation Class="XmlExtensions.CreateSettings">
 			<modId>exampleMod</modId>
-			<label>Exampkle Mod</label>
+			<label>Example Mod</label>
 			<settings>
-			    <li Class="XmlExtensions.Setting.Numeric">
+			    <li Class="XmlExtensions.Setting.Textbox">
 				<key>{defName}Multiplier</key>
 				<label>{defName} multiplier</label>
-				<min>0</min>
-			        <max>20</max>
 			    </li>
 		        </settings>
 		    </Operation>
