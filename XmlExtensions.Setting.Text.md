@@ -16,7 +16,7 @@
 
 * `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
 
-* `int maxHeight = -1`: The max height the text can take up in pixels. Once it is past this height, it will create a scroll bar.
+* `int maxHeight = -1`: The max height the text can take up in pixels. Once it is past this height, it will create a scroll bar. If this is negative, then it will have unbounded height.
 
 # Example
 
