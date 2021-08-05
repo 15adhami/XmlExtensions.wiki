@@ -3,6 +3,7 @@
 * Reference
 ** Patch Operations
 *** "PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
+*** "PatchOperationCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy
 *** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
 *** "PatchOperationSafeAdd":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd
 ** "Control Operations":https://github.com/15adhami/XmlExtensions/wiki/Control-Operations
