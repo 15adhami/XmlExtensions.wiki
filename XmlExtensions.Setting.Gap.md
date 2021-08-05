@@ -7,7 +7,7 @@
 `XmlExtensions.Setting.Gap` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It simply creates a vertical empty gap, counted in number of pixels.
 
 # Parameters
-* `int spacing = 12`: The size of the gap in number of pixels.
+* `int spacing = 24`: The size of the gap in number of pixels.
 
 # Example
 
