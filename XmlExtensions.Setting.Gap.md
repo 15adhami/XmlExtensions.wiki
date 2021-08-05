@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.Gap">
-    <spacing>default = 12</spacing>
+    <spacing>default = 24</spacing>
 </Operation>
 ```
 # Description
