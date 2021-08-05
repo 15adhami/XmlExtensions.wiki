@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath></xpath>
-    <forceAddLeafNodes>default = false</forceAddLeafNodes>
+    <safetyDepth>default = false</safetyDepth>
     <value>
         <!--XmlNodes here-->
     </value>
@@ -17,7 +17,7 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 
 * `XmlContainer value`: The nodes that will be added to the nodes satisfying `xpath`. If there is more than one node given in here, then it will apply the patch operation separately to each one.
 
-* `bool forceAddLeafNodes`: If this is true, then all the leaf nodes in `value` will always be added. Useful for adding elements to lists. Note that if this is false and you are trying to add an element to a list, it will likely fail since there will probably already be a `<li>` node.
+* `int safetyDepth = -1`: How deep the safety checks go. If this is negative, then it will apply the safety check to all sub-children of the nodes given in `value`.
 
 # Example
 
@@ -31,11 +31,11 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 </Operation>
 ```
 
-2. The following patch creates a `<comps>` node in the ThingDef for "someDef" if one doesn't already yet exist. Then the comp "someCompClass" is added to that `<comps>` node.
+2. The following patch creates a `<comps>` node in the ThingDef for "someDef" if one doesn't already yet exist. Then the comp "someCompClass" is added to that `<comps>` node. `safetyDepth` is 1 here because we only want to check to see if the `<comps>` node exists or not, and always want to add the comp itself.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/ThingDef[defName="someDef"]</xpath>
-    <forceAddLeafNodes>true</forceAddLeafNodes>
+    <safetyDepth>1</safetyDepth>
     <value>
         <comps>
             <li Class="someCompClass">
