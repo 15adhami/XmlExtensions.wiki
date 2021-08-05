@@ -2,6 +2,8 @@
 <Operation Class="XmlExtensions.Setting.Text">
     <text></text>
     <font>default = Small</font>
+    <tooltip>default = null</tooltip>
+    <maxHeight>default = -1</maxHeight>
 </Operation>
 ```
 # Description
@@ -11,6 +13,10 @@
 * `string text`: This is the string that will be printed to the screen.
 
 * `GameFont font = Small`: Can either be `Tiny` (18px), `Small` (22px), or `Medium` (29px).
+
+* `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
+
+* `int maxHeight = -1`: The max height the text can take up in pixels. Once it is past this height, it will create a scroll bar.
 
 # Example
 
