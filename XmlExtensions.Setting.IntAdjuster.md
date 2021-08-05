@@ -18,7 +18,7 @@ The default height of this setting, not including any extra spacing, is 24px.
 
 * `int countChange`: The amount of value to increment or decrement the value by.
 
-* `int min`: The minimum value the value can be.
+* `int min = 0`: The minimum value the value can be.
 
 # Example
 
