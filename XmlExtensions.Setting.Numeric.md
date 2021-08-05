@@ -10,6 +10,8 @@
 # Description
 `XmlExtensions.Setting.Numeric` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a textbox that only allows numeric entry, and saves it into the value associated with `ley`. It will create a new float setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
 
+The default height of this setting, not including any extra spacing, is 22px.
+
 # Parameters
 * `string key`: This is the key of the float you want to assign to this textbox.
 
