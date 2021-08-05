@@ -31,7 +31,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
 Next, you need to give the user a way to edit the setting via a settings menu. Add the following patch operation anywhere in your mod:
 ```xml
 <Operation Class="XmlExtensions.CreateSettings">
-    <modId>exampleMod</modId>
+    <modId>exampleMod</modId> <!--MUST be the same as the one entered earlier-->
     <label>Example Mod</label> <!-- This is what displays as your mod's name-->
     <settings> <!--This is where you define what settings are in the settings menu-->
         <li Class="XmlExtensions.Setting.Textbox"> <!--Can use any class from XmlExtensions.Setting-->
