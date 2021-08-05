@@ -10,7 +10,7 @@
 # Description
 `XmlExtensions.PatchOperationSafeAdd` is a patch operation that does the same thing as `PatchOperationAdd`, but if any of the nodes in `value` already exist in the node that the xpath is pointing to, then that node is skipped being added.
 
-This operation is useful if, for example, you want to add a comp to a ThingDef that may or may not already have a `<comps>` node defined. If a `<comps> node is already defined, then your comp will be added to it. If it doesn't already yet exist, it will first create a `<comps> node before adding the comp as element to the list (see example).
+This operation is useful if, for example, you want to add a comp to a ThingDef that may or may not already have a `<comps>` node defined. If a `<comps>` node is already defined, then your comp will be added to it. If it doesn't already yet exist, it will first create a `<comps>` node before adding the comp as element to the list (see example).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
