@@ -10,7 +10,7 @@
 # Parameters
 * `string text`: This is the string that will be printed to the screen.
 
-* `GameFont font = Small`: Can either be `Tiny` (18px), `Small` (22px), or `Medium` (22px).
+* `GameFont font = Small`: Can either be `Tiny` (18px), `Small` (22px), or `Medium` (29px).
 
 # Example
 
