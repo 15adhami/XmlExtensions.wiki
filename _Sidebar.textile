@@ -6,6 +6,7 @@
 *** "PatchOperationCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy
 *** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
 *** "PatchOperationSafeAdd":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd
+*** "PatchOperationSafeRemove":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeRemove
 ** "Control Operations":https://github.com/15adhami/XmlExtensions/wiki/Control-Operations
 *** "ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
 *** "ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
