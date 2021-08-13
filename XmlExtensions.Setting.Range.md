@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.Setting.Range">
     <key></key>
     <label></label>
-    <defaultValue></defaultValue>
+    <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
 </Operation>
