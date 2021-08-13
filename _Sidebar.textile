@@ -37,3 +37,4 @@
 *** "Setting.SplitColumn":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn
 *** "Setting.Text":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text
 *** "Setting.Textbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox
+** "C# Methods":https://github.com/15adhami/XmlExtensions/wiki/C%23-Methods
