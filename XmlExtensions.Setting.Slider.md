@@ -8,7 +8,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.Slider` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
+`XmlExtensions.Setting.Slider` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
 The default height of this setting, not including any extra spacing, is 44px.
 
