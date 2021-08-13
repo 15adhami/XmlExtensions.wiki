@@ -14,7 +14,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.SplitColumn` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It splits the settings menu into two columns, and puts settings on either side.
+`XmlExtensions.Setting.SplitColumn` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It splits the settings menu into two columns, and puts settings on either side. The height of the columns will automatically fit to the settings listed.
 
 # Parameters
 * `List<SettingContainer> leftCol`: The list of settings that will appear in the left column. 
