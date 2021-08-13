@@ -97,7 +97,7 @@ Using `XmlExtensions.ForEach`, this patch operation loops through every vegetari
 </Operation>
 ```
 
-If the PatchOperationCondintional fails, then the definition is currently an abstract definition, such as `BaseHare`. So we can instead create additional settings for these definitions by adding a `nomatch` case:
+If the PatchOperationConditional fails, then the definition is currently an abstract definition, such as `BaseHare`. So we can instead create additional settings for these definitions by adding a `nomatch` case:
 
 ```xml
 <Operation Class="XmlExtensions.ForEach">
