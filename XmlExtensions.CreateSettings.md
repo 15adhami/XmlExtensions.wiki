@@ -26,16 +26,5 @@ This operation only creates the settings listed and defines the settings window 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
 # Example
-Here is an example of a simple mod settings window.
-```xml
-<Operation Class="XmlExtensions.CreateSettings">
-    <modId>exampleId</modId>
-    <label>Example Mod</label>
-    <settings>
-        <li Class="XmlExtensions.Setting.Checkbox">
-            
-        </li>
-    </settings>
-</Operation>
-```
+Read "How to Create Mod Settings".
 
