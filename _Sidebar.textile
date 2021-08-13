@@ -27,7 +27,6 @@
 *** "Setting.Checkbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox
 *** "Setting.Gap":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap
 *** "Setting.GapLine":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine
-*** "Setting.IntAdjuster":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntAdjuster
 *** "Setting.IntEntry":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry
 *** "Setting.Numeric":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric
 *** "Setting.RadioButtons":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons
