@@ -16,7 +16,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
     <modId>exampleMod</modId> <!--String that XML Extensions can identify your mod with-->
-    <key>cost</key> <!--Name to identify the setting (only used internally, invisible to user)-->
+    <key>cost</key> <!--Key to identify the setting (only used internally, invisible to user)-->
     <defaultValue>500</defaultValue> <!--What you want the default value of the setting to be-->
     <apply>
         <Operation Class="PatchOperationReplace">
