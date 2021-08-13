@@ -168,3 +168,6 @@ If the PatchOperationCondintional fails, then the definition is currently an abs
     </apply>
 </Operation>
 ```
+
+The settings menu is displayed below. Of course, we should also add the name of our mod and maybe a reset to default button to the menu as well. Look at the reference to see every settings available.
+![image](https://user-images.githubusercontent.com/35755361/129330901-98f75de3-498d-4391-af47-722e3ff5bcef.png)
