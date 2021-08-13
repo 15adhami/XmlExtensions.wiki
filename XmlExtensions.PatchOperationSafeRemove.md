@@ -1,7 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeRemove">
     <xpath></xpath>
-    <log>default = false</log>
 </Operation>
 ```
 # Description
@@ -9,8 +8,6 @@
  
 # Parameters
 * `string xpath`: The xpath of the node you want to remove.
-
-* `bool log = false`: If this is true, then this operation will log the name of every node it removes.
 
 # Example
 
