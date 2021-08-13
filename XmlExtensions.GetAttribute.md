@@ -24,4 +24,4 @@
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the attribute. Then every operation defined in this container is applied.
 
 # Example
-
+See advanced example in "How to Create Mod Settings".
