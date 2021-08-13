@@ -5,7 +5,7 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
 <modDependencies>
     <li>
         <packageId>Imranfish.XMLExtensions</packageId>
-	<displayName>Xml Extensions</displayName>
+	<displayName>XML Extensions</displayName>
 	<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
     </li>
 </modDependencies>
