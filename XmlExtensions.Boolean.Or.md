@@ -17,20 +17,5 @@
 * `XmlExtensions.Boolean condition2`: This is the second boolean patch operation to be evaluated. If at least one condition returned `true`, then this operation will also return `true`; otherwise it will return `false`.
 
 # Example
-Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
-```xml
-<Operation Class="XmlExtensions.CreateVariable">
-    <storeIn>valPlasteel</storeIn>
-    <value>Defs/ThingDef[defName="Plasteel"]/statBases/Mass</value>
-    <fromXml>true</fromXml>
-    <apply>
-        <Operation Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="Gold"]/statBases/MarketValue</xpath>
-            <value>
-                <MarketValue>{valPlasteel}</MarketValue>
-            </value>
-        </Operation>
-    </apply>
-</Operation>
-```
+
 
