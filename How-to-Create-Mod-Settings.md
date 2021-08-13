@@ -47,7 +47,8 @@ All mod settings are located under the menu called "More Mod Settings" in the no
 
 Here is an image of every type of setting and how the menu looks like:
 
-![Example_Settings](https://user-images.githubusercontent.com/35755361/128186953-072d4762-3886-4a33-b611-0fb89c18199f.png)
+![image](https://user-images.githubusercontent.com/35755361/129369949-fdc286ee-9afe-411d-b344-656528d95254.png)
+
 
 # Advanced Example
 The example above is very basic, but there are more things you can do with these two patch operations. Check the documentation to see everything they can do.
