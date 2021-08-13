@@ -22,7 +22,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
         <Operation Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
             <value>
-                <baseCost>{cost}</baseCost>
+                <baseCost>{cost}</baseCost> <!--Use the setting's value-->
             </value>
         </Operation>
     </apply>
