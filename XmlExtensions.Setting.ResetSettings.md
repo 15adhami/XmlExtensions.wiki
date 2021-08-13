@@ -1,0 +1,24 @@
+```xml
+<Operation Class="XmlExtensions.Setting.ResetSettings">
+    <label>default = Reset Settings</label>
+    <confirm>default = true</confirm>
+    <keys>
+        default = null
+    </keys>
+</Operation>
+```
+# Description
+`XmlExtensions.Setting.ResetSettings` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a button that reset the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear.
+
+The default height of this setting, not including any extra spacing, is 30px.
+
+# Parameters
+* `string label = "Reset Settings"`: The text that appears on the button.
+
+* `bool confirm = true`: If this is a true, a confirmation dialog will appear when the button is presseed.
+
+* `List<string> keys = null`: The list of settings that will be reset to default when this button is pressed. If this is null, then it will reset every setting.
+
+# Example
+
+
