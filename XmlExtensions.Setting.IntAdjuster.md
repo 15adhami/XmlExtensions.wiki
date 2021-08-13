@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.IntAdjuster">
     <key></key>
-    <defaultValue></defaultValue>
+    <defaultValue>default = null</defaultValue>
     <countChange></countChange>
     <min>default = 0</min>
 </Operation>
