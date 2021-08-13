@@ -96,3 +96,74 @@ Using `XmlExtensions.ForEach`, this patch operation loops through every vegetari
     </apply>
 </Operation>
 ```
+
+If the PatchOperationCondintional fails, then the definition is currently an abstract definition, such as `BaseHare`. So we can instead create additional settings for these definitions by adding a `nomatch` case:
+
+```xml
+<Operation Class="XmlExtensions.ForEach">
+    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+    <storeIn>DEF</storeIn>
+    <apply>
+	<Operation Class="PatchOperationConditional">
+	    <xpath>{DEF}/defName</xpath>
+	    <match Class="XmlExtensions.CreateVariable">
+		<storeIn>defName</storeIn>
+		<value>{DEF}/defName</value>
+		<fromXml>true</fromXml>
+		<apply>
+		    <Operation Class="XmlExtensions.UseSetting">
+			<modId>exampleMod</modId>
+			<key>{defName}Multiplier</key>
+		        <defaultValue>0.5</defaultValue>
+			<apply>
+		            <Operation Class="XmlExtensions.PatchOperationMath">
+				<xpath>{DEF}/race/baseHungerRate</xpath>
+				<value>{{defName}Multiplier}</value>
+		                <operation>*</operation>
+			    </Operation>
+			</apply>
+		    </Operation>
+	            <Operation Class="XmlExtensions.CreateSettings">
+			<modId>exampleMod</modId>
+			<label>Example Mod</label>
+			<settings>
+			    <li Class="XmlExtensions.Setting.Textbox">
+				<key>{defName}Multiplier</key>
+				<label>{defName} multiplier</label>
+			    </li>
+		        </settings>
+		    </Operation>
+		</apply>
+            </match>	
+            <nomatch Class="XmlExtensions.GetAttribute">
+                <storeIn>name</storeIn>
+		<xpath>{DEF}</xpath>
+		<attribute>Name</attribute>
+                <apply>
+                    <Operation Class="XmlExtensions.UseSetting">
+			<modId>exampleMod</modId>
+			<key>{name}Multiplier</key>
+		        <defaultValue>0.5</defaultValue>
+			<apply>
+		            <Operation Class="XmlExtensions.PatchOperationMath">
+				<xpath>{DEF}/race/baseHungerRate</xpath>
+				<value>{{name}Multiplier}</value>
+		                <operation>*</operation>
+			    </Operation>
+			</apply>
+		    </Operation>
+	            <Operation Class="XmlExtensions.CreateSettings">
+			<modId>exampleMod</modId>
+			<label>Example Mod</label>
+			<settings>
+			    <li Class="XmlExtensions.Setting.Textbox">
+				<key>{name}Multiplier</key>
+				<label>{name} multiplier</label>
+			    </li>
+		        </settings>
+		    </Operation>
+                </apply>
+        </Operation>
+    </apply>
+</Operation>
+```
