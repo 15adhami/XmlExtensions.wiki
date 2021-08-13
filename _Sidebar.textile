@@ -34,5 +34,6 @@
 *** "Setting.Range":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range
 *** "Setting.SetColor":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor
 *** "Setting.Slider":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider
+*** "Setting.SplitColumn":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn
 *** "Setting.Text":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text
 *** "Setting.Textbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox
