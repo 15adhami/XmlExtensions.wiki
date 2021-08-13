@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.IntEntry">
     <key></key>
-    <defaultValue></defaultValue>
+    <defaultValue>default = null</defaultValue>
     <multiplier>default = 1</multiplier>
 </Operation>
 ```
