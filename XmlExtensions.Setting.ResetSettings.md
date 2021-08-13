@@ -2,9 +2,7 @@
 <Operation Class="XmlExtensions.Setting.ResetSettings">
     <label>default = Reset Settings</label>
     <confirm>default = true</confirm>
-    <keys>
-        default = null
-    </keys>
+    <keys>default = null</keys>
 </Operation>
 ```
 # Description
