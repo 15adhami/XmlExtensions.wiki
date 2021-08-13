@@ -1,1 +1,15 @@
 Welcome to the XmlExtensions wiki! Use the sidebar to the right to navigate this wiki. This wiki is still a work in progress, and might be missing a few examples.
+
+If using this mod as a dependency, don't forget to include these tags in your About.xml:
+```xml
+<modDependencies>
+    <li>
+        <packageId>Imranfish.XMLExtensions</packageId>
+	<displayName>Xml Extensions</displayName>
+	<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
+    </li>
+</modDependencies>
+<loadAfter>
+    <li>Imranfish.XMLExtensions</li>
+</loadAfter>
+``` 
