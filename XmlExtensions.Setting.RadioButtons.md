@@ -13,7 +13,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.RadioButtons` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a set of radio buttons in the settings menu. Each options has a label that is printed to the user, and a value that gets assigned to the setting associated with `key`.
+`XmlExtensions.Setting.RadioButtons` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a set of radio buttons in the settings menu. Each options has a label that is printed to the user, and a value that gets assigned to the setting associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
 
 The default height of this setting, not including any extra spacing, is 28px.
 
