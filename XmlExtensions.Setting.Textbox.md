@@ -6,7 +6,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.Textbox` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a textbox that saves its string into the value associated with `key`. It will create a new string setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSettings` operation, otherwise it may be left blank.
+`XmlExtensions.Setting.Textbox` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a textbox that saves its string into the value associated with `key`. It will create a new string setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
 The default height of this setting, not including any extra spacing, is 22px.
 
