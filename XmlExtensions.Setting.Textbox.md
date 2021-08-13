@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.Setting.Textbox">
     <key></key>
     <label></label>
-    <defaultValue></defaultValue>
+    <defaultValue>default = null</defaultValue>
 </Operation>
 ```
 # Description
