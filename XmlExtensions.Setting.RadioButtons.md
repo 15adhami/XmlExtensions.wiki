@@ -20,7 +20,7 @@ The default height of this setting, not including any extra spacing, is 28px.
 # Parameters
 * `string key`: This is they key of the setting value you want to assign to this range assignor.
 
-* `string defaultValue`: the default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
+* `string defaultValue`: the default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSettings` operation.
 
 * `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in `XmlExtensions.CreateSettings`.
 
