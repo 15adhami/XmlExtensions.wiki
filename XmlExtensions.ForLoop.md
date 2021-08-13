@@ -31,5 +31,4 @@ The variable defined by `storeIn` and `brackets` is iterated starting from the l
 * `int increment = 1`: This value gets added to the iterator at the end of every iteration. If this value is negative, then the iterator starts from `from - 1` and goes down to `to`. 
 # Example:
 
-I can't think of a use for this. Someone might need it at some point.
 
