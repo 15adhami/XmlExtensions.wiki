@@ -23,7 +23,7 @@
 ** Mod Settings
 *** "CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
 *** "UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
-** "Setting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting
+** Setting
 *** "Setting.Checkbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox
 *** "Setting.Gap":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap
 *** "Setting.GapLine":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine
