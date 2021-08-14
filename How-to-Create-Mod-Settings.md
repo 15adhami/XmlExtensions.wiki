@@ -52,25 +52,13 @@ Here is an image of every type of setting and how the menu looks like:
 # Toggleable Patch
 Using `XmlExtensions.UseSetting` and `XmlExtensions.IfStatement`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
-<Operation Class="XmlExtensions.UseSetting">
+<Operation Class="XmlExtensions.OptionalPatch">
     <modId>exampleMod</modId>
     <key>toggle</key>
     <defaultValue>true</defaultValue>
-    <apply>
-        <Operation Class="XmlExtensions.IfStatement">
-            <condition Class="XmlExtensions.Boolean.Comparision">
-                <value1>{toggle}</value1>
-                <value2>true</value2>
-                <relation>eq</relation>
-                <nonNumeric>true</nonNumeric>
-            </condition>
-            <caseTrue>
-                <Operation Class="SomePatchOperation">
-                    <!--Patch code here-->
-                </Operation>
-            </caseTrue>
-        </Operation>
-    </apply>
+    <caseTrue Class="SomePatchOperation">
+        <!--Patch code here-->
+    </caseTrue>
 </Operation>
 
 <Operation Class="XmlExtensions.CreateSettings">
