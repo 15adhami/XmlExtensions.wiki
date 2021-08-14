@@ -7,6 +7,7 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
         <packageId>Imranfish.XMLExtensions</packageId>
 	<displayName>XML Extensions</displayName>
 	<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl>
     </li>
 </modDependencies>
 <loadAfter>
