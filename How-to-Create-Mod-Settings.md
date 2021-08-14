@@ -58,7 +58,7 @@ Using `XmlExtensions.UseSetting` and `XmlExtensions.IfStatement`, it is possible
     <defaultValue>true</defaultValue>
     <apply>
         <Operation Class="XmlExtensions.IfStatement">
-            <condition Class="XmlExtensions.Comparision">
+            <condition Class="XmlExtensions.Boolean.Comparision">
                 <value1>{toggle}</value1>
                 <value2>true</value2>
             </condition>
