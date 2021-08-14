@@ -22,6 +22,7 @@
 *** "GetAttribute":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute
 ** Mod Settings
 *** "CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
+*** "OptionalPatch":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch
 *** "UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
 ** Setting
 *** "Setting.Checkbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox
