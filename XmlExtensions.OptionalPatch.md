@@ -31,4 +31,4 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 # Example
 
-See [here](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#toggleable-patch)
+See [here](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#toggleable-patch).
