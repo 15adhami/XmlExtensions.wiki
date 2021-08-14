@@ -50,7 +50,7 @@ Here is an image of every type of setting and how the menu looks like:
 ![image](https://user-images.githubusercontent.com/35755361/129369949-fdc286ee-9afe-411d-b344-656528d95254.png)
 
 # Toggleable Patch
-Using `XmlExtensions.UseSetting` and `XmlExtensions.IfStatement`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
+Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>exampleMod</modId>
