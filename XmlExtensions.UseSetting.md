@@ -12,7 +12,7 @@
 # Description
 `XmlExtensions.UseSetting` allows you to use one of the values saved in your mod settings in your patch operations. You need to give `XmlExtensions` your mod's `modId`, which is a string that uniquely identifies your mod. Usually your mod name with no spaces is sufficient. You also need to supply a `key`, which is a string that identifies the setting you want to use. The setting value will be stored in a variable which is created using the `key` and `brackets`, then the operations in `apply` are run after replacing the variable with the appropriate value.
 
-If you want the value of the setting to be editable by the user, you must use `XmlExtensions.CreateSettings`. Because this is a patch operation, the changes to settings will only apply upon game reboot.
+If you want the value of the setting to be editable by the user, you must use `XmlExtensions.CreateSettings`. Because this is a patch operation, changes to settings will only apply upon game reboot.
 
 # Parameters
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
