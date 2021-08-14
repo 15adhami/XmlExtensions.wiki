@@ -61,6 +61,8 @@ Using `XmlExtensions.UseSetting` and `XmlExtensions.IfStatement`, it is possible
             <condition Class="XmlExtensions.Boolean.Comparision">
                 <value1>{toggle}</value1>
                 <value2>true</value2>
+                <relation>eq</relation>
+                <nonNumeric>true</nonNumeric>
             </condition>
             <caseTrue>
                 <Operation Class="SomePatchOperation">
