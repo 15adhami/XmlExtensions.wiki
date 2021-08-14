@@ -3,13 +3,9 @@
     <modId></modId>
     <key></key>
     <defaultValue></defaultValue>
-    <caseTrue>
-        <Operation Class="SomePatchOperation">
-        </Operation>
+    <caseTrue Class="SomePatchOperation">
     </caseTrue>
-    <caseFalse>
-        <Operation Class="SomePatchOperation">
-        </Operation>
+    <caseFalse Class="SomePatchOperation">
     </caseFalse>
 </Operation>
 ```
@@ -25,9 +21,9 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `bool defaultValue`: The default value of the mod setting. You MUST supply a value here, even if you already did in `XmlExtensions.CreateSettings`.
 
-* `XmlContainer caseTrue`: The patches in this container will be run if the setting is true. Can be skipped if no patches are needed to be run.
+* `PatchOperation caseTrue`: The patches in this container will be run if the setting is true. Can be skipped if no patches are needed to be run.
 
-* `XmlContainer caseFalse`: The patches in this container will be run if the setting is false. Can be skipped if no patches are needed to be run.
+* `PatchOperation caseFalse`: The patches in this container will be run if the setting is false. Can be skipped if no patches are needed to be run.
 
 # Example
 
