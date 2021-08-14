@@ -49,6 +49,39 @@ Here is an image of every type of setting and how the menu looks like:
 
 ![image](https://user-images.githubusercontent.com/35755361/129369949-fdc286ee-9afe-411d-b344-656528d95254.png)
 
+# Toggleable Patch
+Using `XmlExtensions.UseSetting` and `XmlExtensions.IfStatement`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
+```xml
+<Operation Class="XmlExtensions.UseSetting">
+    <modId>exampleMod</modId>
+    <key>toggle</key>
+    <defaultValue>true</defaultValue>
+    <apply>
+        <Operation Class="XmlExtensions.IfStatement">
+            <condition Class="XmlExtensions.Comparision">
+                <value1>{toggle}</value1>
+                <value2>true</value2>
+            </condition>
+            <caseTrue>
+                <Operation Class="SomePatchOperation">
+                    <!--Patch code here-->
+                </Operation>
+            </caseTrue>
+        </Operation>
+    </apply>
+</Operation>
+
+<Operation Class="XmlExtensions.CreateSettings">
+    <modId>exampleMod</modId>
+    <label>Example Mod</label>
+    <settings>
+        <li Class="XmlExtensions.Setting.Checkbox">
+            <key>toggle</key>
+            <label>Apply patch?</label>
+        </li>
+    </settings>
+</Operation>
+```
 
 # Advanced Example
 The example above is very basic, but there are more things you can do with these two patch operations. Check the documentation to see everything they can do.
