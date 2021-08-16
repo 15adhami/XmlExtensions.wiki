@@ -14,7 +14,7 @@ The default height of this setting, not including any extra spacing, is 28px.
 # Parameters
 * `string key`: This is they key of the setting value you want to assign to this range assignor.
 
-* `IntRange defaultValue`: the default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
+* `IntRange defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
 * `int min`: The minimum value of the slider.
 
