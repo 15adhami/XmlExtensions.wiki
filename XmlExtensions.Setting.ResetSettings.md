@@ -13,7 +13,7 @@ The default height of this setting, not including any extra spacing, is 30px.
 # Parameters
 * `string label = "Reset Settings"`: The text that appears on the button.
 
-* `bool confirm = true`: If this is a true, a confirmation dialog will appear when the button is presseed.
+* `bool confirm = true`: If this is true, a confirmation dialog will appear when the button is pressed.
 
 * `List<string> keys = null`: The list of settings that will be reset to default when this button is pressed. If this is null, then it will reset every setting.
 
