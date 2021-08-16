@@ -13,9 +13,9 @@ The default height of this setting, not including any extra spacing, is 24px.
 # Parameters
 * `string key`: This is they key of the float you want to assign to this slider.
 
-* `int defaultValue`: the default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
+* `string defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
-* `int multiplier`: Multiplies to button values. The default values allow the user to increment or decrement the value by either 1 or 10.
+* `int multiplier = 1`: Multiplies to button values. The default values allow the user to increment or decrement the value by either 1 or 10.
 
 # Example
 
