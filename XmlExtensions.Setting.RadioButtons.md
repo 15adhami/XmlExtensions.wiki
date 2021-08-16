@@ -18,7 +18,7 @@
 The default height of each button, not including any extra spacing, is 28px.
 
 # Parameters
-* `string key`: This is they key of the setting value you want to assign to this range assignor.
+* `string key`: This is the key of the setting that will be assigned values.
 
 * `string defaultValue`: the default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSettings` operation.
 
