@@ -43,7 +43,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
 ```
 And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of `XmlExtensions.CreateSettings`. If you want to create a mod setting, but want to use it in your C# code rather than a patch operation, just simply call the function `XmlExtensions.XmlMod.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
-All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings. Whenever I figure out a way to make them appear in the normal mod settings menu, I will implement it.
+All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings.
 
 Here is an image of every type of setting and how the menu looks like:
 
