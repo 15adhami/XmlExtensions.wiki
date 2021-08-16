@@ -1,7 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.Range">
     <key></key>
-    <label></label>
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
