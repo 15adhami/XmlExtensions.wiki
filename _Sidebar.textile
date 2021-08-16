@@ -33,6 +33,7 @@
 *** "Setting.RadioButtons":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons
 *** "Setting.Range":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range
 *** "Setting.ResetSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings
+*** "Setting.ScrollView":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView
 *** "Setting.SetColor":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor
 *** "Setting.Slider":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider
 *** "Setting.SplitColumn":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn
