@@ -1,0 +1,26 @@
+```xml
+<Operation Class="XmlExtensions.Setting.ToggleableSettings">
+    <key></key>
+    <caseTrue>
+        <li Class="XmlExtensions.Setting.SomeSetting">
+        </li>
+    </caseTrue>
+    <caseFalse>
+        <li Class="XmlExtensions.Setting.SomeSetting">
+        </li>
+    </caseFalse>
+</Operation>
+```
+# Description
+`XmlExtensions.Setting.ToggleableSettings` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It will check to see whether a setting is true or false, and display settings depending on that value. It is useful, for example, if you want to enable/disable a certain feature of a mod, but only want to display the settings for that feature if the feature is enabled.
+
+# Parameters
+* `string key`: The boolean setting that will be checked.
+
+* `List<SettingContainer> caseTrue`: The list of settings that will be displayed if the setting associated with `key` is true.
+
+* `List<SettingContainer> caseFalse`: The list of settings that will be displayed if the setting associated with `key` is false.
+
+# Example
+
+
