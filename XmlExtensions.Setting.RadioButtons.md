@@ -18,7 +18,7 @@
 The default height of each button, not including any extra spacing, is 28px.
 
 # Parameters
-* `string key`: This is the key of the setting that will is associated with the radio buttons.
+* `string key`: This is the key of the setting that will be associated with the radio buttons.
 
 * `string defaultValue`: the default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSettings` operation.
 
