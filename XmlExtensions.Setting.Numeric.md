@@ -17,7 +17,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `string label`: This string is printed next to the textbox.
 
-* `string defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
+* `float defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
 * `float min`: The minimum value the value can be.
 
