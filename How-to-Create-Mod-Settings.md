@@ -71,6 +71,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
 
 # Another Example
 Here is an image of an example mod settings window and the xml code required to produce it:
+
 ![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
 ```xml
 <Operation Class="XmlExtensions.CreateSettings">
