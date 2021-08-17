@@ -16,6 +16,7 @@
 *** "Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
 *** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
 *** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
+*** "Boolean.Xor":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor
 ** Data Operations
 *** "CreateVariable":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable
 *** "CumulativeMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath
