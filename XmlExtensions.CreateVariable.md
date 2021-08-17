@@ -24,13 +24,13 @@ The string that is stored in `value` will be placed into the variable defined by
 
 * `string value`: This is the value that will be stored in the variable. If `value2` is also defined, then the mathematical operation given by `operation` will be applied to both of these values.
 
-* `string value2 = ""`: If this is given, then the mathematical operation given by `operation` will be applied to both of these values.
+* `string value2 = null`: If this is given, then the mathematical operation given by `operation` will be applied to both of these values.
 
 * `bool fromXml = false`: If this is `true`, then `value` will be interpreted as an xpath to an `XmlNode` containing a value.
 
 * `bool fromXml2 = false`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` containing a value.
 
-* `string operation = ""` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
+* `string operation = null` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
