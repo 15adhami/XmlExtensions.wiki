@@ -2,6 +2,7 @@
 <Operation Class="XmlExtensions.Setting.Text">
     <text></text>
     <font>default = Small</font>
+    <anchor>default = Left</anchor>
     <tooltip>default = null</tooltip>
 </Operation>
 ```
@@ -15,8 +16,10 @@ The height of this setting depends on `font`. Currently multi-line text doesn't 
 
 * `GameFont font = Small`: Can either be `Tiny` (18px), `Small` (22px), or `Medium` (29px).
 
+* `string anchor = Left`: The alignment of the text.
+
 * `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
 
 # Example
 
-
+Read "How to Create Mod Settings"
