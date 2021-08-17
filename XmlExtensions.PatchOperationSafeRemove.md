@@ -10,4 +10,9 @@
 * `string xpath`: The xpath of the node you want to remove.
 
 # Example
-
+The following patch removes the skill level requirement for planting healroot, and won't throw an error even if another mod already removed it:
+```xml
+<Operation Class="XmlExtensions.PatchOperationSafeRemove">
+    <xpath>Defs/ThingDef[defName="Plant_Healroot"]/plant/sowMinSkill</xpath>
+</Operation>
+```
