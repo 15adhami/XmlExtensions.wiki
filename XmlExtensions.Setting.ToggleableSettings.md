@@ -23,4 +23,4 @@
 
 # Example
 
-
+Read "How to Create Mod Settings"
