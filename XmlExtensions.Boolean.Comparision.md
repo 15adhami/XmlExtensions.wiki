@@ -2,7 +2,8 @@
 <Operation Class="XmlExtensions.Boolean.Comparision">
     <value1></value1>
     <value2></value2>
-    <fromXml>default = false</fromXml>
+    <fromXml1>default = false</fromXml1>
+    <fromXml2>default = false</fromXml2>
     <nonNumeric>default = false</nonNumeric>
     <relation></relation>
     <logic>default = "and"</logic>
