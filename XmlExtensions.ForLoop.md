@@ -38,7 +38,7 @@ Here is a generic example of how to use this operation:
     <apply>
         <Operation Class="SomePatchOperation">
         </Operation>
-        <!--All occurrences of {i} will be replaces by the current value-->
+        <!--All occurrences of {i} will be replaced by the current value-->
     </apply>
 </Operation>
 ```
