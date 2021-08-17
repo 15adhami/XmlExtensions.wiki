@@ -25,4 +25,4 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 # Example
 
-
+Read "How to Create Mod Settings"
