@@ -52,8 +52,10 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
     <modId>exampleMod</modId>
     <key>toggle</key>
     <defaultValue>true</defaultValue>
-    <caseTrue Class="SomePatchOperation">
-        <!--Patch code here-->
+    <caseTrue>
+        <Operation Class="SomePatchOperation">
+        </Operation>
+        <!--As many patches as you want-->
     </caseTrue>
 </Operation>
 
