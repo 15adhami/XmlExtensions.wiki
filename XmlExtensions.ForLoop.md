@@ -30,5 +30,15 @@ The variable defined by `storeIn` and `brackets` is iterated starting from the l
 
 * `int increment = 1`: This value gets added to the iterator at the end of every iteration. If this value is negative, then the iterator starts from `from - 1` and goes down to `to`. 
 # Example:
-
-
+Here is a generic example of how to use this operation:
+```xml
+<Operation Class="XmlExtensions.ForLoop">
+    <from>0</from>
+    <to>4</to>
+    <apply>
+        <Operation Class="SomePatchOperation">
+        </Operation>
+        <!--All occurrences of {i} will be replaces by the current value-->
+    </apply>
+</Operation>
+```
