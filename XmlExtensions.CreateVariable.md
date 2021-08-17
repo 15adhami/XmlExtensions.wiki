@@ -3,10 +3,10 @@
     <storeIn></storeIn>
     <brackets>default = {}</brackets>
     <value></value>
-    <value2>default = ""</value2>
+    <value2>default = null</value2>
     <fromXml>default = false</fromXml>
     <fromXml2>default = false</fromXml2>
-    <operation>default = ""</operation>
+    <operation>default = null</operation>
     <apply> 
         <!--Patch operations here-->
     </apply>
