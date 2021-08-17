@@ -2,8 +2,8 @@
 <Operation Class="XmlExtensions.UseSetting">
     <modId></modId>
     <key></key>
-    <brackets>default = {}</brackets>
     <defaultValue></defaultValue>
+    <brackets>default = {}</brackets>    
     <apply>
         <!--Patch operations here-->
     </apply>
@@ -21,9 +21,9 @@ If you want the value of the setting to be editable by the user, you must use `X
 
 * `string key`: A string that identifies the mod setting value.
 
-* `string brackets`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
-
 * `string defaultValue`: The default value of the mod setting. You MUST supply a value here, even if you already did in `XmlExtensions.CreateSettings`.
+
+* `string brackets = {}`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
 * `XmlContainer apply`: The patch operations in this container will be run, after replacing all occurrences of the variable with the value stored in the mod setting.
 
