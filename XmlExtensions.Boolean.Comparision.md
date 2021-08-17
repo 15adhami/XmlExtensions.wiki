@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.Boolean.Comparision">
     <value1></value1>
-    <value2><value2>
+    <value2></value2>
     <fromXml>default = false</fromXml>
     <nonNumeric>default = false</nonNumeric>
     <relation></relation>
