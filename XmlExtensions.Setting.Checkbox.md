@@ -16,7 +16,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `string label`: This string will be printed next to the checkbox.
 
-* `bool defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
+* `bool defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` operation. This is generally only used if the setting will only be accessed with C# code.
 
 * `string tooltip = null`: This will be displayed when the user hovers their mouse over this setting.
 
