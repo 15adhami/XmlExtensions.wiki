@@ -55,7 +55,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
     <caseTrue>
         <Operation Class="SomePatchOperation">
         </Operation>
-        <!--As many patches as you want-->
+        <!--As many operations as you want-->
     </caseTrue>
 </Operation>
 
