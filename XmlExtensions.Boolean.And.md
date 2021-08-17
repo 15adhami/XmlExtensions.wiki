@@ -17,5 +17,5 @@
 * `XmlExtensions.Boolean condition2`: This is the second boolean patch operation to be evaluated. If both returned `true`. then this operation will return `true`, otherwise it will return `false`.
 
 # Example
-
+Look [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement#example).
 
