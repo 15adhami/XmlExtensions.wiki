@@ -4,10 +4,10 @@
     <key></key>
     <defaultValue></defaultValue>
     <caseTrue>
-        <!--Patches here-->
+        <!--Patch operations here-->
     </caseTrue>
     <caseFalse>
-        <!--Patches here-->
+        <!--Patch operations here-->
     </caseFalse>
 </Operation>
 ```
