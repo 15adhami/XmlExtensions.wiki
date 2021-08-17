@@ -16,5 +16,11 @@
 * `bool childNodes = false`: If this is true, only the children of the node referenced by the xpath will be copied, instead of the entire node. For example, you can copy all the comps of one ThingDef and paste them into the comps of another ThingDef.
 
 # Example
-
-
+Here is an example of copying all the `comps` of one ThingDef to another:
+```xml
+<Operation Class="XmlExtensions.PatchOperationCopy">
+    <xpath>Defs/ThingDef[defName="someDef1"]/comps</xpath>
+    <paste>Defs/ThingDef[defName="someDef2"]/comps</paste>
+    <childNodes>true</childNodes>
+</Operation>
+```
