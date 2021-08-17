@@ -21,7 +21,7 @@ This operation only creates the settings listed and defines the settings window 
 
 * `string label`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod.
 
-* `string defaultSpacing`: The default spacing in pixels between settings in your mod setting window. Individual settings may override this value.
+* `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window. Individual settings may override this value.
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
