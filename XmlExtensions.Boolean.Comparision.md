@@ -2,10 +2,10 @@
 <Operation Class="XmlExtensions.Boolean.Comparision">
     <value1></value1>
     <value2></value2>
+    <relation></relation>
     <fromXml1>default = false</fromXml1>
     <fromXml2>default = false</fromXml2>
-    <nonNumeric>default = false</nonNumeric>
-    <relation></relation>
+    <nonNumeric>default = false</nonNumeric>    
     <logic>default = "and"</logic>
 </Operation>
 ```
