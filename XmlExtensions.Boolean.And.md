@@ -1,9 +1,9 @@
 ```xml
 <Operation Class="XmlExtensions.Boolean.And">
-    <condition1 Class=XmlExtensions.Boolean.Something> 
+    <condition1 Class="XmlExtensions.Boolean.Something"> 
         <!--XmlExtensions.Boolean code here-->
     </condition1>
-    <condition2 Class=XmlExtensions.Boolean.Something> 
+    <condition2 Class="XmlExtensions.Boolean.Something"> 
         <!--XmlExtensions.Boolean code here-->
     </condition2>
 </Operation>
