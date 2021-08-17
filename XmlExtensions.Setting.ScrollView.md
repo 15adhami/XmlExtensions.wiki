@@ -13,7 +13,7 @@
 # Parameters
 * `int height`: The height of the ScrollView in pixels.
 
-* `List<SettingContainer> settings`: The list of settings that will be displayed in the ScrollView.
+* `List<XmlExtensions.Setting> settings`: The list of settings that will be displayed in the ScrollView.
 
 # Example
 
