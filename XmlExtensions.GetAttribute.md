@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.GetAttribute` is a patch operation that allows you to get an attribute of any `XmlNode` and store it into a variable to reference later. This can be useful to get the `Name` or `comp` of a node, for example.
+`XmlExtensions.GetAttribute` is a patch operation that allows you to get an attribute of any `XmlNode` and store it into a variable to reference later. This can be useful to get the `Name` or `Class` of a node, for example.
 
 # Parameters
 * `string xpath`: xpath of the node you want to get the attribute of.
