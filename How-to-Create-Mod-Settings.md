@@ -45,10 +45,6 @@ And that's it! Your patch operation is now using a mod setting that the user can
 
 All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings.
 
-Here is an image of every type of setting and how the menu looks like:
-
-![image](https://user-images.githubusercontent.com/35755361/129369949-fdc286ee-9afe-411d-b344-656528d95254.png)
-
 # Toggleable Patch
 Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
@@ -69,6 +65,81 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
             <key>toggle</key>
             <label>Apply patch?</label>
         </li>
+    </settings>
+</Operation>
+```
+
+# Another Example
+Here is an image of an example mod settings window and the xml code required to produce it:
+![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
+```xml
+<Operation Class="XmlExtensions.CreateSettings">
+    <modId>exampleMod</modId>
+    <label>Example Mod</label>
+    <settings>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>Example Mod</text>
+	    <font>Medium</font>
+	    <anchor>Middle</anchor>
+	</li>
+	<li Class="XmlExtensions.Setting.GapLine"/>
+	<li Class="XmlExtensions.Setting.SetColor">
+	    <color>(255,255,0)</color>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>You can change the color of anything</text>
+	    <anchor>Middle</anchor>
+	</li>
+	<li Class="XmlExtensions.Setting.Slider">
+	    <key>testFloat</key>
+	    <defaultValue>1.5</defaultValue>
+	    <label>Selected value: {testFloat}</label>
+	    <min>0</min>
+	    <max>6</max>
+	</li>
+	<li Class="XmlExtensions.Setting.SetColor"/>
+	<li Class="XmlExtensions.Setting.SplitColumn">
+	    <leftCol>					
+		<li Class="XmlExtensions.Setting.Checkbox">
+		    <key>checkbox1</key>
+	            <label>Checkbox 1</label>
+		    <defaultValue>true</defaultValue>
+		</li>
+		<li Class="XmlExtensions.Setting.Checkbox">
+		    <key>checkbox2</key>
+		    <label>Checkbox 2</label>
+		    <defaultValue>false</defaultValue>
+		</li>
+	    </leftCol>
+	    <rightCol>
+		<li Class="XmlExtensions.Setting.Textbox">
+		    <key>text1</key>
+		    <label>Textbox 1</label>
+		    <defaultValue>some text</defaultValue>
+		</li>
+		<li Class="XmlExtensions.Setting.Textbox">
+		    <key>text2</key>
+		    <label>Textbox 2</label>
+		    <defaultValue>more text</defaultValue>
+		</li>
+	    </rightCol>
+	</li>
+	<li Class="XmlExtensions.Setting.Gap"/>
+	<li Class="XmlExtensions.Setting.RadioButtons">
+	    <key>testStr</key>
+	    <defaultValue>1</defaultValue>
+	    <buttons>
+		<li>
+		    <label>Option 1</label>
+		    <value>1</value>
+		</li>
+		<li>
+		    <label>Option 2</label>
+		    <value>2</value>
+		</li>
+	    </buttons>
+	</li>
+	<li Class="XmlExtensions.Setting.ResetSettings" />
     </settings>
 </Operation>
 ```
