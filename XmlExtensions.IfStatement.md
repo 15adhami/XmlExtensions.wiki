@@ -22,4 +22,20 @@
 * `XmlContainer caseFalse = null`: If `condition` evaluates `false`, all patch operations under this container will be applied.
 
 # Example
+Here is a generic example of how to use this operation:
 
+```xml
+<Operation Class="XmlExtensions.IfStatement">
+    <condition Class="XmlExtensions.Boolean.Comparision">
+        <!--XmlExtensions.Boolean.Comparision parameters here-->
+    </condition>
+    <caseTrue> 
+        <Operation Class="SomePatchOperation">
+        </Operation>
+    </caseTrue>
+    <caseFalse> 
+        <Operation Class="SomePatchOperation">
+        </Operation>
+    </caseFalse>
+</Operation>
+```
