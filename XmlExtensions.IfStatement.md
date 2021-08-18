@@ -22,6 +22,9 @@
 * `XmlContainer caseFalse = null`: If `condition` evaluates `false`, all patch operations under this container will be applied.
 
 # Example
+This operation is useful if you are using radio buttons to select between many different patches.
+
+
 Here is a (kind of pointless) example of using this operation to set the value of gold to 20 if the baseCose of the recurve bow research is equal to 400:
 
 ```xml
