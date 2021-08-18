@@ -7,6 +7,7 @@
         <li>
             <label></label>
             <value></value>
+            <tooltip>default = null</tooltip>
         </li>
         <!--All buttons listed here-->
     </buttons>
