@@ -9,7 +9,7 @@
 # Description
 `XmlExtensions.Setting.Text` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It simply prints whatever is in `text` to the mod settings window.
 
-The height of this setting depends on `font`.
+The height of this setting depends on `font` and how many lines the text will be. There is a spacing of 3 pixels in between each line.
 
 # Parameters
 * `string text`: This is the string that will be printed to the screen.
