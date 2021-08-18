@@ -22,20 +22,23 @@
 * `XmlContainer caseFalse = null`: If `condition` evaluates `false`, all patch operations under this container will be applied.
 
 # Example
-Here is a generic example of how to use this operation:
+Here is a (kind of pointless) example of how using this operation to set the value of gold to 20 if the baseCose of the recurve bow research is equal to 400:
 
 ```xml
 <Operation Class="XmlExtensions.IfStatement">
     <condition Class="XmlExtensions.Boolean.Comparision">
-        <!--XmlExtensions.Boolean.Comparision parameters here-->
+        <value1>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</value1>
+        <fromXml1>true</fromXml1>
+        <value2>400</value2>
+        <relation>eq</relation>
     </condition>
     <caseTrue> 
-        <Operation Class="SomePatchOperation">
+        <Operation Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="Gold"]/MarketValue</xpath>
+            <value>
+                <MarketValue>20</MarketValue>
+            </value>
         </Operation>
     </caseTrue>
-    <caseFalse> 
-        <Operation Class="SomePatchOperation">
-        </Operation>
-    </caseFalse>
 </Operation>
 ```
