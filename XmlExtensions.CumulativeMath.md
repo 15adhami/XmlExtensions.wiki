@@ -39,18 +39,18 @@
 * `min`: returns the minimum of all the values
 
 # Example
-As an example, here is replacing the research cost of every research with the average of all of them:
+As an example, here is replacing the research cost of every research with the maximum of all of them:
 
 ```xml
 <Operation Class="XmlExtensions.CumulativeMath">
     <xpath>Defs/ResearchProjectDef/baseCost</xpath>
-    <storeIn>aveCost</storeIn>
-    <operation>average</operation>
+    <storeIn>maxCost</storeIn>
+    <operation>max</operation>
     <apply> 
         <Operation Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/baseCost</xpath>
             <value>
-                <baseCost>{aveCost}</baseCost>
+                <baseCost>{maxCost}</baseCost>
             </value>
         </Operation>
     </apply>
