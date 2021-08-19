@@ -1,4 +1,4 @@
-XML Extensions has a few C# methods to allow you to access and modify mod settings.
+XML Extensions has a few C# methods to allow you to access mod settings.
 
 * `string XmlExtensions.XmlMod.getSetting(string modId, string key)`: Returns the value of the setting as a string.
 
