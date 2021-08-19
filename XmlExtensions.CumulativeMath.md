@@ -28,7 +28,7 @@
 
 * `-`: is the negative of `+`
 
-* `*`: computes the total sum of every value stored in all the nodes
+* `*`: computes the total product of every value stored in all the nodes
 
 * `average`: computes average of all the values stored in all the nodes
 
