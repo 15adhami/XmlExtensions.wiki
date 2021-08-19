@@ -142,7 +142,7 @@ Here is an image of an example mod settings window and the xml code required to 
 		</li>
 	    </buttons>
 	</li>
-	<li Class="XmlExtensions.Setting.ResetSettings" />
+	<li Class="XmlExtensions.Setting.ResetSettings"/>
     </settings>
 </Operation>
 ```
