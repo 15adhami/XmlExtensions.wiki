@@ -1,5 +1,4 @@
 * "Home":https://github.com/15adhami/XmlExtensions/wiki
-* Tutorials:
 * "How to Create Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings
 * "More Examples":https://github.com/15adhami/XmlExtensions/wiki/More-examples
 * Reference
