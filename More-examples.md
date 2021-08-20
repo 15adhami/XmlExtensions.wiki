@@ -39,7 +39,8 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <defaultValue>false</defaultValue>
             <label>Remove workbench</label>
 	    <tKey>vat_epoeforked_RemoveWorkbench</tKey>
-	    <tooltip>Moves all recipes back to vanilla workbenches, existing workbenches of this mod will remain usable but no longer buildable.</tooltip>
+	    <tooltip>Moves all recipes back to vanilla workbenches, existing workbenches of this 
+                     mod will remain usable but no longer buildable.</tooltip>
 	    <tKeyTip>vat_epoeforked_RemoveWorkbenchTip</tKeyTip>
         </li>
 	<li Class="XmlExtensions.Setting.GapLine" />
@@ -52,7 +53,8 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <defaultValue>false</defaultValue>
             <label>Use vanilla item textures for artifical body parts?</label>
 	    <tKey>vat_epoeforked_VanillaItemTextures</tKey>
-	    <tooltip>Disables EPOE-Forked's textures and revert to vanilla. If you use texture packs for these, ignore this setting.</tooltip>
+	    <tooltip>Disables EPOE-Forked's textures and revert to vanilla. If you use texture
+                     packs for these, ignore this setting.</tooltip>
 	    <tKeyTip>vat_epoeforked_VanillaItemTexturesTip</tKeyTip>
         </li>
         <li Class="XmlExtensions.Setting.Checkbox">
@@ -60,7 +62,8 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <defaultValue>false</defaultValue>
             <label>Use vanilla textures for bionic eyes for the face?</label>
 	    <tKey>vat_epoeforked_VanillaBionicEyesFace</tKey>
-	    <tooltip>The affected eyes are bionic (vanilla), archotech (vanilla), advanced bionic and tactical bionic eye.</tooltip>
+	    <tooltip>The affected eyes are bionic (vanilla), archotech (vanilla), advanced bionic
+                     and tactical bionic eye.</tooltip>
 	    <tKeyTip>vat_epoeforked_VanillaBionicEyesFaceTip</tKeyTip>
         </li>
 	<li Class="XmlExtensions.Setting.GapLine" />
@@ -73,7 +76,8 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <defaultValue>false</defaultValue>
             <label>Legacy mode</label>
 	    <tKey>vat_epoeforked_LegacyMode</tKey>
-	    <tooltip>Legacy version for the production and material cost. Newer updates may make some features feel increasingly inconsistent with legacy version.</tooltip>
+	    <tooltip>Legacy version for the production and material cost. Newer updates may
+                     make some features feel increasingly inconsistent with legacy version.</tooltip>
 	    <tKeyTip>vat_epoeforked_LegacyModeTip</tKeyTip>
         </li>
         <li Class="XmlExtensions.Setting.Checkbox">
@@ -81,7 +85,8 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <defaultValue>true</defaultValue>
             <label>Original EPOE migration mode</label>
 	    <tKey>vat_epoeforked_EPOEMigration</tKey>
-	    <tooltip>Old prosthetic workbench will exist in the game for destroying to obtain and convert into the correct workbenches. Disable this once migration is complete.</tooltip>
+	    <tooltip>Old prosthetic workbench will exist in the game for destroying to obtain and
+                     convert into the correct workbenches. Disable this once migration is complete.</tooltip>
 	    <tKeyTip>vat_epoeforked_EPOEMigrationTip</tKeyTip>
 	</li>
 	<li Class="XmlExtensions.Setting.GapLine" />
