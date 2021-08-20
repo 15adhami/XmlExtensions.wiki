@@ -1,6 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
     <xpath></xpath>
+    <safetyDepth>default = -1</safetyDepth>
     <value>
         <!--XmlNodes here-->
     </value>
