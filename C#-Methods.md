@@ -8,5 +8,5 @@ XML Extensions has a few C# methods to allow you to access mod settings.
 In this example, we are getting a multiplier, which is a float, from our mod's settings.
 
 ```cs
-float multiplier= float.Parse(XmlExtensions.XmlMod.getSetting("yourModId", "muliplierKey")); 
+float multiplier = float.Parse(XmlExtensions.XmlMod.getSetting("yourModId", "muliplierKey")); 
 ```
