@@ -1,4 +1,4 @@
-XML Extensions makes it very easy to add translation support to your mod settings window. Below are the instructions for modders, and for translators:
+XML Extensions makes it very easy to add translation support to your mod settings window. It is HIGHLY recommended that you add translation support to your settings window, it only takes about a minute and even if you don't plan on adding translation, other people can write translation patches for your mod. Below are the instructions for modders and translators:
 
 # For Modders
 As a modder, your job is very simple. First create the settings window however you want. After you are done, every setting that prints text to the screen can have another tag `<tKey>` added. This will be the translation key for that piece of text. Make sure it is unique, it might be good to prepend your modId to it. However, `tKey` **cannot** contain **any** periods, you can simply replace with underscores instead if needed. In addition, any setting that has a tooltip has another tag called `<tKeyTip>` with a similar purpose. Here is adding translation support to the example mod settings window given in "How to Create Mod Settings":
