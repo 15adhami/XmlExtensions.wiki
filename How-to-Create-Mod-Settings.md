@@ -45,6 +45,8 @@ And that's it! Your patch operation is now using a mod setting that the user can
 
 All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings.
 
+Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamName.modName or steamName_modName.
+
 # Toggleable Patch
 Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
