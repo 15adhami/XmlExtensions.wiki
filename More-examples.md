@@ -1,5 +1,5 @@
 Here are some more examples:
-(page is being built)
+
 # EPOE-Forked
 Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod setting menu:
 ![image](https://user-images.githubusercontent.com/35755361/130187119-1da0f0c2-fc10-4c31-b7e9-427211716273.png)
