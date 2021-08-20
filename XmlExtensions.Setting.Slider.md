@@ -19,9 +19,9 @@ The default height of this setting, not including any extra spacing, is 44px.
 
 * `float defaultValue`: The default value of this setting. This may be skipped if you didn't use `key` in any `XmlExtensions.UseSettings` operation.
 
-* `int min`: The minimum value of the slider.
+* `float min`: The minimum value of the slider.
 
-* `int max`: The maximum value of the slider.
+* `float max`: The maximum value of the slider.
 
 # Example
 
