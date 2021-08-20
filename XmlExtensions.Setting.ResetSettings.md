@@ -19,4 +19,7 @@ The default height of this setting, not including any extra spacing, is 30px.
 
 # Example
 
-Read "How to Create Mod Settings"
+The quickest way to reset every setting with one button. Because the list of keys defaults to null, it will reset every setting.
+```xml
+<li Class="XmlExtensions.Setting.ResetSettings"/>
+```
