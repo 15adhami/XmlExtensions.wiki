@@ -5,7 +5,7 @@
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
-    <integer>default = false</integer>
+    <decimals>default = 6</decimals>
 </Operation>
 ```
 # Description
@@ -24,7 +24,7 @@ The default height of this setting, not including any extra spacing, is 44px.
 
 * `float max`: The maximum value of the slider.
 
-* `bool integer = false`: If this is true, then the slider will be restricted to integral values.
+* `int decimals = 6`: The number of decimals places to round to. Set to 0 if you want integers only.
 
 # Example
 
