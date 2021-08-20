@@ -5,6 +5,7 @@
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
+    <integer>default = false</integer>
 </Operation>
 ```
 # Description
@@ -22,6 +23,8 @@ The default height of this setting, not including any extra spacing, is 44px.
 * `float min`: The minimum value of the slider.
 
 * `float max`: The maximum value of the slider.
+
+* `bool integer = false`: If this is true, then the slider will be restricted to integral values.
 
 # Example
 
