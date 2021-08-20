@@ -1,7 +1,7 @@
 XML Extensions makes it very easy to add translation support to your mod settings window. Below are the instructions for modders, and for translators:
 
 # For Modders
-As a modder, your job is very simple. First create the settings window however you want. After you are done, every setting that prints text to the screen can have another tag `<tKey>` added. This will be the translation key for that piece of text. Make sure it is unique, it might be good to prepend your modId to it. In addition, any setting that has a tooltip has another tag called `<tKeyTip>` with a similar purpose. Here is adding translation support to the example mod settings window given in "How to Create Mod Settings":
+As a modder, your job is very simple. First create the settings window however you want. After you are done, every setting that prints text to the screen can have another tag `<tKey>` added. This will be the translation key for that piece of text. Make sure it is unique, it might be good to prepend your modId to it, however, `tKey` **cannot** contain **any** periods. In addition, any setting that has a tooltip has another tag called `<tKeyTip>` with a similar purpose. Here is adding translation support to the example mod settings window given in "How to Create Mod Settings":
 ```xml
 <Operation Class="XmlExtensions.CreateSettings">
     <modId>exampleMod</modId>
@@ -11,7 +11,7 @@ As a modder, your job is very simple. First create the settings window however y
 	    <text>Example Mod</text>
 	    <font>Medium</font>
 	    <anchor>Middle</anchor>
-            <tKey>exampleMod.title</tKey>
+            <tKey>exampleMod_title</tKey>
 	</li>
 	<li Class="XmlExtensions.Setting.GapLine"/>
 	<li Class="XmlExtensions.Setting.SetColor">
@@ -20,7 +20,7 @@ As a modder, your job is very simple. First create the settings window however y
 	<li Class="XmlExtensions.Setting.Text">
 	    <text>You can change the color of anything</text>
 	    <anchor>Middle</anchor>
-            <tKey>exampleMod.text1</tKey>
+            <tKey>exampleMod_text1</tKey>
 	</li>
 	<li Class="XmlExtensions.Setting.Slider">
 	    <key>testFloat</key>
@@ -28,7 +28,7 @@ As a modder, your job is very simple. First create the settings window however y
 	    <label>Selected value: {testFloat}</label>
 	    <min>0</min>
 	    <max>6</max>
-            <tKey>exampleMod.sliderText</tKey>
+            <tKey>exampleMod_sliderText</tKey>
 	</li>
 	<li Class="XmlExtensions.Setting.SetColor"/>
 	<li Class="XmlExtensions.Setting.SplitColumn">
@@ -37,13 +37,13 @@ As a modder, your job is very simple. First create the settings window however y
 		    <key>checkbox1</key>
 	            <label>Checkbox 1</label>
 		    <defaultValue>true</defaultValue>
-                    <tKey>exampleMod.checkbox1</tKey>
+                    <tKey>exampleMod_checkbox1</tKey>
 		</li>
 		<li Class="XmlExtensions.Setting.Checkbox">
 		    <key>checkbox2</key>
 		    <label>Checkbox 2</label>
 		    <defaultValue>false</defaultValue>
-                    <tKey>exampleMod.checkbox2</tKey>
+                    <tKey>exampleMod_checkbox2</tKey>
 		</li>
 	    </leftCol>
 	    <rightCol>
@@ -51,13 +51,13 @@ As a modder, your job is very simple. First create the settings window however y
 		    <key>text1</key>
 		    <label>Textbox 1</label>
 		    <defaultValue>some text</defaultValue>
-                    <tKey>exampleMod.textbox1</tKey>
+                    <tKey>exampleMod_textbox1</tKey>
 		</li>
 		<li Class="XmlExtensions.Setting.Textbox">
 		    <key>text2</key>
 		    <label>Textbox 2</label>
 		    <defaultValue>more text</defaultValue>
-                    <tKey>exampleMod.textbox2</tKey>
+                    <tKey>exampleMod_textbox2</tKey>
 		</li>
 	    </rightCol>
 	</li>
@@ -69,12 +69,12 @@ As a modder, your job is very simple. First create the settings window however y
 		<li>
 		    <label>Option 1</label>
 		    <value>1</value>
-                    <tKey>exampleMod.button1</tKey>
+                    <tKey>exampleMod_button1</tKey>
 		</li>
 		<li>
 		    <label>Option 2</label>
 		    <value>2</value>
-                    <tKey>exampleMod.button2</tKey>
+                    <tKey>exampleMod_button2</tKey>
 		</li>
 	    </buttons>
 	</li>
@@ -88,7 +88,7 @@ XML Extensions makes the job for the translator exactly the same as if they were
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
-    <exampleMod.title>Translated title here</exampleMod.title>
+    <exampleMod_title>Translated title here</exampleMod_title>
     <!--All translated keys here-->
 </LanguageData>
 ```
