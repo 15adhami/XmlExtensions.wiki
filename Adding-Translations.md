@@ -85,6 +85,8 @@ As a modder, your job is very simple. First create the settings window however y
 
 As another reminder, **make sure your tKey and tKeyTip values are all unique from any possible other mod's keys, and you must not use any periods**. 
 
+You do not need to create a translation file for your own native language.
+
 # For Translators
 XML Extensions makes the job for the translator exactly the same as if they were translating a normal keyed mod. For example, in `Example Mod/Languages/Spanish/Keyed` there should be an XML file that contains the translated keys:
 ```xml
