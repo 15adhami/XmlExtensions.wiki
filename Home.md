@@ -1,4 +1,6 @@
-Welcome to the XML Extensions wiki! Use the sidebar to the right to navigate this wiki.
+Welcome to the XML Extensions wiki! Use the sidebar to the right to navigate the wiki.
+
+If using XML Extensions for settings, remember to mention in your mod's description that the settings are located under "More Mod Settings". XML Extensions is a new framework and users will be expecting settings to be in their normal place, so you will have to tell them manually that this menu exists in the first place. 
 
 If using this mod as a dependency, don't forget to include these tags in your About.xml:
 ```xml
