@@ -1,4 +1,4 @@
-A common error that can happen when making mods with XML Extensions is getting spammed with red errors when you open your mod's setting menu, or maybe when you are using ToggleableSettings and you show settings that were hidden. The reason this happens is because the setting doesn't have a value to be assigned to it. Let's take a look at an example that will always trigger this issue, even though the XML code looks fine:
+A common error that can happen when making mods with XML Extensions is getting spammed with red errors when you open your mod's setting menu, or maybe when you are using ToggleableSettings and you show settings that were hidden. The reason this happens is because the setting doesn't have a value that can be assigned to it. Let's take a look at an example that will always trigger this issue, even though the XML code looks fine:
 
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
