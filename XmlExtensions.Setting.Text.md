@@ -4,6 +4,9 @@
     <font>default = Small</font>
     <anchor>default = Left</anchor>
     <tooltip>default = null</tooltip>
+    <keys>
+        default = null
+    </keys>
 </Operation>
 ```
 # Description
@@ -20,6 +23,24 @@ The height of this setting depends on `font` and how many lines the text will be
 
 * `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
 
+* `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` is replaced by it's value in real-time. 
+
 # Example
 
-Read "How to Create Mod Settings"
+A basic example of printing text:
+```xml
+<li Class="XmlExtensions.Setting.Text">
+    <text>Here is some text.</text>
+</li>
+```
+
+An example of printing the values of settings in real-time:
+```xml
+<li Class="XmlExtensions.Setting.Text">
+    <text>This is the value of key1: {key1}, and this is key2: {key2}</text>
+    <keys>
+        <li>key1</li>
+        <li>key2</li>
+    </keys>
+</li>
+```
