@@ -20,4 +20,5 @@ The most common use for this operation will simply be to print to the Log for de
 ```xml
 <Operation Class="XmlExtensions.Log"/>
 ```
+Another possible use is to give an error message if an incompatible mod is detected.
 
