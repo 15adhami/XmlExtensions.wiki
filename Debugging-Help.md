@@ -1,0 +1,39 @@
+A common error that can happen when making mods with XML Extensions is getting spammed with red errors when you open your mod's setting menu, or maybe when you are using ToggleableSettings and you show settings that were hidden. The reason this happens is because the setting doesn't have a value to be assigned to. Let's take a look at an example that will always trigger this issue, even though the XML code looks fine:
+
+```xml
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>exampleMod</modId>
+    <key>exampleKey</key>
+    <defaultValue>false</defaultValue>
+    <caseTrue>
+        <Operation Class="XmlExtensions.UseSetting">
+            <modId>exampleMod</modId>
+            <key>errorKey</key>
+            <defaultValue>some value</defaultValue>
+            <apply>
+                <!--Patch operation here-->
+            </apply>
+        </Operation>
+    </caseTrue>
+</Operation>
+
+<Operation Class="XmlExtensions.CreateSettings">
+    <modId>exampleMod</modId>
+    <label>Example Mod</label>
+    <settings>
+        <li Class="XmlExtensions.Setting.Checkbox">
+            <key>exampleKey</key>
+            <label>Label here</label>
+        </li>
+        <li Class="XmlExtensions.Setting.Textbox">
+            <key>errorKey</key>
+            <label>Another label here</label>
+        </li>
+    </settings>
+</Operation>
+```
+According to the reference, this should work. We don't need to give a <defaultValue> tag to the keys in CreateSettings because we are already using them in UseSetting, and gave them default values over there.
+
+However, let's assume that we are a user who just downloaded this mod, and is booting up the game with it for the first time. The first patch operation is run and a key is created whose name is exampleKey, and it is given the value false. Because this value is false, the patch operation in caseTrue does not run at all. So next, CreateSettings is run, and your mod settings window is defined. Now when you go in game and open your settings menu, the first setting that will be drawn is the checkbox. It will be drawn with no issue, and will drawn as a false value. The next setting is the textbox corresponding to errorKey. But because the UseSetting patch operation for errorKey was never run, this key does not have a defaultValue, so XML Extensions won't know what value to print in the textbox, and an error is thrown every frame it attempts to draw the textbox.
+
+The solution to this problem is simple: just give a defaultValue to the key within UseSetting as well. Normally you don't have to give a setting a defaultValue twice, but in this situation it is mandatory. After settings are saved for every key, this error will never happen because it will always have a value to assign. Therefore, it is good practice if before you publish your mod, you try booting up the game without your mod and delete your mod's settings in XML Extension's settings menu first. Then you can include your mod back in the load order and make sure it works on it's first boot. 
