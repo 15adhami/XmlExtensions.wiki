@@ -23,7 +23,7 @@ The height of this setting depends on `font` and how many lines the text will be
 
 * `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
 
-* `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` is replaced by it's value in real-time. 
+* `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` are replaced by their values in real-time. 
 
 # Example
 
