@@ -16,3 +16,5 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
     <li>Imranfish.XMLExtensions</li>
 </loadAfter>
 ``` 
+
+[How to create mod settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)
