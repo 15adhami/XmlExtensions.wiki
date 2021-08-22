@@ -22,8 +22,8 @@ Here is a list of XPaths that might be useful as a reference:
 
 * `/Defs/ResearchProjectDef[defName="FlatscreenTelevision"]/*`: Selects all child nodes of the research project. This character is used a wildcard character.
 
-* `Defs/ResearchProjectDef[baseCost>700 and techLevel="Neolithic"]`: Can use `and` or `or` in the filters.
+* `/Defs/ResearchProjectDef[baseCost>700 and techLevel="Neolithic"]`: Can use `and` or `or` in the filters.
 
-* `Defs/ResearchProjectDef[techLevel="Neolithic"] | Defs/ResearchProjectDef[baseCost=500]`: You can use multiple xpaths by using `|`.
+* `/Defs/ResearchProjectDef[techLevel="Neolithic"] | /Defs/ResearchProjectDef[baseCost=500]`: You can use multiple xpaths by using `|`.
 
 * `/Defs/ResearchProjectDef/baseCost[text()>3200]/..`: You can use `..` to go back up to the parent node. We went down to filter the baseCost, but are now back up to the `<ResearchProjectDef>` node.
