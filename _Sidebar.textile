@@ -3,6 +3,7 @@
 * "Adding Translations":https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations
 * "More Examples":https://github.com/15adhami/XmlExtensions/wiki/More-examples
 * "Debugging Help":https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help
+* "XPath Examples":https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples
 * Reference
 ** Patch Operations
 *** "PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
