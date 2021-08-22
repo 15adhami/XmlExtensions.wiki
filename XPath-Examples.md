@@ -12,7 +12,7 @@ Here is a list of XPaths that might be useful as a reference:
 
 * `/Defs/ResearchProjectDef[defName="FlatscreenTelevision"]/prerequisites/li[text()="MicroelectronicsBasics"]`: We can also filter by the current node's inner text by using `text()`. This has the benefit of being more compatible than the previous example because it is possible that another mod added/removed some prerequisites to this research, and the one we care about is no longer the second one.
 
- * * More examples of ways to access list items: `li[first()]` selects first item. `li[last()]` selects last item. `li[position()<4]` selects the first 3 items.
+** More examples of ways to access list items: `li[first()]` selects first item. `li[last()]` selects last item. `li[position()<4]` selects the first 3 items.
 
 * `/Defs/ResearchProjectDef[prerequisites]`: Selects all ResearchProjectDef nodes that have a child node `<prerequisites>`. You can check for the existence of specific child nodes. Can also check for attributes.
 
