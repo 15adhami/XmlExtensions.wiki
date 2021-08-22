@@ -1,3 +1,5 @@
+XPath is very powerful by itself, and you may mot need to use some of XML Extension's patch operations if you can think of a smarter XPath. In addition, using better XPath's can potentially make patches run faster.
+
 Here is a list of XPaths that might be useful as a reference:
 
 * `/Defs/ThingDef/plant`: Returns the `<plant>` node of every ThingDef that has one.
