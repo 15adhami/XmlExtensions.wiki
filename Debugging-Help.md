@@ -39,3 +39,12 @@ However, let's assume that we are a user who just downloaded this mod, and is bo
 **The solution to this problem is simple: just give a defaultValue to the key within CreateSettings as well**. For simplicity, you can do this every time and you are guaranteed to never run into this issue, but you will have to do a bit of extra typing.
 
 Normally you don't have to give a setting a defaultValue twice, but in this situation it is mandatory. After settings are saved for every key, this error will never happen because it will always have a value to assign. Therefore, before you publish your mod you should try booting up the game without your mod, and delete your mod's settings in XML Extension's settings menu first. Then you can include your mod back in the load order and make sure it works on it's first boot. 
+
+This is how the corrected code should look like:
+```xml
+<li Class="XmlExtensions.Setting.Textbox">
+    <key>errorKey</key>
+    <label>Another label here</label>
+    <defaultValue>someValue</defaultValue>
+</li>
+```
