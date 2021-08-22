@@ -10,7 +10,7 @@ Here is a list of XPaths that might be useful as a reference:
 
 * `/Defs/ResearchProjectDef[techLevel="Neolithic"]/baseCost`: Returns the `<baseCost>` node of the ResearchProjectDef of all Neolithic level research. We can filter by any child node, not just defName.
 
-* `/Defs/ResearchProjectDef[defName="FlatscreenTelevision"]/prerequisites/li[2]`: Returns the second list element node of `<prerequisites>` in the ResearchProjectDef of FlatscreenTelevision. We can select elements in a list by specifying its index in brackets; xpath is 1-indexed. Note that we are filtering twice in this xpath.
+* `/Defs/ResearchProjectDef[defName="FlatscreenTelevision"]/prerequisites/li[2]`: Returns the second list element node of `<prerequisites>` in the ResearchProjectDef of FlatscreenTelevision. We can select elements in a list by specifying its index in brackets; xpath is 1-indexed.
 
 * `/Defs/ResearchProjectDef[defName="FlatscreenTelevision"]/prerequisites/li[text()="MicroelectronicsBasics"]`: We can also filter by the current node's inner text by using `text()`. This has the benefit of being more compatible than the previous example because it is possible that another mod added/removed some prerequisites to this research, and the one we care about is no longer the second one.
 
