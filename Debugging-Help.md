@@ -9,7 +9,7 @@ A common error that can happen when making mods with XML Extensions is getting s
         <Operation Class="XmlExtensions.UseSetting">
             <modId>exampleMod</modId>
             <key>errorKey</key>
-            <defaultValue>some value</defaultValue>
+            <defaultValue>someValue</defaultValue>
             <apply>
                 <!--Patch operation here-->
             </apply>
