@@ -16,7 +16,7 @@ Here is a list of XPaths that might be useful as a reference:
 
 * * More examples of ways to access list items: `li[first()]` selects first item. `li[last()]` selects last item. `li[last()-1]` selects second to last item. `li[position()<4]` selects the first 3 items.
 
-* `/Defs/ResearchProjectDef[prerequisites]`: Selects all ResearchProjectDef nodes that have a child node `<prerequisites>`. You can check for the existence of specific child nodes. Can also check for attributes.
+* `/Defs/ResearchProjectDef[prerequisites]`: Selects all ResearchProjectDef nodes that have a child node `<prerequisites>`. You can check for the existence of specific child nodes. Can also check for existence of attributes.
 
 * `/Defs/ResearchProjectDef[baseCost>2500]`: Selects all ResearchProjectDef nodes that have a base cost greater than 2500.
 
