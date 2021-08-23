@@ -26,6 +26,6 @@ Here is a list of XPaths that might be useful as a reference. These are some of 
 
 * `/Defs/ResearchProjectDef[techLevel="Neolithic"] | /Defs/ResearchProjectDef[baseCost=500]`: You can use multiple xpaths by using `|`.
 
-* `/Defs/ResearchProjectDef/baseCost[text()>3200]/..`: You can use `..` to go back up to the parent node. We went down to filter the baseCost, but are now back up to the `<ResearchProjectDef>` node.
+* `/Defs/ResearchProjectDef/baseCost[text()>3200]/..`: You can use `..` to go back up to the parent node. We went down to filter the baseCost, but are now back up to the `<ResearchProjectDef>` node. You may then use `/` and continue your xpath if needed.
 
 * `/Defs/ResearchProjectDef/baseCost[not(text()>3200)]`: not() simply negates the filter's results.
