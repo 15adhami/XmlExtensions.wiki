@@ -11,7 +11,7 @@
 The default height of this setting, not including any extra spacing, is 24px.
 
 # Parameters
-* `string key`: This is they key of the float you want to assign to this slider.
+* `string key`: This is the key of the float you want to assign to this slider.
 
 * `int defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
