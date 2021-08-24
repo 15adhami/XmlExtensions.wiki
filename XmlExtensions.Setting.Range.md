@@ -13,7 +13,7 @@
 The default height of this setting, not including any extra spacing, is 28px.
 
 # Parameters
-* `string key`: This is they key of the setting value you want to assign to this range assignor.
+* `string key`: This is the key of the setting value you want to assign to this range assignor.
 
 * `string key2 = null`: If this is provided, then the smaller value of the range will be assigned to `key`, and the larger value will be assigned to `key2`, instead of the entire range being assigned just to `key`.
 
