@@ -12,7 +12,7 @@
 The default height of this setting, not including any extra spacing, is 22px.
 
 # Parameters
-* `string key`: This is they key of the setting value you want to assign to this checkbox.
+* `string key`: This is the key of the setting value you want to assign to this checkbox.
 
 * `string label`: This string will be printed next to the checkbox.
 
