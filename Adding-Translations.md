@@ -6,6 +6,7 @@ As a modder, your job is very simple. First create the settings window however y
 <Operation Class="XmlExtensions.CreateSettings">
     <modId>exampleMod</modId>
     <label>Example Mod</label>
+    <tKey>exampleMod_title</tKey>
     <settings>
 	<li Class="XmlExtensions.Setting.Text">
 	    <text>Example Mod</text>
