@@ -14,7 +14,7 @@
 
 * `float scale = null`: If provided, will multiply the height and width by this value. Cannot be used along with `dimensions`.
 
-* `Vector2 dimensions = null`: If provided, will forcibly draw the image with these set dimensions. Cannot be used along with `scale`.
+* `Vector2 dimensions = null`: If provided, will forcibly draw the image with these set dimensions. Cannot be used along with `scale`. For example, setting this to (16,16) will draw the image 16px by 16px.
 
 * `string anchor = Middle`: Can be `Left`, `Right`, or `Middle`. Defines where the image will be drawn.
 
