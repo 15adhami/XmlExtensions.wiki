@@ -6,12 +6,13 @@
     <min></min>
     <max></max>
     <decimals>default = 6</decimals>
+    <hideLabel>default = false</hideLabel>
 </Operation>
 ```
 # Description
 `XmlExtensions.Setting.Slider` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
-The default height of this setting, not including any extra spacing, is 44px.
+The default height of this setting, not including any extra spacing, is 44px. If `hideLabel` is true, then it is 22px.
 
 # Parameters
 * `string key`: This is they key of the setting value you want to assign to this range assignor.
@@ -25,6 +26,8 @@ The default height of this setting, not including any extra spacing, is 44px.
 * `float max`: The maximum value of the slider.
 
 * `int decimals = 6`: The number of decimals places to round to. Set to 0 if you want integers only.
+
+* `bool hideLabel = false`: If this is true, then the label will not be printed.
 
 # Example
 
