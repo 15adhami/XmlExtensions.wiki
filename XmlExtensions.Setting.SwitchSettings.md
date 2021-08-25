@@ -15,7 +15,9 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.SwitchSettings` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It is a generalization of `XmlExtensions.Setting.ToggleableSettings`. You may give a key, and depending on the value of that key, it will display a different set of settings.
+`XmlExtensions.Setting.SwitchSettings` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. You may give a key, and depending on the value of that key, it will display a different set of settings.
+
+This is a generalization of `XmlExtensions.Setting.ToggleableSettings`.
 
 # Parameters
 * `string key`: The setting that will be checked.
