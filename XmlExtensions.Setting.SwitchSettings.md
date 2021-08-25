@@ -24,4 +24,4 @@
 
 # Example
 
-Read "How to Create Mod Settings"
+This is mostly useful for displaying a different set of settings depending which option is selected in a Setting.RadioButton.
