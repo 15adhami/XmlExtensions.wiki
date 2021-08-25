@@ -24,4 +24,4 @@
 
 # Example
 
-This is mostly useful for displaying a different set of settings depending which option is selected in a Setting.RadioButton.
+This is mostly useful for displaying a different set of settings depending on which option is selected in a Setting.RadioButton.
