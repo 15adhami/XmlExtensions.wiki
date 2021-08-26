@@ -7,6 +7,8 @@
     </value>
 </Operation>
 ```
+Warning: Since this won't always throw an error, it will be harder to debug.
+
 # Description
 `XmlExtensions.PatchOperationSafeAdd` is a patch operation that does the same thing as `PatchOperationAdd`, but if any of the nodes in `value` already exist in the node that the xpath is pointing to, then that node is skipped being added. Much more compatible compared to `PatchOperationAdd`.
 
