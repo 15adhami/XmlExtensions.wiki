@@ -49,6 +49,15 @@ All mod settings are located under the menu called "More Mod Settings" in the no
 
 Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamName.modName or steamName_modName.
 
+### Basic Settings
+XML Extensions has many settings for you to use in your menu. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
+
+1. `Setting.Checkbox`: Makes a checkbox that gives a boolean `true` or `false` to the key.
+2. `Setting.Gap` and `Setting.GapLine`: These simple create a gap, or create a gap with a line through it. Useful to organize your menu.
+3. `Setting.ResetSettings`: Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually. Requires one line of XML.
+4. `Setting.Slider` and `Setting.Numeric`: Used for numeric input. Can set to be float or an integer value.
+5. `Setting.Text`: Display text to the menu.
+
 # Toggleable Patch
 Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
