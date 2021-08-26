@@ -278,7 +278,7 @@ If the PatchOperationConditional fails, then the definition is currently an abst
 </Operation>
 ```
 
-The settings menu is displayed below. Of course, we should also add the name of our mod and maybe a reset to default button to the menu as well. Look at the reference to see every setting available.
+The settings menu is displayed below. Of course, we should also add the name of our mod and maybe a reset to default button to the menu as well. Look at the reference to see every setting available. One final note, if you want to patch mods that use XML Extensions for their settings, it is possible to use `XmlExtensions.UseSetting` and `XmlExtensions.OptionalPatch` with their modId and key to help write the patches.
 ![image](https://user-images.githubusercontent.com/35755361/129330901-98f75de3-498d-4391-af47-722e3ff5bcef.png)
 
 [Adding translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)
