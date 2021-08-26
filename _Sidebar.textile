@@ -46,6 +46,7 @@
 *** "Setting.Slider":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider
 *** "Setting.SplitColumn":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn 
 *** "Setting.SwitchSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings
+*** "Setting.TabView":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView
 *** "Setting.Text":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text
 *** "Setting.Textbox":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox
 *** "Setting.ToggleableSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings
