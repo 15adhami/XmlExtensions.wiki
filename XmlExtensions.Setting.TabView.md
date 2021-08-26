@@ -22,7 +22,7 @@ The height of the tab bar is 45px.
 * `List<Tab> tabs`: The list of tabs that will be displayed.
 
 # Example
-Here is a simple example of showing two tabs that display the current tab that is selected.\
+Here is a simple example of showing two tabs that display the current tab that is selected.
 
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
