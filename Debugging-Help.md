@@ -1,3 +1,9 @@
+### General Info
+While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you even detail which part of the operation failed.
+
+Don't forget that `XmlExtensions.Log` exists as well, so you may print to the log to help debug.
+
+### Issue with defaultValue
 A common error that can happen when making mods with XML Extensions is getting spammed with red errors when you open your mod's setting menu, or maybe when you are using ToggleableSettings and you show settings that were hidden. The reason this happens is because the setting doesn't have a value that can be assigned to it. Let's take a look at an example that will always trigger this issue, even though the XML code looks fine:
 
 ```xml
