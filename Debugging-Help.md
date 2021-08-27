@@ -1,5 +1,5 @@
 ## General Info
-While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you even detail which part of the operation failed. It is important to note that currently only patch operations errors will be detected and given a stack trace for. If the error is for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
+While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you even detail which part of the operation failed. It is important to note that currently only patch operation errors will be detected and given a stack trace for. If the error is for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
 
 Don't forget that `XmlExtensions.Log` exists as well, so you may print to the log to help debug.
 
