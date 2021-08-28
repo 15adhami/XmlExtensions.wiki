@@ -20,16 +20,15 @@ Warning: Since this won't always throw an error, it will be harder to debug.
 * `int safetyDepth = -1`: How deep the safety checks go. If this is negative, then it will apply the safety check to all sub-children of the nodes given in `value`.
 
 # Example
-The following patch operation adds the comp "SomeCompClass" to the ThingDef with defName "someDef". If no comps exist yet, then a `<comps>` node will be created and the comp will be inserted. If a comp already exists, then the `<comps>` node won't be added, now that we are past the safety depth, PatchOpeartionAddOrReplace will be applied on the `<li>` node, and so all other comps are replaced by the given comp (since they are all inside an `<li>` node).
+The following patch operation adds the `<ingestible>` tag to beer if it doesn't already exist. Since safetyDepth is 1, the safety checks stop there, and PatchOperationAddOrReplace is applied on the `<joy>` node, if it exists it will be replaced with 0.2, if not, it will be added with 0.2.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
-    <xpath>Defs/ThingDef[defName="someDef"]</xpath>
-    <safeyDepth>1</safetyDepth>
+    <xpath>Defs/ThingDef[defName="Beer"]</xpath>
+    <safetyDepth>1</safetyDepth>
     <value>
-        <comps>
-            <li Class="SomeCompClass">
-            </li>
-        </comps>
+        <ingestible>
+            <joy>0.20</joy>
+        </ingestible>
     </value>
 </Operation>
 ```
