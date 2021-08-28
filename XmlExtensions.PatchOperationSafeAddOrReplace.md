@@ -20,7 +20,7 @@ Warning: Since this won't always throw an error, it will be harder to debug.
 * `int safetyDepth = -1`: How deep the safety checks go. If this is negative, then it will apply the safety check to all sub-children of the nodes given in `value`.
 
 # Example
-The following patch operation adds the `<ingestible>` tag to beer if it doesn't already exist. Since safetyDepth is 1, the safety checks stop there, and PatchOperationAddOrReplace is applied on the `<joy>` node, if it exists it will be replaced with 0.2, if not, it will be added with 0.2.
+The following patch operation adds the `<ingestible>` tag to beer if it doesn't already exist. Since safetyDepth is 1, the safety checks stop there, and PatchOperationAddOrReplace is applied on the `<joy>` node; if it exists it will be replaced with 0.2, if not, it will be added with 0.2.
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
     <xpath>Defs/ThingDef[defName="Beer"]</xpath>
