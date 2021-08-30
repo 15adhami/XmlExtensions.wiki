@@ -16,7 +16,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.UseSetting` is an alternative to `XmlExtensions.UseSetting`, meant to allow you to use multiple settings at the same time. It's purpose is simply to save time and typing by not requiring you to nest multiple `XmlExtensions.UseSetting` operations.
+`XmlExtensions.UseSettings` is an alternative to `XmlExtensions.UseSetting`, meant to allow you to use multiple settings at the same time. It's purpose is simply to save time and typing by not requiring you to nest multiple `XmlExtensions.UseSetting` operations.
 
 If a setting doesn't already yet exist, one will be created.
 
