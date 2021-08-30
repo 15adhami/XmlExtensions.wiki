@@ -9,7 +9,9 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.UseSettingExternal` allows you to use values stored in vanilla mod settings in your patch operations. This is intended for modders who want to use mod settings in their patches, but don't want to use XML Extension's mod settings framework.
+`XmlExtensions.UseSettingExternal` allows you to use values stored in vanilla mod settings in your patch operations.
+
+This is intended for modders who want to use mod settings in their patches, but don't want to use XML Extension's mod settings framework.
 
 # Parameters
 * `string ModSettingsClass`: The name of the class for the mod settings. The class is the one that inherits from `Verse.ModSettings`. Don't forget to prepend your namespace.
