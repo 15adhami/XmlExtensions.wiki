@@ -28,6 +28,6 @@ Here is a list of XPaths that might be useful as a reference. These are some of 
 
 * `/Defs/ResearchProjectDef/baseCost[text()>3200]/..`: You can use `..` to go back up to the parent node. We went down to filter the baseCost, but are now back up to the `<ResearchProjectDef>` node. You may then use `/` and continue your xpath if needed.
 
-* `/Defs/ThingDef[defName="someDef"]//li`: This selects every `<li>` node from the ThingDef, even if its a child of a child, etc. The `//` character means to search for all nodes within the current node.
+* `/Defs/ThingDef[defName="someDef"]//li`: This selects every `<li>` node from the ThingDef with defName "someDef", even if its a child of a child, etc. The `//` character means to search for all nodes within the current node.
 
 * `/Defs/ResearchProjectDef/baseCost[not(text()>3200)]`: not() simply negates the filter's results.
