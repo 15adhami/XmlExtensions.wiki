@@ -5,7 +5,7 @@
     <fields>
         <li>fieldHere</li>
         <!--As many fields as you want-->
-    </fields>=   
+    </fields>
     <apply>
         <!--Patch operations here-->
     </apply>
