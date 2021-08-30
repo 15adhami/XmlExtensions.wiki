@@ -32,6 +32,7 @@
 ** Mod Settings
 *** "CreateSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateSettings
 *** "OptionalPatch":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch
+*** "OptionalPatchExternal":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatchExternal
 *** "UseSetting":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting
 *** "UseSettingExternal":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingExternal
 *** "UseSettings":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettings
