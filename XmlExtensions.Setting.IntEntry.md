@@ -3,6 +3,8 @@
     <key></key>
     <defaultValue>default = null</defaultValue>
     <multiplier>default = 1</multiplier>
+    <min>default = null</min>
+    <max>default = null</max>
 </Operation>
 ```
 # Description
@@ -16,6 +18,10 @@ The default height of this setting, not including any extra spacing, is 24px.
 * `int defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
 * `int multiplier = 1`: Multiplies the button values. The default values allow the user to increment or decrement the value by either 1 or 10.
+
+* `int min = null`: If provided, this will be the minimum value for the IntEntry.
+
+* `int max = null`: If provided, this will be the maximum value for the IntEntry.
 
 # Example
 
