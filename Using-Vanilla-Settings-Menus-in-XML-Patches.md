@@ -5,12 +5,12 @@ You just need to use `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch`
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>yourModId</modId>
     <key>keyHere</key>
-    <defaultValue>someValue</defaultValue>
-    <apply>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
         <Operation Class="SomePatchOperation">
         </Operation>
         <!--As many operations as you want-->
-    </apply>
+    </caseTrue>
 </Operation>
 ```
 Now to tell XML Extensions what value to use, you must use the following two C# methods:
