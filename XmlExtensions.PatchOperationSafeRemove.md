@@ -3,7 +3,7 @@
     <xpath></xpath>
 </Operation>
 ```
-Warning: Since this won't always throw an error, it will be harder to debug.
+Warning: Since this will never throw an error, it will be harder to debug.
 
 # Description
 `XmlExtensions.PatchOperationSafeRemove` is a patch operation that removes every node that matches the xpath given, but if the node doesn't exist then it does nothing. It can be used to remove any nodes you want while safely avoiding errors. Much more compatible compared to `PatchOperationRemove`.
