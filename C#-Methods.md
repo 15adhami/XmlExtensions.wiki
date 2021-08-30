@@ -6,7 +6,7 @@ XML Extensions has a few C# methods to allow you to access and save mod settings
 
 * ` void XmlExtensions.SettingsManager.SetSetting(string modId, string key, string value)`: This method sets the key to the value. Set `value` to the output of any setting: checkbox, slider, etc. It does NOT save it using scribe, it will only save it temporarily while the game is running. Use `ScribeLook()` to save it permanently. Note: must be saved as a string.
 
-* `void XmlExtensions.SettingsManager.ScribeLook()`: This saves all the changes using the Scribe. You should call this method exactly one time inside your ExposeData() method in your setting menu. If you do not call this, then the next time the user restarts their game the changes you made won't be saved.
+* `void XmlExtensions.SettingsManager.ScribeLook()`: This saves all the changes using the Scribe.
 
 # Example
 In this example we are getting a multiplier, which is a float, from our mod's settings.
