@@ -1,4 +1,4 @@
-With XML Extensions, it is also possible to use vanilla settings in XML patches, if you would prefer not to use XML Extension's settings menu.
+It is also possible to use vanilla settings in XML patches, if you would prefer not to use XML Extension's settings menu.
 
 You just need to use `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` as you normally would, but don't use `XmlExtensions.CreateSettings`. Here is an example of how it should look like:
 ```xml
