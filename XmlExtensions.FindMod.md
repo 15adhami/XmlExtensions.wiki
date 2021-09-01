@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.FindMod">
-    <mod>
+    <mods>
         <li>Some Mod</li>
         <!--As many mods as you want-->
     </mods>
