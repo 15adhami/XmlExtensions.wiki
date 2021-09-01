@@ -91,6 +91,7 @@ Another use for this is applying mathematical operations on other variables. Thi
                 <Operation Class="SomePatchOperation">
                     <!--Use {decimalValue} wherever you want-->
                 </Operation>
+                <!--As many operations as you want-->
             </apply>
         </Operation>
     </apply>
