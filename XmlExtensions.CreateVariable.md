@@ -89,6 +89,7 @@ Another use for this is applying mathematical operations on other variables. Thi
             <storeIn>decimalValue</storeIn>
             <apply>
                 <Operation Class="SomePatchOperation">
+                    <!--Use {decimalValue} wherever you want-->
                 </Operation>
             </apply>
         </Operation>
