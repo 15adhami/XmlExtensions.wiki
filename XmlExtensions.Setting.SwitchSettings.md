@@ -22,7 +22,7 @@ This is a generalization of `XmlExtensions.Setting.ToggleableSettings`.
 # Parameters
 * `string key`: The setting that will be checked.
 
-* `List<SwitchSetting> cases`: The list of cases. Each case contains a list of settings to display. and a value that the key must be in order to display those settings.
+* `List<SwitchSetting> cases`: The list of cases. Each case contains a list of settings to display and a value that the key must be in order to display those settings.
 
 # Example
 
