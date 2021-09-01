@@ -75,3 +75,23 @@ Here is a simple example of setting the value of gold to be equal to the mass of
 </Operation>
 ```
 
+Another use for this is applying operations on other variables. This can be used to convert between units. You can ask for number of days or hours in your settings menu, but convert it to ticks to be used in the actual XML (days/hours are much more user-friendly compared to ticks). Here is an example of converting a percentage to a decimal:
+
+```xml
+<Operation Class="XmlExtensions.UseSetting">
+    <modId>exampleMod</modId>
+    <key>percentValue</key>
+    <apply>
+        <Operation Class=""XmlExtenions.CreateVariable>
+            <value>{percentValue}</value>
+            <value2>100</value2>
+            <operation>/</operation>
+            <storeIn>decimalValue</storeIn>
+            <apply>
+                <Operation Class="SomePatchOperation">
+                </Operation>
+            </apply>
+        </Operation>
+    </apply>
+</Operation>
+```
