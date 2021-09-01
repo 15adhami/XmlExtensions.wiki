@@ -14,6 +14,7 @@
 *** "PatchOperationSafeAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace
 *** "PatchOperationSafeRemove":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeRemove
 ** Control Operations
+*** "FindMod":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod
 *** "ForEach":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach
 *** "ForLoop":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop
 *** "IfStatement":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement
