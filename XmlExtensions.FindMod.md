@@ -28,8 +28,8 @@
 
 * `string logic = or`: Can either be `or` or `and`. If this is `or`, then only at least one mod needs to match. If this is `and`, then every mod needs to be active.
 
-* `XmlContainer caseTrue = null`: The patches in here will be applied if there is a match.
+* `XmlContainer caseTrue = null`: If provided, the patches in here will be applied if there is a match.
 
-* `XmlContainer caseFalse = null`: The patches in here will be applied if there is no match.
+* `XmlContainer caseFalse = null`: If provided, the patches in here will be applied if there is no match.
 
 # Example
