@@ -33,7 +33,7 @@
 * `XmlContainer caseFalse = null`: If provided, the patches in here will be applied if there is no match.
 
 # Example
-Here's a basic example of using it like vanilla:
+Here's a basic example of using it like vanilla `PatchOperationFindMod`:
 ```xml
 <Operation Class="XmlExtensions.FindMod">
     <mods>
