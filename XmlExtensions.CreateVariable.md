@@ -82,7 +82,7 @@ Another use for this is applying mathematical operations on other variables. Thi
     <modId>exampleMod</modId>
     <key>percentValue</key>
     <apply>
-        <Operation Class=""XmlExtenions.CreateVariable>
+        <Operation Class=""XmlExtensions.CreateVariable">
             <value>{percentValue}</value>
             <value2>100</value2>
             <operation>/</operation>
