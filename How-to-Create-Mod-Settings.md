@@ -56,8 +56,8 @@ XML Extensions has many settings for you to use in your menu. But in order to ju
 2. `Setting.Slider` and `Setting.Numeric`: Used for numeric input. Can set to be float or an integer value.
 3. `Setting.RadioButtons`: Display a list of radio buttons to allow the user to pick one of several options.
 4. `Setting.Text`: Display text to the menu.
-5. `Setting.Gap` and `Setting.GapLine`: These simply create a gap, or create a gap with a line through it. Useful to organize your menu.
-6. `Setting.ResetSettings`: Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually. Requires one line of XML.
+5. `Setting.Gap` and `Setting.GapLine`: These simply create a gap, or create a gap with a line through it.
+6. `Setting.ResetSettings`: Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
 
 # Toggleable Patch
 Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
