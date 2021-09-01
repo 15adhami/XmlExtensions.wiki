@@ -26,7 +26,7 @@
 
 * `bool packageId = false`: If this is true, then the list of mods will be interpreted as a list of packageIds instead of names.
 
-* `string logic = or`: Can either be `or` or `and`. If this is `or`, then only at least one mod needs to match. If this is `and`, then every mod needs to be active.
+* `string logic = or`: Can either be `or` or `and`. If this is `or`, then only at least one mod needs to be active. If this is `and`, then every mod needs to be active.
 
 * `XmlContainer caseTrue = null`: If provided, the patches in here will be applied if there is a match.
 
