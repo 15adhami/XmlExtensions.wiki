@@ -1,4 +1,4 @@
-One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Let's take a look at an example to see how.
+One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings has two parts: Using the settings in your patches, and creating a SettingsMenuDef. Let's take a look at an example to see how.
 
 # Quick Example
 Let's say that in your mod you are editing the cost of the recurve bow research project to be 500 via the following patch operation:
@@ -28,9 +28,9 @@ If you wanted to instead make the value a mod setting which the user can edit, y
     </apply>
 </Operation>
 ```
-Next, you need to give the user a way to edit the setting via a settings menu. Add the following patch operation anywhere in your mod:
+Next, you need to give the user a way to edit the setting via a settings menu. Add the following SettingsMenuDef to the `/Defs` folder of your mod:
 ```xml
-<Operation Class="XmlExtensions.CreateSettings">
+<XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId> <!--MUST be the same as the one entered earlier-->
     <label>Example Mod</label> <!-- This is what displays as your mod's name-->
     <settings> <!--This is where you define what settings are in the settings menu-->
@@ -39,9 +39,9 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
             <label>Recurve bow research cost</label>
         </li>
     </settings>
-</Operation>
+</XmlExtensions.SettingsMenuDef>
 ```
-And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of `XmlExtensions.CreateSettings`. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.XmlMod.GetSetting(string ModId, string key)`, it will return the value to you as a string.
+And that's it! Your patch operation is now using a mod setting that the user can edit. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
 In addition, it is highly recommend that after finishing writing your settings menu that you add translation support to it, it is very quick and even if you don't plan on adding translations yourself, other people can make translation patches for you.
 
@@ -73,7 +73,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
     </caseTrue>
 </Operation>
 
-<Operation Class="XmlExtensions.CreateSettings">
+<XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
@@ -82,7 +82,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
             <label>Apply patch?</label>
         </li>
     </settings>
-</Operation>
+</XmlExtensions.SettingsMenuDef>
 ```
 
 # Another Example
@@ -90,7 +90,7 @@ Here is an image of an example mod settings window and the xml code required to 
 
 ![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
 ```xml
-<Operation Class="XmlExtensions.CreateSettings">
+<XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
@@ -158,9 +158,9 @@ Here is an image of an example mod settings window and the xml code required to 
 	</li>
 	<li Class="XmlExtensions.Setting.ResetSettings"/>
     </settings>
-</Operation>
+</XmlExtensions.SettingsMenuDef>
 ```
-
+<!---
 # Dynamically Create Settings
 If you use `XmlExtensions.CreateSettings` more than once with the same `modId`, then it will start appending settings to that menu. Below is an example of multiplying the hunger rate of every vegetarian animal by a user-configurable multiplier, where the user can pick a different value for every animal independently. It will even be automatically compatible with every mod that adds new animals.
 
@@ -281,5 +281,5 @@ If the PatchOperationConditional fails, then the definition is currently an abst
 
 The settings menu is displayed below. Of course, we should also add the name of our mod and maybe a reset to default button to the menu as well. Look at the reference to see every setting available. One final note, if you want to patch mods that use XML Extensions for their settings, it is possible to use `XmlExtensions.UseSetting` and `XmlExtensions.OptionalPatch` with their modId and key to help write the patches.
 ![image](https://user-images.githubusercontent.com/35755361/129330901-98f75de3-498d-4391-af47-722e3ff5bcef.png)
-
+-->
 [Adding translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)
