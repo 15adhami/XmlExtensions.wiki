@@ -8,9 +8,9 @@
 `XmlExtensions.PatchOperationCopy` is a patch operation that copies the node referenced by the xpath, and pastes it as a child to the node referenced by the xpath in `paste`.
  
 # Parameters
-* `string xpath`: The xpath of the node you want to copy. If `childNodes` is true, then it will only copy all the children instead of the entire node.
+* `string xpath`: The xpath of the nodes you want to copy.
 
-* `string paste`: The xpath of the node you want to paste to. Must point to a single node.
+* `string paste`: The xpath of the nodes you want to paste to.
 
 # Example
 Here is an example of copying all the `comps` of one ThingDef to another:
