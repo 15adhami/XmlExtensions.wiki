@@ -4,7 +4,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.Gap` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It simply creates a vertical empty gap, counted in number of pixels.
+`XmlExtensions.Setting.Gap` is a patch operation that is meant to only be used in SettingsMenuDefs. It simply creates a vertical empty gap, counted in number of pixels.
 
 The extra spacing from 'XmlExtensions.CreateSettings' won't be applied after this setting.
 
