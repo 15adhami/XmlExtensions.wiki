@@ -14,7 +14,7 @@
 
 If a setting with `key` doesn't already yet exist, one will be created.
 
-If you want the value of the setting to be editable by the user, you must use `XmlExtensions.CreateSettings`. Because this is a patch operation, changes to settings will only apply upon restarting the game.
+If you want the value of the setting to be editable by the user, you must create a SettingsMenuDef. Because this is a patch operation, changes to settings will only apply upon restarting the game.
 
 # Parameters
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
