@@ -5,7 +5,7 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 ![image](https://user-images.githubusercontent.com/35755361/130187119-1da0f0c2-fc10-4c31-b7e9-427211716273.png)
 
 ```xml
-<Operation Class="XmlExtensions.CreateSettings">
+<XmlExtensions.SettingsMenuDef>
     <modId>vat.epoeforked</modId>
     <label>EPOE-Forked</label>
     <settings>
@@ -100,5 +100,5 @@ Written by Tarojun, this is the patch operation that creates EPOE-Forked's mod s
 	    <tKey>vat_epoeforked_ResetToApplyReminder</tKey>
 	</li>
     </settings>
-</Operation>
+</XmlExtensions.SettingsMenuDef>
 ```
