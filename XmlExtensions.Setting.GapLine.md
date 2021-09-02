@@ -5,7 +5,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.GapLine` is a patch operation that is meant to only be used in SettingsMenuDefs. It simply creates a vertical empty gap, and places a horizontal line through the middle of it.
+`XmlExtensions.Setting.GapLine` is a setting that is meant to only be used in SettingsMenuDefs. It simply creates a vertical empty gap, and places a horizontal line through the middle of it.
 
 The extra spacing from 'XmlExtensions.CreateSettings' won't be applied after this setting.
 
