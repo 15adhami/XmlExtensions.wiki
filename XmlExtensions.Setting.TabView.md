@@ -14,7 +14,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.TabView` is a patch operation that is meant to only be used in `XmlExtensions.CreateSettings`. It creates a bar of tabs, and displays settings under each of them depending on which tab is currently selected. Each tab has a label and a list of settings that will be associated with it.
+`XmlExtensions.Setting.TabView` is a setting that is meant to only be used in SettingsMenuDefs. It creates a bar of tabs, and displays settings under each of them depending on which tab is currently selected. Each tab has a label and a list of settings that will be associated with it.
 
 The height of the tab bar is 45px.
 
