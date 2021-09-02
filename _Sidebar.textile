@@ -12,6 +12,7 @@
 *** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
 *** "PatchOperationSafeAdd":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd
 *** "PatchOperationSafeAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace
+*** "PatchOperationSafeCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeCopy
 *** "PatchOperationSafeRemove":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeRemove
 ** Control Operations
 *** "FindMod":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod
