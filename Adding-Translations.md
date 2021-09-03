@@ -97,3 +97,5 @@ XML Extensions makes the job for the translator exactly the same as if they were
     <!--All translated keys here-->
 </LanguageData>
 ```
+
+It is also possible to simply use patch operations to edit the menu however you like as well, if the mod author failed to provide tKeys.
