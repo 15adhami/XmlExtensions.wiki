@@ -27,9 +27,9 @@ The default height of this setting, not including any extra spacing, is 28px.
 ```xml
 <li Class="XmlExtensions.Setting.Range">
     <key>someKey1</key>
-    <defaultValue>1~3</defaultValue>
-    <min>0</min>
+    <defaultValue>2~4</defaultValue>
+    <min>1</min>
     <max>5</max>
 </li>
 ```
-![image](https://user-images.githubusercontent.com/35755361/132069559-6918c591-a27e-4d37-bf02-5bc77f725be1.png)
+![image](https://user-images.githubusercontent.com/35755361/132069653-6cfb7c00-473f-4cf8-8981-26606119cce8.png)
