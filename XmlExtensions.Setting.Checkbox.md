@@ -21,6 +21,18 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `string tooltip = null`: This will be displayed when the user hovers their mouse over this setting.
 
 # Example
-
-Read "How to Create Mod Settings"
+Creating two checkboxes, one that is true, the other false:
+```xml
+<li Class="XmlExtensions.Setting.Checkbox">
+    <label>Checkbox 1 label</label>
+    <key>someKey1</key>
+    <defaultValue>true</defaultValue>
+</li>
+<li Class="XmlExtensions.Setting.Checkbox">
+    <label>Checkbox 2 label</label>
+    <key>someKey2</key>
+    <defaultValue>false</defaultValue>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132068357-00ac75b8-5797-4de5-9fa8-e089987324c1.png)
 
