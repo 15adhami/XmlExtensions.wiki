@@ -23,6 +23,8 @@ The quickest way to reset every setting with one button. Because the list of key
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings"/>
 ```
+![image](https://user-images.githubusercontent.com/35755361/132070254-f15c50fc-a125-411f-a6e9-61f2220c1062.png)
+
 Resetting a specific setting with no confirmation:
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
