@@ -162,7 +162,7 @@ Here is an image of an example mod settings window and the xml code required to 
 ```
 
 # Dynamically Edit Settings
-Because the settings menus are stores as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus, that are also very mod-compatible.
+Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus, that are also very mod-compatible.
 
 In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example (can be done with `PatchOperationFindMod` as well, of course):
 ```xml
