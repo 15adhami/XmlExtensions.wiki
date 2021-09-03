@@ -24,5 +24,12 @@ The default height of this setting, not including any extra spacing, is 28px.
 * `int max`: The maximum value of the slider.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.Range">
+    <key>someKey1</key>
+    <defaultValue>1~3</defaultValue>
+    <min>0</min>
+    <max>5</max>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132069559-6918c591-a27e-4d37-bf02-5bc77f725be1.png)
