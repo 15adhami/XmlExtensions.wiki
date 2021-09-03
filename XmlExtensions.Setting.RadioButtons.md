@@ -28,5 +28,20 @@ The default height of each button, not including any extra spacing, is 28px.
 * `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in `XmlExtensions.CreateSettings`.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.RadioButtons">
+    <key>someKey1</key>
+    <defaultValue>someValue1</defaultValue>
+    <buttons>
+	<li>
+	    <value>someValue1</value>
+	    <label>Option 1</label>
+        </li>
+	<li>
+	    <value>someValue2</value>
+	    <label>Option 2</label>
+	</li>
+    </buttons>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132069327-22a59b65-4cb8-4278-b541-ef221b5da168.png)
