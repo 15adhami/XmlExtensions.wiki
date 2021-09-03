@@ -6,14 +6,14 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
 ```xml
 <modDependencies>
     <li>
-        <packageId>Imranfish.XMLExtensions</packageId>
+        <packageId>imranfish.xmlextensions</packageId>
 	<displayName>XML Extensions</displayName>
 	<downloadUrl>https://github.com/15adhami/XmlExtensions/releases</downloadUrl>
         <steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl>
     </li>
 </modDependencies>
 <loadAfter>
-    <li>Imranfish.XMLExtensions</li>
+    <li>imranfish.xmlextensions</li>
 </loadAfter>
 ``` 
 
