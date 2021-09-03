@@ -30,5 +30,13 @@ The default height of this setting, not including any extra spacing, is 44px. If
 * `bool hideLabel = false`: If this is true, then the label will not be printed.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.Slider">
+    <key>someKey1</key>
+    <defaultValue>1.5</defaultValue>
+    <min>0</min>
+    <max>3</max>
+    <label>The value you selected is: {someKey1}</label>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132070381-dd166e77-c364-4792-8c77-57dd50eccd4b.png)
