@@ -1,4 +1,4 @@
-One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings has two parts: Using the settings in your patches, and creating a SettingsMenuDef. Let's take a look at an example to see how.
+One of the main features of `XmlExtensions` is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings is done in two parts: Using the settings in your patches, and creating a SettingsMenuDef. Let's take a look at an example to see how.
 
 # Quick Example
 Let's say that in your mod you are editing the cost of the recurve bow research project to be 500 via the following patch operation:
