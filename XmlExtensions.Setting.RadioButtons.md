@@ -44,4 +44,4 @@ The default height of each button, not including any extra spacing, is 28px.
     </buttons>
 </li>
 ```
-![image](https://user-images.githubusercontent.com/35755361/132069327-22a59b65-4cb8-4278-b541-ef221b5da168.png)
+![image](https://user-images.githubusercontent.com/35755361/132069427-a3558dac-8d6d-491b-9967-0671c8255f6d.png)
