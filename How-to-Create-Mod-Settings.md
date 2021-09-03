@@ -45,7 +45,7 @@ And that's it! Your patch operation is now using a mod setting that the user can
 
 In addition, it is highly recommend that after finishing writing your settings menu that you add translation support to it, it is very quick and even if you don't plan on adding translations yourself, other people can make translation patches for you.
 
-All mod settings are located under the menu called "More Mod Settings" in the normal mod settings menu. From there, a different menu will appear with every mod that depends on XML Extensions for its mod settings.
+All mod settings are located under the menu called "More Mod Settings" which is located under the normal "Mod Settings" button.
 
 Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamName.modName or steamName_modName.
 
