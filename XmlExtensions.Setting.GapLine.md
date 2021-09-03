@@ -15,5 +15,7 @@ The extra spacing from 'XmlExtensions.CreateSettings' won't be applied after thi
 * `int thickness = 1`: The thickness of the line in number of pixels.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.GapLine"/>
+```
+![image](https://user-images.githubusercontent.com/35755361/132068898-781940eb-d731-45df-b548-304e405440ab.png)
