@@ -39,4 +39,4 @@ The default height of this setting, not including any extra spacing, is 44px. If
     <label>The value you selected is: {someKey1}</label>
 </li>
 ```
-![image](https://user-images.githubusercontent.com/35755361/132070381-dd166e77-c364-4792-8c77-57dd50eccd4b.png)
+![image](https://user-images.githubusercontent.com/35755361/132070411-c1e08fdc-8a95-4646-91f8-d9f7b80e5f98.png)
