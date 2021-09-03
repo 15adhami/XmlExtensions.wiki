@@ -160,126 +160,27 @@ Here is an image of an example mod settings window and the xml code required to 
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-<!---
-# Dynamically Create Settings
-If you use `XmlExtensions.CreateSettings` more than once with the same `modId`, then it will start appending settings to that menu. Below is an example of multiplying the hunger rate of every vegetarian animal by a user-configurable multiplier, where the user can pick a different value for every animal independently. It will even be automatically compatible with every mod that adds new animals.
 
-Using `XmlExtensions.ForEach`, this patch operation loops through every vegetarian animal, and stores the definition's xpath into `{DEF}`. Then it checks to see if that definition has a defName (some animals like hares inherit its foodType from an abstract base class, and that parent class may not have a defName given). Then it stores the name of the animal into a variable called `{defName}`. `XmlExtensions.UseSetting` is then used to create the setting. The `key` has `{defName}` in it, which is how we are able to create a setting for each animal separately. In the `XmlExtensions.PatchOperationMath`, the `value` is set to `{{defName}Multiplier}`. So the variable's name is based on the variable `{defName}`, which is how the patch knows which multiplier to use for which animal. In the `apply` node of `XmlExtensions.CreateVariable` is `XmlExtensions.CreateSettings`. Since we are calling this patch with the same modId every time, it will append the settings to the settings window. So in summary, in every iteration of the for loop, a setting is used to multiply the hunger rate of the current animal. In addition, a new setting is created in the settings window.
-
+# Dynamically Edit Settings
+Because the settings menus are stores as normal Defs, you may apply patches to them. In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example (can be done with `PatchOperationFindMod` as well, of course):
 ```xml
-<Operation Class="XmlExtensions.ForEach">
-    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
-    <storeIn>DEF</storeIn>
-    <apply>
-	<Operation Class="PatchOperationConditional">
-	    <xpath>{DEF}/defName</xpath>
-	    <match Class="XmlExtensions.CreateVariable">
-		<storeIn>defName</storeIn>
-		<value>{DEF}/defName</value>
-		<fromXml>true</fromXml>
-		<apply>
-		    <Operation Class="XmlExtensions.UseSetting">
-			<modId>exampleMod</modId>
-			<key>{defName}Multiplier</key>
-		        <defaultValue>0.5</defaultValue>
-			<apply>
-		            <Operation Class="XmlExtensions.PatchOperationMath">
-				<xpath>{DEF}/race/baseHungerRate</xpath>
-				<value>{{defName}Multiplier}</value>
-		                <operation>*</operation>
-			    </Operation>
-			</apply>
-		    </Operation>
-	            <Operation Class="XmlExtensions.CreateSettings">
-			<modId>exampleMod</modId>
-			<label>Example Mod</label>
-			<settings>
-			    <li Class="XmlExtensions.Setting.Textbox">
-				<key>{defName}Multiplier</key>
-				<label>{defName} multiplier</label>
-			    </li>
-		        </settings>
-		    </Operation>
-		</apply>
-            </match>				
+<Operation Class="XmlExtensions.FindMod">
+    <mods>
+        <li>Royalty</li>
+    </mods>
+    <caseTrue>
+        <Operation Class="PatchOperationInsert">
+            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
+            <order>Prepend</order>
+            <value>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Royalty active</text>
+                    <anchor>Middle</anchor>
+                </li>
+            </value>
         </Operation>
-    </apply>
+    </caseTrue>
 </Operation>
 ```
 
-If the PatchOperationConditional fails, then the definition is currently an abstract definition, such as `BaseHare`. So we can instead create additional settings for these definitions by adding a `nomatch` case:
-
-```xml
-<Operation Class="XmlExtensions.ForEach">
-    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
-    <storeIn>DEF</storeIn>
-    <apply>
-	<Operation Class="PatchOperationConditional">
-	    <xpath>{DEF}/defName</xpath>
-	    <match Class="XmlExtensions.CreateVariable">
-		<storeIn>defName</storeIn>
-		<value>{DEF}/defName</value>
-		<fromXml>true</fromXml>
-		<apply>
-		    <Operation Class="XmlExtensions.UseSetting">
-			<modId>exampleMod</modId>
-			<key>{defName}Multiplier</key>
-		        <defaultValue>0.5</defaultValue>
-			<apply>
-		            <Operation Class="XmlExtensions.PatchOperationMath">
-				<xpath>{DEF}/race/baseHungerRate</xpath>
-				<value>{{defName}Multiplier}</value>
-		                <operation>*</operation>
-			    </Operation>
-			</apply>
-		    </Operation>
-	            <Operation Class="XmlExtensions.CreateSettings">
-			<modId>exampleMod</modId>
-			<label>Example Mod</label>
-			<settings>
-			    <li Class="XmlExtensions.Setting.Textbox">
-				<key>{defName}Multiplier</key>
-				<label>{defName} multiplier</label>
-			    </li>
-		        </settings>
-		    </Operation>
-		</apply>
-            </match>	
-            <nomatch Class="XmlExtensions.GetAttribute">
-                <storeIn>name</storeIn>
-		<xpath>{DEF}</xpath>
-		<attribute>Name</attribute>
-                <apply>
-                    <Operation Class="XmlExtensions.UseSetting">
-			<modId>exampleMod</modId>
-			<key>{name}Multiplier</key>
-		        <defaultValue>0.5</defaultValue>
-			<apply>
-		            <Operation Class="XmlExtensions.PatchOperationMath">
-				<xpath>{DEF}/race/baseHungerRate</xpath>
-				<value>{{name}Multiplier}</value>
-		                <operation>*</operation>
-			    </Operation>
-			</apply>
-		    </Operation>
-	            <Operation Class="XmlExtensions.CreateSettings">
-			<modId>exampleMod</modId>
-			<label>Example Mod</label>
-			<settings>
-			    <li Class="XmlExtensions.Setting.Textbox">
-				<key>{name}Multiplier</key>
-				<label>{name} multiplier</label>
-			    </li>
-		        </settings>
-		    </Operation>
-                </apply>
-            </nomatch>
-        </Operation>
-    </apply>
-</Operation>
-```
-
-The settings menu is displayed below. Of course, we should also add the name of our mod and maybe a reset to default button to the menu as well. Look at the reference to see every setting available. One final note, if you want to patch mods that use XML Extensions for their settings, it is possible to use `XmlExtensions.UseSetting` and `XmlExtensions.OptionalPatch` with their modId and key to help write the patches.
-![image](https://user-images.githubusercontent.com/35755361/129330901-98f75de3-498d-4391-af47-722e3ff5bcef.png)
--->
 [Adding translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)
