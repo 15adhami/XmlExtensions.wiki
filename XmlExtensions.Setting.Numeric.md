@@ -24,5 +24,13 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `float max`: The maximum value the value can be.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.Numeric">
+    <key>someKey1</key>
+    <label>Numeric label here</label>
+    <defaultValue>1</defaultValue>
+    <min>0</min>
+    <max>10</max>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132069171-74da7656-8189-4096-8bc7-37075c3aa09e.png)
