@@ -25,3 +25,4 @@ This example simply draws the peace talks quest icon to the settings window.
     <texPath>World/WorldObjects/Expanding/PeaceTalks</texPath>
 </li>
 ```
+![image](https://user-images.githubusercontent.com/35755361/132068688-44229107-58e1-4f13-8174-ebf40a6e420f.png)
