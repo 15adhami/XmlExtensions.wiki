@@ -24,5 +24,10 @@ The default height of this setting, not including any extra spacing, is 24px.
 * `int max = null`: If provided, this will be the maximum value for the IntEntry.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.IntEntry">
+    <key>someKey1</key>
+    <defaultValue>1</defaultValue>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132069033-a52f8de9-618a-4c8d-82ed-8c30327b053f.png)
