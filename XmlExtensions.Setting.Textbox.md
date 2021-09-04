@@ -18,5 +18,11 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `string defaultValue = null`: the default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.Textbox">
+    <key>someKey</key>
+    <label>Label for textbox</label>
+    <defaultValue>Some text</defaultValue>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132083777-23cc0993-af91-42dc-8dca-0354a589de5c.png)
