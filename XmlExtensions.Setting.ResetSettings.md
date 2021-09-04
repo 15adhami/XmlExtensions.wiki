@@ -4,7 +4,7 @@
     <confirm>default = true</confirm>
     <keys>default = null</keys>
     <message>default = null</message>
-    <tKeyMessage></tKeyMessage>
+    <tKeyMessage>default = null</tKeyMessage>
 </Operation>
 ```
 # Description
@@ -20,6 +20,8 @@ The default height of this setting, not including any extra spacing, is 30px.
 * `List<string> keys = null`: The list of settings that will be reset to default when this button is pressed. If this is null, then it will reset every setting.
 
 * `string message = null`: This is the message that will be displayed in the confirmation dialogue. If not provided, the default message will be "Are you sure you want to reset every setting of the current mod?"
+
+* `string tKeyMessage = null`: The translation key for the confirmation message.
 
 # Example
 
