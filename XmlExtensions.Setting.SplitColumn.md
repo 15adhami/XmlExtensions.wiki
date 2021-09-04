@@ -24,6 +24,7 @@
 * `List<SettingContainer> rightCol`: The list of settings that will appear in the right column. 
 
 # Example
+Placing a label next to a slider, rather than above it:
 ```xml
 <li Class="XmlExtensions.Setting.SplitColumn">
     <leftCol>
