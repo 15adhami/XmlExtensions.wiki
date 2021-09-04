@@ -102,3 +102,9 @@ Written by Tarojun, this is the SettingsMenuDef that creates EPOE-Forked's mod s
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
+# Difficulty Presets
+Created by Imranfish, this is the settings menu of Difficulty Presets:
+![image](https://user-images.githubusercontent.com/35755361/132094403-66435204-5f03-43da-a642-8f531db752f5.png)
+
+There are also buttons to reset each difficulty individually:
+![image](https://user-images.githubusercontent.com/35755361/132094433-65a9c9b3-f2c6-47d4-94f9-1ef748e3cfd2.png)
