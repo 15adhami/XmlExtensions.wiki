@@ -24,5 +24,27 @@
 * `List<SettingContainer> rightCol`: The list of settings that will appear in the right column. 
 
 # Example
-
-Read "How to Create Mod Settings"
+```xml
+<li Class="XmlExtensions.Setting.SplitColumn">
+    <leftCol>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>The value you have selected is: {someKey1}</text>
+	    <keys>
+		<li>someKey1</li>
+	    </keys>
+	</li>					
+    </leftCol>
+    <rightCol>
+        <li Class="XmlExtensions.Setting.Gap">
+	    <spacing>4</spacing> <!--In order to align it better-->
+	</li>
+	<li Class="XmlExtensions.Setting.Slider">
+	    <key>someKey1</key>
+	    <defaultValue>1.5</defaultValue>
+	    <min>0</min>
+	    <max>3</max>
+	</li>
+    </rightCol>
+</li>
+```
+![image](https://user-images.githubusercontent.com/35755361/132078011-5a01c24c-3a08-4837-b229-b197c8c7d163.png)
