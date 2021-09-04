@@ -33,6 +33,7 @@ A basic example of printing text:
     <text>Here is some text.</text>
 </li>
 ```
+![image](https://user-images.githubusercontent.com/35755361/132083750-218a256c-d7e0-415a-9d24-e3f4c334ed27.png)
 
 An example of printing the values of settings in real-time:
 ```xml
