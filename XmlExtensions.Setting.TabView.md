@@ -31,7 +31,7 @@ Here is a simple example of showing two tabs that display the current tab that i
             <label>Tab 1</label>
             <settings>
                 <li Class="XmlExtensions.Setting.Text">
-                    <text>Tab 1 is selected</text>
+                    <text>You have selected tab 1</text>
                 </li>
             </settings>
         </li>
@@ -39,10 +39,11 @@ Here is a simple example of showing two tabs that display the current tab that i
             <label>Tab 2</label>
             <settings>
                 <li Class="XmlExtensions.Setting.Text">
-                    <text>Tab 2 is selected</text>
+                    <text>You have selected tab 2</text>
                 </li>
             </settings>
         </li>
     </tabs>
 </li>
 ```
+![image](https://user-images.githubusercontent.com/35755361/132083599-b3b41efe-5ef1-49fd-afaf-69fa3d6f16b7.png)
