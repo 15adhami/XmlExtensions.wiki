@@ -1,23 +1,22 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.Slider">
     <key></key>
-    <label></label>
+    <label>default = null</label>
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
     <decimals>default = 6</decimals>
-    <hideLabel>default = false</hideLabel>
 </Operation>
 ```
 # Description
 `XmlExtensions.Setting.Slider` is a setting that is meant to only be used in SettingsMenuDefs. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
-The default height of this setting, not including any extra spacing, is 44px. If `hideLabel` is true, then it is 22px.
+The default height of this setting, not including any extra spacing, is 44px. If `label` is empty, then it is 22px.
 
 # Parameters
 * `string key`: This is they key of the setting value you want to assign to this range assignor.
 
-* `string label`: This string will be printed right above the setting. All occurrences of `{key}` will be replaced with the actual value in real-time. Example: assume the key is `exampleKey`, then we can print the value of the key by typing `<label>This is the value you selected: {exampleKey}</label>`.
+* `string label = null`: If provided, This string will be printed right above the setting. All occurrences of `{key}` will be replaced with the actual value in real-time. Example: assume the key is `exampleKey`, then we can print the value of the key by typing `<label>This is the value you selected: {exampleKey}</label>`. If left blank, no label will be printed.
 
 * `bool defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` operation. This is generally only used if the setting will only be accessed with C# code.
 
@@ -26,8 +25,6 @@ The default height of this setting, not including any extra spacing, is 44px. If
 * `float max`: The maximum value of the slider.
 
 * `int decimals = 6`: The number of decimals places to round to. Set to 0 if you want integers only.
-
-* `bool hideLabel = false`: If this is true, then the label will not be printed.
 
 # Example
 ```xml
