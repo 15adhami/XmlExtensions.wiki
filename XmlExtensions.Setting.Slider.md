@@ -11,7 +11,7 @@
 # Description
 `XmlExtensions.Setting.Slider` is a setting that is meant to only be used in SettingsMenuDefs. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
-The default height of this setting, not including any extra spacing, is 44px. If `label` is empty, then it is 22px.
+The default height of this setting, not including any extra spacing, is 44px. If `label` is empty, then it is 22px. (The height of the slider is taller than how it visually appears).
 
 # Parameters
 * `string key`: This is they key of the setting value you want to assign to this range assignor.
