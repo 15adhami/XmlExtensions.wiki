@@ -1,8 +1,8 @@
 * "Home":https://github.com/15adhami/XmlExtensions/wiki
 * "How to Create Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings
 * "Adding Translations":https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations
-* "Using Vanilla Settings in XML Patches":https://github.com/15adhami/XmlExtensions/wiki/Using-Vanilla-Settings-in-XML-Patches
 * "More Menu Examples":https://github.com/15adhami/XmlExtensions/wiki/More-Menu-Examples
+* "Using Vanilla Settings in XML Patches":https://github.com/15adhami/XmlExtensions/wiki/Using-Vanilla-Settings-in-XML-Patches
 * "Debugging Help":https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help
 * "XPath Examples":https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples
 * Reference
