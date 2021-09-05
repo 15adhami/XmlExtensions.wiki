@@ -31,7 +31,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
 Next, you need to give the user a way to edit the setting via a settings menu. Add the following SettingsMenuDef to the `/Defs` folder of your mod:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>exampleMod</defName> <!--Can be anything unique-->
+    <defName>exampleMod</defName> <!--Can be anything unique with no periods-->
     <modId>exampleMod</modId> <!--MUST be the same as the one entered earlier-->    
     <label>Example Mod</label> <!-- This is what displays as your mod's name-->    
     <settings> <!--This is where you define what settings are in the settings menu-->
@@ -42,7 +42,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-And that's it! Your patch operation is now using a mod setting that the user can edit. ttings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string.
+And that's it! Your patch operation is now using a mod setting that the user can edit. The `defName` parameter is required of every Def, so you may pick it to be anything you want. Usually your modId but with no periods is enough. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
 In addition, it is highly recommend that after finishing writing your settings menu that you add translation support to it, it is very quick and even if you don't plan on adding translations yourself, other people can make translation patches for you.
 
