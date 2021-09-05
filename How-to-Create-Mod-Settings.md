@@ -76,6 +76,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
 </Operation>
 
 <XmlExtensions.SettingsMenuDef>
+    <defName>exampleMod</defName>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
