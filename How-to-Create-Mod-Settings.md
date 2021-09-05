@@ -87,6 +87,30 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
 </XmlExtensions.SettingsMenuDef>
 ```
 
+# Dynamically Edit Settings
+Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible.
+
+In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example (can be done with `PatchOperationFindMod` as well, of course):
+```xml
+<Operation Class="XmlExtensions.FindMod">
+    <mods>
+        <li>Royalty</li>
+    </mods>
+    <caseTrue>
+        <Operation Class="PatchOperationInsert">
+            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
+            <order>Prepend</order>
+            <value>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Royalty active</text>
+                    <anchor>Middle</anchor>
+                </li>
+            </value>
+        </Operation>
+    </caseTrue>
+</Operation>
+```
+
 # Another Example
 Here is an image of an example mod settings window and the xml code required to produce it:
 
@@ -161,30 +185,6 @@ Here is an image of an example mod settings window and the xml code required to 
 	<li Class="XmlExtensions.Setting.ResetSettings"/>
     </settings>
 </XmlExtensions.SettingsMenuDef>
-```
-
-# Dynamically Edit Settings
-Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible.
-
-In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example (can be done with `PatchOperationFindMod` as well, of course):
-```xml
-<Operation Class="XmlExtensions.FindMod">
-    <mods>
-        <li>Royalty</li>
-    </mods>
-    <caseTrue>
-        <Operation Class="PatchOperationInsert">
-            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
-            <order>Prepend</order>
-            <value>
-                <li Class="XmlExtensions.Setting.Text">
-                    <text>Royalty active</text>
-                    <anchor>Middle</anchor>
-                </li>
-            </value>
-        </Operation>
-    </caseTrue>
-</Operation>
 ```
 
 [Adding translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)
