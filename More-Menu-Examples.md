@@ -3,7 +3,7 @@ Here are some more examples:
 # EPOE-Forked
 Written by Tarojun, this is the SettingsMenuDef that creates EPOE-Forked's mod setting menu:
 ![image](https://user-images.githubusercontent.com/35755361/130187119-1da0f0c2-fc10-4c31-b7e9-427211716273.png)
-
+<!---
 ```xml
 <XmlExtensions.SettingsMenuDef>
     <modId>vat.epoeforked</modId>
@@ -102,6 +102,7 @@ Written by Tarojun, this is the SettingsMenuDef that creates EPOE-Forked's mod s
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
+-->
 # Difficulty Presets
 Created by Imranfish, this is the settings menu of Difficulty Presets:
 ![image](https://user-images.githubusercontent.com/35755361/132094403-66435204-5f03-43da-a642-8f531db752f5.png)
