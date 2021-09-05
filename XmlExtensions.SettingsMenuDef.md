@@ -1,5 +1,6 @@
 ```xml
 <XmlExtensions.SettingsMenuDef>
+    <defName></defName>
     <modId></modId>
     <label></label>
     <defaultSpacing>default = 2</defaultSpacing>
@@ -17,6 +18,8 @@
 This only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using `XmlExtensions.SettingsManager.GetSetting(string modId, string key)`, which will return the value as a string.
 
 # Parameters
+* `string defName`: the defName of the Def. It can be anything unique, as long as it has no periods in it. You may choose to use your modId but with any periods replaced by underscores.
+
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
 
 * `string label`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod.
