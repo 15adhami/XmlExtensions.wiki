@@ -28,7 +28,7 @@ Every node referenced by an xpath will be iterated through. At each iteration, t
 * `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`. Default value is 2 because that will save the definition itself.
 
 # Example
-Written by [Oken](https://steamcommunity.com/id/okendaturret/myworkshopfiles/?appid=294100), this is a patch that loops through every TraderKindDef that sells Hyperweave, and adds stock for an item called Blessedweave with the same frequency:
+Written by [Oken](https://steamcommunity.com/id/okendaturret/myworkshopfiles/?appid=294100), this is a patch that loops through every TraderKindDef that sells Hyperweave, and adds stock for an item called Blessedweave with the same customCountRange:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>Defs/TraderKindDef/stockGenerators/li[tradeTag="ExoticMisc"]/customCountRanges/Hyperweave</xpath>
