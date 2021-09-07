@@ -28,13 +28,38 @@ Every node referenced by an xpath will be iterated through. At each iteration, t
 * `int prefixLength = 2`: At each iteration of the loop, the first `prefixLength` number of components of the xpath are stored into `storeIn`. Default value is 2 because that will save the definition itself.
 
 # Example
-Here is an example of halving the hunger rate of every herbivorous animal in the game. In this example the ForEach loop is useless since you can just make a smarter xpath instead.
+Written by [Oken](https://steamcommunity.com/id/okendaturret/myworkshopfiles/?appid=294100), this is a patch that loops through every TraderKindDef that sells Hyperweave, and adds stock for an item called Blessedweave with the same frequency:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-    <xpath>/Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]</xpath>
+    <xpath>Defs/TraderKindDef/stockGenerators/li[tradeTag="ExoticMisc"]/customCountRanges/Hyperweave</xpath>
+    <storeIn>DEF</storeIn>
+    <apply>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <storeIn>customCountRangeHyperweave</storeIn>
+            <value>{DEF}/stockGenerators/li[tradeTag="ExoticMisc"]/customCountRanges/Hyperweave</value>
+            <fromXml>true</fromXml>
+            <apply>
+                <Operation Class="PatchOperationAdd">
+                    <xpath>{DEF}/stockGenerators/li[tradeTag="ExoticMisc"]/customCountRanges[Hyperweave]</xpath>
+                    <value>
+                        <Blessedweave>{customCountRangeHyperweave}</Blessedweave>
+                    </value>
+                </Operation>
+            </apply>
+        </Operation>
+    </apply>
+</Operation>
+```
+
+
+<!---
+Here is an example of logging the defName of every AbilityDef:
+```xml
+<Operation Class="XmlExtensions.ForEach">
+    <xpath>/Defs/AbilityDef/defName</xpath>
     <storeIn>DEF</storeIn>
     <apply> 
-	<Operation Class="XmlExtensions.PatchOperationMath">
+	<Operation Class="XmlExtensions.Log">
 	    <xpath>{DEF}/race/baseHungerRate</xpath>
 	    <value>2</value>
 	    <operation>/</operation>
@@ -42,4 +67,4 @@ Here is an example of halving the hunger rate of every herbivorous animal in the
     </apply>
 </Operation>
 ```
-
+-->
