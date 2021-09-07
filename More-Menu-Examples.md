@@ -1,7 +1,7 @@
 Here are some more examples:
 
 # EPOE-Forked
-Written by Tarojun, this is the SettingsMenuDef that creates EPOE-Forked's mod setting menu:
+Written by [Tarojun](https://steamcommunity.com/profiles/76561198081826339/myworkshopfiles/), this is the SettingsMenuDef that creates [EPOE-Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)'s mod setting menu:
 ![image](https://user-images.githubusercontent.com/35755361/130187119-1da0f0c2-fc10-4c31-b7e9-427211716273.png)
 <!---
 ```xml
