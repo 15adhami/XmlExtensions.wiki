@@ -11,7 +11,7 @@
 ```
 Warning: Depending on how its used, this operation may have an impact on loading times.
 
-Note: It is likely, unless you are dynamically creating settings, that you do not need this operation and can instead use a smarter xpath. (See "XPath Examples")
+Note: It is likely, unless you are dynamically applying patches, that you do not need this operation and can instead use a smarter xpath. (See "XPath Examples")
 
 # Description
 `XmlExtensions.ForEach` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the definition so the modder may reference it.
