@@ -6,6 +6,8 @@
     <value2>default = null</value2>
     <fromXml>default = false</fromXml>
     <fromXml2>default = false</fromXml2>
+    <defaultValue>default = null</defaultValue>
+    <defaultValue2>default = null</defaultValue2>
     <operation>default = null</operation>
     <apply> 
         <!--Patch operations here-->
@@ -29,6 +31,10 @@ The string that is stored in `value` will be placed into the variable defined by
 * `bool fromXml = false`: If this is `true`, then `value` will be interpreted as an xpath to an `XmlNode` containing a value.
 
 * `bool fromXml2 = false`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` containing a value.
+
+* `string defaultValue = null`: If `fromXml` is true but a node was failed to be found when using `value` as an xpath, then this value will be used instead.
+
+* `string defaultValue2 = null`: If `fromXml2` is true but a node was failed to be found when using `value2` as an xpath, then this value will be used instead.
 
 * `string operation = null` If `value2` is given, then this operation will be applied between `value` and `value2`, then stored into the variable. List of operations given below.
 
