@@ -1,12 +1,12 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Section">
+<li Class="XmlExtensions.Setting.Section">
     <height>default = -1</height>
     <padding>default = 4</padding>
     <settings>
         <li Class="XmlExtensions.Setting.SomeSetting">
         </li>
     </settings>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Section` is a setting that is meant to only be used in SettingsMenuDefs. It creates a grey-backgrounded box around the settings in the list.
