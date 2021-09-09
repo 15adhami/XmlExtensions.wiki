@@ -19,3 +19,22 @@
 * `List<SettingContainer> settings`: The list of settings inside the section.
 
 # Example
+```xml
+<li Class="XmlExtensions.Setting.Section">
+    <settings>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>2</text>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>3</text>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>1</text>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
+	    <text>4</text>
+	</li>
+    </settings>
+</li>	
+```
+![image](https://user-images.githubusercontent.com/35755361/132639489-75d97c74-3ccc-40c2-85b8-59fbb62989e0.png)
