@@ -7,6 +7,7 @@
 * "XPath Examples":https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples
 * Reference
 ** Patch Operations
+*** "ApplyPatch":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch
 *** "PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
 *** "PatchOperationCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy
 *** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
