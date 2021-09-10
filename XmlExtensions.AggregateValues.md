@@ -3,7 +3,7 @@
     <valueOperations>
         <Operation Class="XmlExtensions.SomeValueOperation">
         </Operation>
-        <!--As many as you want-->
+        <!--As many variables as you want-->
     </valueOperations>
     <apply> 
         <!--Patch operations here-->
