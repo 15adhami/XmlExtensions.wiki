@@ -10,6 +10,7 @@
 *** "PatchOperationAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace
 *** "PatchOperationCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy
 *** "PatchOperationMath":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath
+*** "PatchDef":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef
 *** "PatchOperationSafeAdd":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd
 *** "PatchOperationSafeAddOrReplace":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace
 *** "PatchOperationSafeCopy":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeCopy
