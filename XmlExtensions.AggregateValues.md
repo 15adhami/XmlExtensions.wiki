@@ -60,7 +60,7 @@ These are the operations that you may place into `<valueOperations>`:
 </Operation>
 ```
 
-2. Because the variables are created one at a time, you may use this operation to more conveniently apply a complex mathematical operation. In this example, we will apply the function f(x)=(x+1)^2 to the value stored in a setting:
+2. Because the variables are created one at a time, you may use this operation to more conveniently apply a complex mathematical operation. In this example, we will apply the function f(x)=(2x+1)^2 to the value stored in a setting:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
@@ -71,12 +71,18 @@ These are the operations that you may place into `<valueOperations>`:
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>{someKey}<value>
-            <value2>1<value2>
-            <operation>+</operation>
+            <value2>2<value2>
+            <operation>*</operation>
             <storeIn>temp<storeIn>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>{temp}<value>
+            <value2>1<value2>
+            <operation>+</operation>
+            <storeIn>temp2<storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>{temp2}<value>
             <value2>2<value2>
             <operation>^</operation>
             <storeIn>output<storeIn>
