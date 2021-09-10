@@ -1,4 +1,5 @@
 * "Home":https://github.com/15adhami/XmlExtensions/wiki
+* "Custom Patches Using PatchDefs":https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs
 * "How to Create Mod Settings":https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings
 * "Adding Translations":https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations
 * "More Menu Examples":https://github.com/15adhami/XmlExtensions/wiki/More-Menu-Examples
