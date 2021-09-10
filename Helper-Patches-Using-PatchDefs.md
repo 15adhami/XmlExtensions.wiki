@@ -1,0 +1,95 @@
+With XML Extensions, it is possible to create "helper patches". These are equivalent to methods and functions from other programming languages. This is done by creating a PatchDef.
+
+A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call it very quickly using `XmlExtensions.ApplyPatch`. PatchDefs even support recursion!
+
+# Simple Example
+Let's take a look at the most simple example: a PatchDef that prints the input. Place this Def anywhere in the Defs folder of your mod:
+```xml
+<XmlExtensions.PatchDef Name="exampleMod_ExamplePatch" Abstract="True">
+    <parameters>
+        <li>param1</li>
+    </parameters>
+    <apply>
+        <Operation Class="XmlExtensions.Log">
+            <text>{param1}</text>
+        </Operation>
+    </apply>
+</XmlExtensions.PatchDef>
+```
+You then call this patch like so:
+```xml
+<Operation Class="XmlExtensions.ApplyPatch">
+    <patchName>exampleMod_ExamplePatch</patchName>
+    <arguments>
+        <li>Print this text</li>
+    </arguments>
+</Operation>
+```
+
+# Recursion Example
+As stated earlier, recursion is supported. However, only void return types are supported. This means that you need to be creative in how you use the input parameters if you want to emulate return types. This is an example of printing the fibonacci sequence:
+```xml
+<XmlExtensions.PatchDef Name="FibPatch" Abstract="True">
+    <parameters>
+	<li>val1</li>
+	<li>val2</li>
+	<li>num</li>
+    </parameters>
+    <apply>
+	<Operation Class="XmlExtensions.Log">
+	    <text>{val2}</text>
+	</Operation>
+	<Operation Class="XmlExtensions.IfStatement">
+	    <condition Class="XmlExtensions.Boolean.Comparision">
+		<value1>{num}</value1>
+		<value2>2</value2>
+		<relation>geq</relation>
+	    </condition>
+	    <caseTrue>
+		<Operation Class="XmlExtensions.AggregateValues">
+		    <valueOperations>
+			<Operation Class="XmlExtensions.CreateVariable">
+			    <value>{val1}</value>
+			    <value2>{val2}</value2>
+			    <operation>+</operation>
+			    <storeIn>sum</storeIn>
+			</Operation>
+			<Operation Class="XmlExtensions.CreateVariable">
+			    <value>{num}</value>
+			    <value2>1</value2>
+			    <operation>-</operation>
+			    <storeIn>newNum</storeIn>
+			</Operation>
+		    </valueOperations>
+		    <apply>
+			<Operation Class="XmlExtensions.ApplyPatch">
+			    <patchName>FibPatch</patchName>
+			    <arguments>
+				<li>{val2}</li>
+				<li>{sum}</li>
+				<li>{newNum}</li>
+			    </arguments>
+			</Operation>
+		    </apply>
+		</Operation>
+	    </caseTrue>
+	</Operation>
+    </apply>
+</XmlExtensions.PatchDef>
+```
+
+Calling the PatchDef with n=10:
+```xml
+<Operation Class="XmlExtensions.Log">
+    <text>The first 10 fibonacci numbers:</text>
+</Operation>
+<Operation Class="XmlExtensions.ApplyPatch">
+    <patchName>FibPatch</patchName>
+    <arguments>
+	<li>0</li>
+	<li>1</li>
+	<li>10</li>
+    </arguments>
+</Operation>
+```
+![image](https://user-images.githubusercontent.com/35755361/132842911-49d7aa50-e56c-4d7e-9772-70d00c685a0a.png)
