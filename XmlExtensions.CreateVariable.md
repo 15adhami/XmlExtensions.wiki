@@ -16,7 +16,7 @@
 # Description
 `XmlExtensions.CreateVariable` is a patch operation that is meant to allow the modder to reference some data, potentially apply a mathematical operation to it, then store it into a variable to use later. This operation can also be used to simply apply a mathematical operation between any two values. This contrasts with `XmlExtensions.PatchOperationMath` because in that operation one of the two inputs to the mathematical operation must the xpath of the node you are trying to edit.
 
-This operation can be used to store numeric data or strings.
+This operation can be used to store any data type.
 
 The string that is stored in `value` will be placed into the variable defined by `storeIn`. If `fromXml = true`, then `value` will be interpreted as an xpath to an `XmlNode`, and the value stored in there will be used instead. If `value2` is also given, then the mathematical operation given by `operation` will be applied to both values and stored in the variable. Finally, all occurrences of the variable in `apply` will be replaced by the value the operation returned, and then every patch operation in `apply` is run. Compatible with all patch operations, including those introduced by other mods.
 
