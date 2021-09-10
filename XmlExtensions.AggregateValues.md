@@ -52,6 +52,7 @@ Because the variables are created one at a time, you may use this operation to m
         <Operation Class="XmlExtensions.UseSetting">
             <modId>exampleMod</modId>
             <key>someKey</key>
+            <defaultValue>0</defaultValue>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>{someKey}<value>
