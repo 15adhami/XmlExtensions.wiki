@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Boolean.Comparision">
+<Operation Class="XmlExtensions.Boolean.Comparison">
     <value1></value1>
     <value2></value2>
     <relation>default = eq</relation>
@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Boolean.Comparision` is a patch operation that is meant to only be used in `XmlExtensions.IfStatement` or other `XmlExtensions.Boolean` patch operations. It evaluates `true` if the relation holds between `value1` and `value2`, otherwise returns `false`. If `fromXml1 = true`, then `value1` will be interpreted as an xpath to an `XmlNode` instead. Same with `fromXml2` and `value2`. 
+`XmlExtensions.Boolean.Comparison` is a patch operation that is meant to only be used in `XmlExtensions.IfStatement` or other `XmlExtensions.Boolean` patch operations. It evaluates `true` if the relation holds between `value1` and `value2`, otherwise returns `false`. If `fromXml1 = true`, then `value1` will be interpreted as an xpath to an `XmlNode` instead. Same with `fromXml2` and `value2`. 
 
 # Parameters
 * `string value1`: This is the first value for comparison.
