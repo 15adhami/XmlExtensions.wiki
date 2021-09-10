@@ -16,9 +16,24 @@
 This operation allows you to create as many variables as you want, while only creating one layer of nesting.
 
 # Parameters
-* `XmlContainer valueOperations`: A collection of operations that create settings. You do not need to create `<apply>` nodes for the operations in here. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples).
+* `XmlContainer valueOperations`: A collection of operations that create settings. You do not need to create `<apply>` nodes for the operations in here. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples). List of supported operations given below.
 
 * `XmlContainer apply`: All occurrences of the variables will be replaced by their values. Then every operation defined in this container is applied.
+
+### Supported Operations
+These are the operations that you may place into `<valueOperations>`:
+
+* `XmlExtensions.CreateVariable`
+
+* `XmlExtensions.CumulativeMath`
+
+* `XmlExtensions.EvaluateBoolean`
+
+* `XmlExtensions.GetAttribute`
+
+* `XmlExtensions.UseSetting`
+
+* `XmlExtensions.UseSettingExternal`
 
 # Example
 Here is a simple example of aggregating two variables then printing them:
@@ -52,7 +67,7 @@ Because the variables are created one at a time, you may use this operation to m
         <Operation Class="XmlExtensions.UseSetting">
             <modId>exampleMod</modId>
             <key>someKey</key>
-            <defaultValue>0</defaultValue>
+            <defaultValue>1</defaultValue>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>{someKey}<value>
