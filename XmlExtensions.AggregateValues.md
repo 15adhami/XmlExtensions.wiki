@@ -16,7 +16,7 @@
 This operation allows you to create as many variables as you want, while only creating one layer of nesting.
 
 # Parameters
-* `XmlContainer valueOperations`: A collection of operations that output values into variables. You do not need to create `<apply>` nodes for the operations in here. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples). List of supported operations given below.
+* `XmlContainer valueOperations`: A collection of operations that output values into variables. You do not need to supply `<apply>` nodes for the operations in here. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples). List of supported operations given below.
 
 * `XmlContainer apply`: All occurrences of the variables will be replaced by their values. Then every operation defined in this container is applied.
 
