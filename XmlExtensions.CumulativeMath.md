@@ -2,7 +2,6 @@
 <Operation Class="XmlExtensions.CumulativeMath">
     <xpath></xpath>
     <storeIn></storeIn>
-    <brackets>default = {}</brackets>
     <operation></operation>
     <apply> 
         <!--Patch operations here-->
@@ -16,8 +15,6 @@
 * `string xpath`: xpath of the set of nodes you want to compute on.
 
 * `string storeIn`: This is name of the variable that the final result will be stored in.
-
-* `string brackets = "{}"`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
 
 * `string operation` The operation that you want to apply to the set of nodes in the xpath. List of operations detailed below.
 
