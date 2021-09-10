@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName></patchName>
     <arguments>
-        <li>argument1</li>
+        <li>arg1</li>
         <!--As many arguments as there are parameters-->
     </arguments>
 </Operation>
