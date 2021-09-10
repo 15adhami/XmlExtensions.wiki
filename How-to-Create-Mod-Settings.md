@@ -188,5 +188,3 @@ Here is an image of an example mod settings window and the xml code required to 
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-
-[Adding translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)
