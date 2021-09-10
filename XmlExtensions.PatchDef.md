@@ -13,6 +13,8 @@
 ```
 # Description
 `XmlExtensions.PatchDef` is a type of Def that allows you to write your own custom "helper patches". These are equivalent to methods/functions from other programming languages. You may define a list of parameters that you may use within `<apply>` as variables. You may then call the PatchDef with any arguments you want using `XmlExtensions.ApplyPatch`.
+
+PatchDefs need to be Abstract because there is no point in them existing in the DefDatabase after the game finishes applying patches.
  
 # Parameters
 * `List<string> parameters`: The list of parameters to use in the PatchDef.
