@@ -36,7 +36,7 @@ These are the operations that you may place into `<valueOperations>`:
 * `XmlExtensions.UseSettingExternal`
 
 # Example
-Here is a simple example of aggregating two variables then printing them:
+1. Here is a simple example of aggregating two variables then printing them:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
@@ -60,7 +60,7 @@ Here is a simple example of aggregating two variables then printing them:
 </Operation>
 ```
 
-Because the variables are created one at a time, you may use this operation to more conveniently apply a more complicated mathematical operation. In this example, we will apply the function f(x)=(x+1)^2 to the value stored in a setting:
+2. Because the variables are created one at a time, you may use this operation to more conveniently apply a more complicated mathematical operation. In this example, we will apply the function f(x)=(x+1)^2 to the value stored in a setting:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
