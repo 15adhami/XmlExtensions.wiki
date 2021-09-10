@@ -23,7 +23,7 @@ This operation allows you to create as many variables as you want, while only cr
 # Example
 Here is a simple example of aggregating two variables then printing them:
 ```xml
-<Operation Class="XmlExtensions.AggreateValues">
+<Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>1<value>
@@ -45,25 +45,30 @@ Here is a simple example of aggregating two variables then printing them:
 </Operation>
 ```
 
-Because the variables are created one at a time, you may use this operation to more conveniently apply a more complicated mathematical operation. In this example, we will apply the function $f(x)=(x+1)^2$ to the value stored in a setting.
+Because the variables are created one at a time, you may use this operation to more conveniently apply a more complicated mathematical operation. In this example, we will apply the function f(x)=(x+1)^2 to the value stored in a setting:
 ```xml
-<Operation Class="XmlExtensions.AggreateValues">
+<Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
-        <Operation Class="XmlExtensions.CreateVariable">
-            <value>1<value>
-            <storeIn>var1</storeIn>
+        <Operation Class="XmlExtensions.UseSetting">
+            <modId>exampleMod</modId>
+            <key>someKey</key>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
-            <value>2<value>
-            <storeIn>var2</storeIn>
+            <value>{someKey}<value>
+            <value2>1<value2>
+            <operation>+</operation>
+            <storeIn>temp<storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>{temp}<value>
+            <value2>2<value2>
+            <operation>^</operation>
+            <storeIn>output<storeIn>
         </Operation>
     </valueOperations>
     <apply>
         <Operation Class="XmlExtensions.Log">
-            <text>{var1}</text>
-        </Operation>
-        <Operation Class="XmlExtensions.Log">
-            <text>{var2}</text>
+            <text>{output}</text>
         </Operation>
     </apply>
 </Operation>
