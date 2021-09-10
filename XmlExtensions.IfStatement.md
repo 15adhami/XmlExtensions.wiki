@@ -26,7 +26,7 @@ Here is a (kind of pointless) example of using this operation to set the value o
 
 ```xml
 <Operation Class="XmlExtensions.IfStatement">
-    <condition Class="XmlExtensions.Boolean.Comparision">
+    <condition Class="XmlExtensions.Boolean.Comparison">
         <value1>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</value1>
         <fromXml1>true</fromXml1>
         <value2>400</value2>
