@@ -22,7 +22,7 @@
 *** "PatchByCase":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase
 ** Boolean
 *** "Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
-*** "Boolean.Comparision":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparision
+*** "Boolean.Comparison":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparison
 *** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
 *** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
 *** "Boolean.Xor":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor
