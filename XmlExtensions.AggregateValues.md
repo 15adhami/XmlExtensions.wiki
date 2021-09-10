@@ -1,0 +1,70 @@
+```xml
+<Operation Class="XmlExtensions.AggregateValues">
+    <valueOperations>
+        <Operation Class="XmlExtensions.SomeValueOperation">
+        </Operation>
+        <!--As many as you want-->
+    </valueOperations>
+    <apply> 
+        <!--Patch operations here-->
+    </apply>
+</Operation>
+```
+# Description
+`XmlExtensions.AggregateValues` is a patch operation that does not add any new functionality, but simply reduces the need for nesting in your code. You may place as many operations that create variables as you want in `<valueOperations>`, and all of those variables will be created and applied to the operations in `<apply>`.
+
+This operation allows you to create as many variables as you want, while only creating one layer of nesting.
+
+# Parameters
+* `XmlContainer valueOperations`: A collection of operations that create settings. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples).
+
+* `XmlContainer apply`: All occurrences of the variables will be replaced by their values. Then every operation defined in this container is applied.
+
+# Example
+Here is a simple example of aggregating two variables then printing them:
+```xml
+<Operation Class="XmlExtensions.AggreateValues">
+    <valueOperations>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>1<value>
+            <storeIn>var1</storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>2<value>
+            <storeIn>var2</storeIn>
+        </Operation>
+    </valueOperations>
+    <apply>
+        <Operation Class="XmlExtensions.Log">
+            <text>{var1}</text>
+        </Operation>
+        <Operation Class="XmlExtensions.Log">
+            <text>{var2}</text>
+        </Operation>
+    </apply>
+</Operation>
+```
+
+Because the variables are created one at a time, you may use this operation to more conveniently apply a more complicated mathematical operation. In this example, we will apply the function $f(x)=(x+1)^2$ to the value stored in a setting.
+```xml
+<Operation Class="XmlExtensions.AggreateValues">
+    <valueOperations>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>1<value>
+            <storeIn>var1</storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>2<value>
+            <storeIn>var2</storeIn>
+        </Operation>
+    </valueOperations>
+    <apply>
+        <Operation Class="XmlExtensions.Log">
+            <text>{var1}</text>
+        </Operation>
+        <Operation Class="XmlExtensions.Log">
+            <text>{var2}</text>
+        </Operation>
+    </apply>
+</Operation>
+```
