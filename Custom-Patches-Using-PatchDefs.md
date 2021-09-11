@@ -25,7 +25,7 @@ You then call this patch like so:
     </arguments>
 </Operation>
 ```
-That's all you need to do! If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend, it will also greatly cut down on your XML line count.
+That's all you need to do! If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
 
 See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
 
