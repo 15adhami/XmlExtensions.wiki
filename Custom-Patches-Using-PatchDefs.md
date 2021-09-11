@@ -42,7 +42,7 @@ As stated earlier, recursion is supported. However, only void return types are s
 	<Operation Class="XmlExtensions.Log">
 	    <text>{val2}</text> <!--Print the "current" number-->
 	</Operation>
-        <!--If num >= 2, recurse further-->
+        <!--If num >= 2, we need to call this PatchDef again-->
 	<Operation Class="XmlExtensions.IfStatement">
 	    <condition Class="XmlExtensions.Boolean.Comparision">
 		<value1>{num}</value1>
