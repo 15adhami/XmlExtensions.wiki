@@ -23,3 +23,4 @@ PatchDefs need to be Abstract because there is no point in them existing in the 
 
 # Example
 
+See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
