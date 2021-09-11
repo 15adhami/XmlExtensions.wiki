@@ -33,4 +33,4 @@ The mod makes use of PatchDefs to make it very easy to extend and affect more st
     </arguments>
 </Operation>
 ```
-The above patch will even add the settings to the menu for you. Using PatchDefs reduced the line count of this mod from over 1000 to under 200. The way it works is very simple, it is recommended you read the source of "Mood Matters" over here: https://github.com/15adhami/MoodMatters (it is well-commented).
+The above patch will even add the settings to the menu for you. Using PatchDefs reduced the line count of this mod from over 1000 to under 200. It is recommended you read the source of "Mood Matters" over here: https://github.com/15adhami/MoodMatters (it is well-commented).
