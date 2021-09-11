@@ -91,9 +91,9 @@ Calling the PatchDef with n=10:
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>FibPatch</patchName>
     <arguments>
-	<li>0</li>
-	<li>1</li>
-	<li>10</li>
+	<li>0</li> <!--The "previous" number is 0-->
+	<li>1</li> <!--The "current" number is the first 1 in the fibonacci sequence-->
+	<li>10</li> <!--Compute 10 values-->
     </arguments>
 </Operation>
 ```
