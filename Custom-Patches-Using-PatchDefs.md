@@ -34,14 +34,15 @@ As stated earlier, recursion is supported. However, only void return types are s
 ```xml
 <XmlExtensions.PatchDef Name="FibPatch" Abstract="True">
     <parameters>
-	<li>val1</li>
-	<li>val2</li>
-	<li>num</li>
+	<li>val1</li> <!--The "previous" number in the sequence-->
+	<li>val2</li> <!--The "current" number in the sequence-->
+	<li>num</li> <!--The number of values we need to compute-->
     </parameters>
     <apply>
 	<Operation Class="XmlExtensions.Log">
-	    <text>{val2}</text>
+	    <text>{val2}</text> <!--Print the "current" number-->
 	</Operation>
+        <!--If num >= 2, recurse further-->
 	<Operation Class="XmlExtensions.IfStatement">
 	    <condition Class="XmlExtensions.Boolean.Comparision">
 		<value1>{num}</value1>
@@ -49,28 +50,29 @@ As stated earlier, recursion is supported. However, only void return types are s
 		<relation>geq</relation>
 	    </condition>
 	    <caseTrue>
+                <!--Used to reduce nesting-->
 		<Operation Class="XmlExtensions.AggregateValues">
 		    <valueOperations>
 			<Operation Class="XmlExtensions.CreateVariable">
 			    <value>{val1}</value>
 			    <value2>{val2}</value2>
 			    <operation>+</operation>
-			    <storeIn>sum</storeIn>
+			    <storeIn>sum</storeIn> <!--Compute the sum of the previous two numbers-->
 			</Operation>
 			<Operation Class="XmlExtensions.CreateVariable">
 			    <value>{num}</value>
 			    <value2>1</value2>
 			    <operation>-</operation>
-			    <storeIn>newNum</storeIn>
+			    <storeIn>newNum</storeIn> <!--Decrement num-->
 			</Operation>
 		    </valueOperations>
 		    <apply>
 			<Operation Class="XmlExtensions.ApplyPatch">
 			    <patchName>FibPatch</patchName>
 			    <arguments>
-				<li>{val2}</li>
-				<li>{sum}</li>
-				<li>{newNum}</li>
+				<li>{val2}</li> <!--The "current" number is now the "previous" one-->
+				<li>{sum}</li> <!--The sum is now the "current" number-->
+				<li>{newNum}</li> <!--We need to compute 1 less value-->
 			    </arguments>
 			</Operation>
 		    </apply>
