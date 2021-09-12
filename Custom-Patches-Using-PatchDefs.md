@@ -72,7 +72,7 @@ As stated earlier, recursion is supported. However, only void return types are s
 			    <arguments>
 				<li>{val2}</li> <!--The "current" number is now the "previous" one-->
 				<li>{sum}</li> <!--The sum is now the "current" number-->
-				<li>{newNum}</li> <!--We need to compute 1 less value-->
+				<li>{newNum}</li> <!--We need to compute one fewer values-->
 			    </arguments>
 			</Operation>
 		    </apply>
