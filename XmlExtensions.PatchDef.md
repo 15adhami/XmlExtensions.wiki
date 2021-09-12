@@ -22,5 +22,6 @@ PatchDefs need to be Abstract because there is no point in them existing in the 
 * `XmlContainer apply`: All occurrences of the parameters will be replaced by the values given as arguments in `XmlExtensions.ApplyPatch`. Then every operation defined in this container is applied.
 
 # Example
+Read "Custom Patches Using PatchDefs"
 
 See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
