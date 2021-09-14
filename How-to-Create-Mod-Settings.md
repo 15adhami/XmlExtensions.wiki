@@ -5,7 +5,7 @@ Let's say that in your mod you are editing the cost of the recurve bow research 
 
 ```xml
 <Operation Class="PatchOperationReplace">
-    <xpath>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
+    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
     <value>
         <baseCost>500</baseCost>
     </value>
@@ -20,7 +20,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
     <defaultValue>500</defaultValue> <!--What you want the default value of the setting to be-->
     <apply>
         <Operation Class="PatchOperationReplace">
-            <xpath>Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
             <value>
                 <baseCost>{cost}</baseCost> <!--Use the setting's value-->
             </value>
@@ -99,7 +99,7 @@ In this example, we will display the text "Royalty active" above the "Reset Sett
     </mods>
     <caseTrue>
         <Operation Class="PatchOperationInsert">
-            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
+            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
             <order>Prepend</order>
             <value>
                 <li Class="XmlExtensions.Setting.Text">
