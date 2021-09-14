@@ -16,7 +16,7 @@
 Here is an example of copying all the `comps` of one ThingDef to another:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationCopy">
-    <xpath>Defs/ThingDef[defName="someDef1"]/comps/*</xpath>
-    <paste>Defs/ThingDef[defName="someDef2"]/comps</paste>
+    <xpath>/Defs/ThingDef[defName="someDef1"]/comps/*</xpath>
+    <paste>/Defs/ThingDef[defName="someDef2"]/comps</paste>
 </Operation>
 ```
