@@ -6,7 +6,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Boolean.Log` is a patch operation that simply prints to the Log. If all the parameters are null, then it will print the string "XmlExtensions.Log".
+`XmlExtensions.Log` is a patch operation that simply prints to the Log. If all the parameters are null, then it will print the string "XmlExtensions.Log".
 
 # Parameters
 * `string text = null`: If provided, this string will be printed to the Log.
