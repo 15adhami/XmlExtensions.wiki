@@ -13,7 +13,7 @@ Assume we want to make a settings menu that lists out the label of every Ability
             <storeIn>label</storeIn>
             <apply>
                 <Operation Class="PatchOperationAdd">
-                    <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings</xpath>
+                    <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings</xpath>
                     <value>
                         <li Class="XmlExtensions.Setting.Text">
                             <text>{label}</text>
@@ -55,7 +55,7 @@ Next, we can use a PatchDef that has an internal state which gets flipped betwee
 		    <apply>
                         <!--Adding to leftCol-->
 			<Operation Class="PatchOperationAdd"> 
-                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/leftCol</xpath>
+                            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/leftCol</xpath>
 			    <value>
 				<li Class="XmlExtensions.Setting.Text">
 				    <text>{label}</text>
@@ -75,7 +75,7 @@ Next, we can use a PatchDef that has an internal state which gets flipped betwee
 		    <apply>
                         <!--Adding to rightCol-->
 			<Operation Class="PatchOperationAdd"> 
-                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/rightCol</xpath>
+                            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/rightCol</xpath>
 			    <value>
 				<li Class="XmlExtensions.Setting.Text">
 				    <text>{label}</text>
@@ -98,7 +98,7 @@ Next, we can use a PatchDef that has an internal state which gets flipped betwee
 Finally, all we do is call this PatchDef instead of `PatchOperationAdd`:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-    <xpath>Defs/AbilityDef/label</xpath>
+    <xpath>/Defs/AbilityDef/label</xpath>
     <prefixLength>3</prefixLength>
     <storeIn>labelPath</storeIn>
     <apply>
