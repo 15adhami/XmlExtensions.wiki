@@ -111,6 +111,8 @@ In this example, we will display the text "Royalty active" above the "Reset Sett
     </caseTrue>
 </Operation>
 ```
+In order to help with referencing specific settings within xpath, every `Setting` has a node called `<tag>` which does nothing but simply hold a string. You may use this in your xpaths (see Self-Patching Patches for an example use).
+
 
 # Another Example
 Here is an image of an example mod settings window and the xml code required to produce it:
