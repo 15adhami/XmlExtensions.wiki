@@ -55,7 +55,7 @@ Next, we can use a PatchDef that has an internal state which gets flipped betwee
 		    <apply>
                         <!--Adding to leftCol-->
 			<Operation Class="PatchOperationAdd"> 
-                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleModId"]/settings/li[tag="columns"]/leftCol</xpath>
+                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/leftCol</xpath>
 			    <value>
 				<li Class="XmlExtensions.Setting.Text">
 				    <text>{label}</text>
@@ -75,7 +75,7 @@ Next, we can use a PatchDef that has an internal state which gets flipped betwee
 		    <apply>
                         <!--Adding to rightCol-->
 			<Operation Class="PatchOperationAdd"> 
-                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleModId"]/settings/li[tag="columns"]/rightCol</xpath>
+                            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/rightCol</xpath>
 			    <value>
 				<li Class="XmlExtensions.Setting.Text">
 				    <text>{label}</text>
