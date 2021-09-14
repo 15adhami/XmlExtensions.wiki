@@ -33,7 +33,7 @@ However, let's say that this list is too long for our liking and now we want to 
     <label>Example Mod</label>
     <settings>
         <li Class="XmlExtensions.Setting.SplitColumn">
-            <tag>column</tag> <!--Will make it easier to reference in our xpath later-->
+            <tag>columns</tag> <!--Will make it easier to reference in our xpath later-->
             <leftCol/> <!--Just making an empty list-->
             <rightCol/>
         </li>
