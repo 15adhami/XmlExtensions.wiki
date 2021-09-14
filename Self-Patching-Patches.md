@@ -3,7 +3,7 @@ Using PatchDefs, it is possible to write a custom patch operation that patches i
 Assume we want to make a settings menu that lists out the label of every AbilityDef. We can do this by the following patch:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-    <xpath>Defs/AbilityDef/label</xpath>
+    <xpath>/Defs/AbilityDef/label</xpath>
     <prefixLength>3</prefixLength>
     <storeIn>labelPath</storeIn>
     <apply>
