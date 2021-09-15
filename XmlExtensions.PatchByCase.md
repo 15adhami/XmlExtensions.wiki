@@ -27,4 +27,4 @@ This operation is useful when used alongside `XmlExtensions.Setting.RadioButton`
 * `List<Case> cases`: The list of cases. Each case contains a value that will be compared to, and an `<apply>` node that contains all the operations that will be run if matched.
 
 # Example
-
+Read "Self-Patching Patches"
