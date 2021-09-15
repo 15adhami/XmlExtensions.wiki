@@ -90,7 +90,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
 ```
 
 # Dynamically Edit Settings
-Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible.
+Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible. You can use `ForEach`, for example, to automatically add settings for every AbilityDef.
 
 In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example if the DLC is currently active (can be done with `PatchOperationFindMod` as well, of course):
 ```xml
