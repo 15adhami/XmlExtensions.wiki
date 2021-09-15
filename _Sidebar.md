@@ -37,6 +37,7 @@
 [CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
 [EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
+[GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
 </details>
 <details close>
