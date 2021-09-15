@@ -118,3 +118,4 @@ Finally, all we do is call this PatchDef instead of `PatchOperationAdd`:
     </apply>
 </Operation>
 ```
+![image](https://user-images.githubusercontent.com/35755361/133440975-bb5dd631-a8c3-4922-b649-d8411d872c1a.png)
