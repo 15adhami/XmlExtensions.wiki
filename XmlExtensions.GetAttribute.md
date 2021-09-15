@@ -20,3 +20,23 @@
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
+# Example
+Here is an example of printing the Name attribute of every Abstract AbilityDef:
+```xml
+<Operation Class="XmlExtensions.ForEach">
+    <xpath>/Defs/AbilityDef[@Abstract="True"]</xpath>
+    <storeIn>DEF</storeIn>
+    <apply>
+        <Operation Class="XmlExtensions.GetAttribute">
+            <xpath>{DEF}</xpath>
+            <attribute>Name</attribute>
+            <storeIn>attr</storeIn>
+            <apply>
+                <Operation Class="XmlExtensions.Log">
+                    <text>{attr}</text>
+                </Operation>
+            </apply>
+        </Operation>
+    </apply>
+</Operation>
+```
