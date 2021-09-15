@@ -18,9 +18,7 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
 ``` 
 
 # Overview
-XML Extensions includes many patch operations and features for you to use in your mod. It is recommended you read "How to Create Mod Settings" and read through the reference to learn how to use this mod.
-
-Here is a summary of what each category of patch operations do:
+XML Extensions includes many patch operations and features for you to use in your mod. Here is a summary of what each category of patch operations do:
 
 * Patch Operations - These are just standard operations that you would expect. They each edit the XML document in a unique way. Includes operations such as `PatchOperationAddOrReplace` and `PatchOperationMath`.
 * Data Operations - These operations are focused on manipulating or accessing data values. Includes operations such as `CreateVariable` and `Log`.
