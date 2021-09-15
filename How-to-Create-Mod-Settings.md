@@ -38,7 +38,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
         <li Class="XmlExtensions.Setting.Textbox"> <!--Can use any class from XmlExtensions.Setting-->
             <key>cost</key>
             <label>Recurve bow research cost</label>
-            <defaultValue>500</defaultValue> <!-- Can generally skip since we already defined the defaultValue, but its good practice to include again -->
+            <defaultValue>500</defaultValue> <!--Can generally skip, but it's good to include again to avoid possible bugs-->
         </li>
     </settings>
 </XmlExtensions.SettingsMenuDef>
