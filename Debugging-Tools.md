@@ -6,7 +6,8 @@ While XML Extensions is loaded in your mod list, any patch operations that fail 
 Don't forget that `XmlExtensions.Log` exists as well, so you may print to the log to help debug.
 
 The black screen errors that commonly occur when XML isn't formatted correctly will boot to the main menu and throw an error instead as long as XML Extensions is active. The error message will contain "FATAL ERROR" and a stack trace, but that trace is usually something you don't need to worry about. You must read all the other errors and warnings to find the start of the chain of errors that eventually leads to the fatal error.
-![image](https://user-images.githubusercontent.com/35755361/133526751-5ce25da2-e652-4837-9392-7dd23dd46650.png)
+
+![image](https://user-images.githubusercontent.com/35755361/133527135-7568edd4-d6a7-4c11-9c74-5c594e95c2a2.png)
 
 
 
