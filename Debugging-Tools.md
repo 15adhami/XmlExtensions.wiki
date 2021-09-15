@@ -1,4 +1,4 @@
-You should almost NEVER use the `<success>Always</success>` tag. It is mostly only used if you need to place a `PatchOperationTest` within a `PatchOperationSequence`; although all the new patch operations added by XML Extensions should make this tag redundant now either way.
+Note: You should almost never use the `<success>Always</success>` tag. It is mostly only used if you need to place a `PatchOperationTest` within a `PatchOperationSequence`; although all the new patch operations added by XML Extensions should make this tag redundant now either way.
 
 ## General Info
 While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you in detail which part of the operation failed. It is important to note that currently only patch operation failure errors will be detected and given a stack trace for. If the error is, for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
