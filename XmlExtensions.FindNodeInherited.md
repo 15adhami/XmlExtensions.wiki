@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.FindNodeRecursive">
+<Operation Class="XmlExtensions.FindNodeInherited">
     <xpathDef></xpathDef>
     <xpathLocal></xpathLocal>
     <storeIn></storeIn>
@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.FindNodeRecursive` is a patch operation that first searches for the Def pointed at by `<xpathDef>`, then it will search for the node within the Def that is being pointed at by `<xpathLocal>`. If there is no match found, the operation will begin to search recursively through the ancestors of the Def until it finds a match. Once a match is found, the value in that node will be stored in the variable, and the patches in `<apply>` are run.
+`XmlExtensions.FindNodeInherited` is a patch operation that first searches for the Def pointed at by `<xpathDef>`, then it will search for the node within the Def that is being pointed at by `<xpathLocal>`. If there is no match found, the operation will begin to search recursively through the ancestors of the Def until it finds a match. Once a match is found, the value in that node will be stored in the variable, and the patches in `<apply>` are run.
 
 The patch operation helps XML mods circumvent the problem that patches can't be run after the inheritance stage. Look at examples.
 
@@ -39,19 +39,19 @@ In this example, we will print the label and the duration of every AbilityDef, e
 	            <fromXml>true</fromXml>
 	            <storeIn>label</storeIn>
 	        </Operation>
-	        <Operation Class="XmlExtensions.FindNodeRecursive">
+	        <Operation Class="XmlExtensions.FindNodeInherited">
 	            <xpathDef>{DEF}</xpathDef>
-	            <xpathLocal>statBases/Ability_Duration</xpathLocal>
-	            <storeIn>duration</storeIn>
+	            <xpathLocal>verbProperties/range</xpathLocal>
+	            <storeIn>range</storeIn>
 	        </Operation>
 	    </valueOperations>
 	    <apply>
 		<Operation Class="XmlExtensions.Log">
-		    <text>{label}: {duration}</text>
+		    <text>{label}: {range}</text>
 		</Operation>
 	    </apply>
 	</Operation>
     </apply>
 </Operation>
 ```
-![image](https://user-images.githubusercontent.com/35755361/133430561-91414fb1-3b09-4a2e-bca6-eed5a6ccf353.png)
+![image](https://user-images.githubusercontent.com/35755361/133435799-6e65abb7-fa7b-400c-ac39-dfd3b06d1e60.png)
