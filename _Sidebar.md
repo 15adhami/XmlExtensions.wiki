@@ -2,11 +2,11 @@
 
 ## Tutorials
 
-[Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
 [Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
 [More Menu Examples](https://github.com/15adhami/XmlExtensions/wiki/More-Menu-Examples)<br>
 [Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
+[Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Self-Patching Patches](https://github.com/15adhami/XmlExtensions/wiki/Self-Patching-Patches)<br>
 [Debugging Help](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help)<br>
 [XPath Examples](https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples)
