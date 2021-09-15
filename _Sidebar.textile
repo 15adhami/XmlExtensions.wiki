@@ -28,6 +28,7 @@
 ** Boolean
 *** "Boolean.And":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And
 *** "Boolean.Comparison":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparison
+*** "Boolean.FindMod":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.FindMod
 *** "Boolean.Not":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not
 *** "Boolean.Or":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or
 *** "Boolean.Xor":https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor
