@@ -1,6 +1,6 @@
 [Home](https://github.com/15adhami/XmlExtensions/wiki)
-<details close>
-<summary>Tutorials</summary>
+
+## Tutorials
 
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
@@ -10,7 +10,6 @@
 [Self-Patching Patches](https://github.com/15adhami/XmlExtensions/wiki/Self-Patching-Patches)<br>
 [Debugging Help](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help)<br>
 [XPath Examples](https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples)
-</details>
 
 ## Reference
 
