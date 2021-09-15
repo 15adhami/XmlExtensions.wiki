@@ -8,6 +8,8 @@
 ```
 # Description
 `XmlExtensions.PatchOperationSortList` is a patch operation that sorts any list in XML.
+
+A possible use for this patch operation is to sort a list of settings in your settings menu after you have dynamically added them.
  
 # Parameters
 * `string xpath`: The xpath of the list(s) you want to sort.
