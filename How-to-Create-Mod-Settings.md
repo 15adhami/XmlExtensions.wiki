@@ -84,6 +84,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
         <li Class="XmlExtensions.Setting.Checkbox">
             <key>toggle</key>
             <label>Apply patch?</label>
+            <defaultValue>true</defaultValue>
         </li>
     </settings>
 </XmlExtensions.SettingsMenuDef>
