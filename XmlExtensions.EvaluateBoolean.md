@@ -18,3 +18,21 @@
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
+# Example
+Here is an example of printing whether or not the RecurveBow research project has a baseCost of at least 300:
+```xml
+<Operation Class="XmlExtensions.EvaluateBoolean">
+    <condition Class="XmlExtensions.Boolean.Comparison">
+        <value1>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</value1>
+        <fromXml1>true</fromXml1>
+        <value2>300</value>
+        <relation>geq</relation>
+    </condition>
+    <storeIn>eval</storeIn>
+    <apply>
+        <Operation Class="XmlExtensions.Log">
+            <text>{eval}</text>
+        </Operation>
+    </apply>
+</Operation>
+```
