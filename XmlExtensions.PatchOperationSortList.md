@@ -41,3 +41,33 @@ It will now be:
     <li>3</li>
 </someList>
 ```
+2. It is possible to sort lists that aren't just a direct list of values as well. Assume we want to sort the following list of nodes by the  `<value>` node in each `<nodeA>` node:
+```xml
+<list>
+    <li>
+        <nodeA>
+            <value>2</value>
+        </nodeA>
+        <nodeB>someValue</nodeB>
+    </li>
+    <li>
+        <nodeA>
+            <value>3</value>
+        </nodeA>
+        <nodeB>someValue</nodeB>
+    </li>
+    <li>
+        <nodeA>
+            <value>1</value>
+        </nodeA>
+        <nodeB>someValue</nodeB>
+    </li>
+</list>
+```
+This can be done by using this patch:
+```xml
+<Operation Class="XmlExtensions.PatchOperationSortList">
+    <xpath>list</xpath> <!--xpath to list here-->
+    <xpathLocal>nodeA/value</xpathLocal> <!--Within each <li>, use the <value> node for comparison-->
+</Operation>
+```
