@@ -1,0 +1,97 @@
+[Home](https://github.com/15adhami/XmlExtensions/wiki)
+<details close>
+<summary>Tutorials</summary>
+
+[Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
+[How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
+[Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
+[More Menu Examples](https://github.com/15adhami/XmlExtensions/wiki/More-Menu-Examples)<br>
+[Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
+[Self-Patching Patches](https://github.com/15adhami/XmlExtensions/wiki/Self-Patching-Patches)<br>
+[Debugging Help](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help)<br>
+[XPath Examples](https://github.com/15adhami/XmlExtensions/wiki/XPath-Examples)
+</details>
+
+## Reference
+
+<details close>
+<summary>Patch Operations</summary>
+
+[ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch)<br>
+[PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
+[PatchOperationCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy)<br>
+[PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
+[PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
+[PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd)<br>
+[PatchOperationSafeAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace)<br>
+[PatchOperationSafeCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeCopy)<br>
+[PatchOperationSafeRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeRemove)<br>
+[PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList)
+</details>
+<details close>
+<summary>Control Operations</summary>
+
+[FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod)<br>
+[ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach)<br>
+[ForLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop)<br>
+[IfStatement](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement)<br>
+[PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)
+</details>
+<details close>
+<summary>Boolean</summary>
+
+[Boolean.And](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And)<br>
+[Boolean.Comparison](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparison)<br>
+[Boolean.FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.FindMod)<br>
+[Boolean.Not](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not)<br>
+[Boolean.Or](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or)<br>
+[Boolean.Xor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor)
+</details>
+<details close>
+<summary>Data Operations</summary>
+
+[AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues)<br>
+[CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
+[CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
+[EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
+[GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
+[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
+</details>
+<details close>
+<summary>Mod Settings</summary>
+
+[OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch)<br>
+[OptionalPatchExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatchExternal)<br>
+[SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
+[UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting)<br>
+[UseSettingExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingExternal)<br>
+[UseSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettings)<br>
+[UseSettingsExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingsExternal)
+</details>
+<details close>
+<summary>Setting</summary>
+
+[Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
+[Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
+[Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
+[Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
+[Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
+[Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
+[Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
+[Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
+[Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons)<br>
+[Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range)<br>
+[Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings)<br>
+[Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
+[Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
+[Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
+[Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
+[Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
+[Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
+[Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
+[Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
+[Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
+[Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
+</details>
+
+[C# Methods](https://github.com/15adhami/XmlExtensions/wiki/C%23-Methods)
