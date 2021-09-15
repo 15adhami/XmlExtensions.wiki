@@ -36,6 +36,7 @@
 [CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
 [CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
 [EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
+[FindNodeInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindNodeInherited)<br>
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
