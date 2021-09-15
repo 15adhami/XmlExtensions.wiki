@@ -30,6 +30,16 @@
 [PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList)
 </details>
 <details close>
+<summary>Data Operations</summary>
+
+[AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues)<br>
+[CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
+[CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
+[EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
+[GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
+[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
+</details>
+<details close>
 <summary>Control Operations</summary>
 
 [FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod)<br>
@@ -47,16 +57,6 @@
 [Boolean.Not](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not)<br>
 [Boolean.Or](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or)<br>
 [Boolean.Xor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor)
-</details>
-<details close>
-<summary>Data Operations</summary>
-
-[AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues)<br>
-[CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
-[CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
-[EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
-[GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
-[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
 </details>
 <details close>
 <summary>Mod Settings</summary>
