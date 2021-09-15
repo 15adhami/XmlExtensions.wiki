@@ -1,5 +1,5 @@
 [Home](https://github.com/15adhami/XmlExtensions/wiki)<br>
-[Debugging Help](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Help)
+[Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)
 
 ## Tutorials
 
