@@ -63,7 +63,7 @@ The string that is stored in `value` will be placed into the variable defined by
 * `concat`: `var = value | value2` where `|` represents concatenation
 
 # Example
-Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
+1. Here is a simple example of setting the value of gold to be equal to the mass of plasteel:
 ```xml
 <Operation Class="XmlExtensions.CreateVariable">
     <storeIn>valPlasteel</storeIn>
@@ -80,7 +80,7 @@ Here is a simple example of setting the value of gold to be equal to the mass of
 </Operation>
 ```
 
-Another use for this is applying mathematical operations on other variables. This can be used to convert between units. You can ask for number of days or hours in your settings menu, but convert it to ticks to be used in the actual XML (days/hours are much more user-friendly compared to ticks). Here is an example of converting a percentage to a decimal:
+2. Another use for this is applying mathematical operations on other variables. This can be used to convert between units. You can ask for number of days or hours in your settings menu, but convert it to ticks to be used in the actual XML (days/hours are much more user-friendly compared to ticks). Here is an example of converting a percentage to a decimal:
 
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
