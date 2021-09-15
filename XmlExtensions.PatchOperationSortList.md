@@ -19,9 +19,25 @@
 * `bool reverse = false`: If this is true, the list will be sorted in descending order instead of ascending.
 
 # Example
-Here is an example of sorting a list of numbers:
+1. Here is an example of sorting a list of numbers:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSortList">
     <xpath>Defs/ThingDef[defName="someDef"]/someList</xpath>
 </Operation>
+```
+If the list of numbers was originally:
+```xml
+<someList>
+    <li>3</li>
+    <li>1</li>
+    <li>2</li>
+</someList>
+```
+It will now be:
+```xml
+<someList>
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+</someList>
 ```
