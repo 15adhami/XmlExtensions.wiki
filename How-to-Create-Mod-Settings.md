@@ -116,6 +116,7 @@ In order to help with referencing specific settings within xpath, every `Setting
 
 There is also another setting called `Setting.Group` whose purpose is to help you reference a group of settings in xpath.
 
+`PatchOperationSortList` is useful for sorting settings after they have been dynamically added.
 
 # Another Example
 Here is an image of an example mod settings window and the xml code required to produce it:
