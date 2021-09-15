@@ -26,7 +26,7 @@ The patch operation helps XML mods circumvent the problem that patches can't be 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
 # Example
-In this example, we will print the label and the duration of every AbilityDef, even though some abilities might inherit its duration from a parent Def:
+In this example, we will print the label and the range of every AbilityDef, even though some abilities might inherit its range from a parent Def:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/AbilityDef[label]</xpath>
