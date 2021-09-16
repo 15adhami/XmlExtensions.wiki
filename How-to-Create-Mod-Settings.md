@@ -113,7 +113,7 @@ In this example, we will display the text "Royalty active" above the "Reset Sett
     </caseTrue>
 </Operation>
 ```
-In order to help with referencing specific settings within xpath, every `Setting` has a node called `<tag>` which does nothing but simply hold a string. You may use this in your xpaths (see [Self-Patching Patches](https://github.com/15adhami/XmlExtensions/wiki/Self-Patching-Patches) for an example use, it appears in the second XML code block).
+In order to help with referencing specific settings within xpath, every `Setting` has a node called `<tag>` which does nothing but simply hold a string. You may use this in your xpaths (see [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values) for an example use, it appears in the second XML code block).
 
 There is also another setting called [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group) whose purpose is to help you reference a group of settings in xpath.
 
