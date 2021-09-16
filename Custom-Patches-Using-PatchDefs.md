@@ -1,6 +1,6 @@
-With XML Extensions, it is possible to create "helper patches". These are equivalent to methods and functions from other programming languages. This is done by creating a PatchDef.
+With XML Extensions, it is possible to create "helper patches". These are equivalent to methods and functions from other programming languages. This is done by creating a [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef).
 
-A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call it very quickly using `XmlExtensions.ApplyPatch`. PatchDefs may call other PatchDefs, and even support recursion!
+A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call it very quickly using [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch). PatchDefs may call other PatchDefs, and even support recursion!
 
 # Simple Example
 Let's take a look at the most simple example: a PatchDef that prints the input. Place this Def anywhere in the Defs folder of your mod:
