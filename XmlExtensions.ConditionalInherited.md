@@ -27,7 +27,7 @@
 * `XmlContainer caseFalse = null`: If provided, the patches in here will be applied if there is no match.
 
 # Example
-In this example, we will print to the Log if Skip AblityDef contains or inherits a `<category>` node:
+In this example, we will print to the Log if the `Skip` AbilityDef contains or inherits a `<category>` node:
 ```xml
 <Operation Class="XmlExtensions.ConditionalInherited">
     <xpathDef>Defs/AbilityDef[defName="Skip"]</xpathDef>
