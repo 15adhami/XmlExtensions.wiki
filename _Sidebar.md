@@ -40,8 +40,8 @@
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
-[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
-[StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)
+[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)<br>
+[StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
 [StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)
 </details>
 <details close>
