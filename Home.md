@@ -15,6 +15,8 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
 </loadAfter>
 ``` 
 
+Join the discord! https://discord.gg/mrrEhHnSQy
+
 # Overview
 XML Extensions includes many patch operations and features for you to use in your mod. Many tools to help you debug and analyze your XML code are also included, look at [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools) to read a summary.
 
