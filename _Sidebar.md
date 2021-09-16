@@ -60,6 +60,8 @@
 
 [Boolean.And](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And)<br>
 [Boolean.Comparison](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Comparison)<br>
+[Boolean.Conditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Conditional)<br>
+[Boolean.ConditionalInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.ConditionalInherited)<br>
 [Boolean.FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.FindMod)<br>
 [Boolean.Not](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Not)<br>
 [Boolean.Or](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Or)<br>
