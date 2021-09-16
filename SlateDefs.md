@@ -46,7 +46,7 @@ Next, we will create a SlateDef in our `/Defs` folder that will store which colu
     <column>leftCol</column> <!--Default column is leftCol-->
 </XmlExtensions.SlateDef>
 ```
-Finally, all we do is call this PatchDef instead of `PatchOperationAdd`:
+Finally, all we do is load this value from the SlateDef into a variable, and Add to that column:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/AbilityDef/label</xpath>
