@@ -27,10 +27,10 @@ The mod makes use of PatchDefs to make it very easy to extend and affect more st
     <arguments>
 	<li>workspeed</li> <!--Name of stat (no spaces)-->
 	<li>Global work speed</li> <!--Label for settings menu-->
-	<li>WorkSpeedGlobal</li> <!--Defname of the StatDef-->
+	<li>WorkSpeedGlobal</li> <!--defname of the StatDef-->
 	<li>90</li> <!--Default min modifier-->
 	<li>110</li> <!--Default max modifier-->
     </arguments>
 </Operation>
 ```
-The above patch will even add new settings for that stat to the menu. Using PatchDefs reduced the line count of this mod from over 1000 to under 200. It is recommended you read the source of "Mood Matters" over here: https://github.com/15adhami/MoodMatters (it is well-commented).
+The above patch will even add new settings for that stat to the menu. Using PatchDefs reduced the line count of this mod from over 1000 to under 200. It will also be much easier to maintain in the future, as only one PatchDef needs to be edited. It is recommended you read the source of "Mood Matters" over here: https://github.com/15adhami/MoodMatters (it is well-commented).
