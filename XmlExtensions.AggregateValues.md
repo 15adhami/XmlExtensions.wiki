@@ -29,6 +29,8 @@ These are the operations that you may place into `<valueOperations>`:
 
 * `XmlExtensions.EvaluateBoolean`
 
+* `XmlExtensions.FindNodeInherited`
+
 * `XmlExtensions.GetAttribute`
 
 * `XmlExtensions.UseSetting`
