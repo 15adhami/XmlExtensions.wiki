@@ -37,3 +37,5 @@ Here is an example of printing the defName of every animal that spawns in a trop
     </apply>
 </Operation>
 ```
+
+![image](https://user-images.githubusercontent.com/35755361/133529907-5821dcf9-8a12-4d8c-9cb9-e04075d71aea.png)
