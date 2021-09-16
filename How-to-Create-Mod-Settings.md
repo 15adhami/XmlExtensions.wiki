@@ -1,4 +1,4 @@
-One of the main features of XML Extensions is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings is done in two parts: Using the settings in your patches, and creating a SettingsMenuDef. Let's take a look at an example to see how.
+One of the main features of XML Extensions is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings is done in two parts: Using the settings in your patches via [XmlExtensions.UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting), and creating a [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). Let's take a look at an example to see how.
 
 # Quick Example
 Let's say that in your mod you are editing the cost of the recurve bow research project to be 500 via the following patch operation:
@@ -54,16 +54,16 @@ Lastly, make sure that your modId is unique from all other mod's. Usually the be
 ### Basic Settings
 XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
 
-1. `Setting.Checkbox`: Makes a checkbox that gives a boolean `true` or `false` value to the key.
-2. `Setting.Slider` and `Setting.Numeric`: Used for numeric input. Can be set to a float or an integer value.
-3. `Setting.RadioButtons`: Display a list of radio buttons to allow the user to pick one out of several options.
-4. `Setting.Text`: Display text to the menu.
-5. `Setting.Gap` and `Setting.GapLine`: These simply create a gap, or create a gap with a line through it.
-6. `Setting.ResetSettings`: Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
-7. `Setting.SplitColumn`: Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
+1. [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox): Makes a checkbox that gives a boolean `true` or `false` value to the key.
+2. [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider) and [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric): Used for numeric input. Can be set to a float or an integer value.
+3. [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons): Display a list of radio buttons to allow the user to pick one out of several options.
+4. [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text): Display text to the menu.
+5. [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap) and [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine): These simply create a gap, or create a gap with a line through it.
+6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
+7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
 
 # Toggleable Patch
-Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. Here is an example of patching if an option is true.
+Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>exampleMod</modId>
@@ -91,7 +91,7 @@ Using `XmlExtensions.OptionalPatch`, it is possible to make toggleable patches. 
 ```
 
 # Dynamically Edit Settings
-Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible. You can use `ForEach`, for example, to automatically add settings for every AbilityDef.
+Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from vanilla and XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible. You can use [ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach), for example, to automatically add settings for every AbilityDef.
 
 In this example, we will display the text "Royalty active" above the "Reset Settings" button from our previous example if the DLC is currently active (can be done with `PatchOperationFindMod` as well, of course):
 ```xml
@@ -113,11 +113,11 @@ In this example, we will display the text "Royalty active" above the "Reset Sett
     </caseTrue>
 </Operation>
 ```
-In order to help with referencing specific settings within xpath, every `Setting` has a node called `<tag>` which does nothing but simply hold a string. You may use this in your xpaths (see Self-Patching Patches for an example use, it appears in the second XML code block).
+In order to help with referencing specific settings within xpath, every `Setting` has a node called `<tag>` which does nothing but simply hold a string. You may use this in your xpaths (see [Self-Patching Patches](https://github.com/15adhami/XmlExtensions/wiki/Self-Patching-Patches) for an example use, it appears in the second XML code block).
 
-There is also another setting called `Setting.Group` whose purpose is to help you reference a group of settings in xpath.
+There is also another setting called [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group) whose purpose is to help you reference a group of settings in xpath.
 
-`PatchOperationSortList` is useful for sorting settings after they have been dynamically added.
+[PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList) is useful for sorting settings after they have been dynamically added.
 
 # Another Example
 Here is an image of an example mod settings window and the xml code required to produce it:
