@@ -46,7 +46,8 @@
 </details>
 <details close>
 <summary>Control Operations</summary>
-
+[Conditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Conditional)
+[ConditionalInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ConditionalInherited)
 [FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod)<br>
 [ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach)<br>
 [ForLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop)<br>
