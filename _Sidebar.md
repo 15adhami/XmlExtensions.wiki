@@ -39,7 +39,7 @@
 [FindNodeInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindNodeInherited)<br>
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
-[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)
+[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
 [SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
 </details>
 <details close>
