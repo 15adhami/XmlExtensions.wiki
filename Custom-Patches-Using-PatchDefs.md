@@ -5,6 +5,7 @@ A PatchDef is a type of Def that allows you to write a custom patch operation us
 # Simple Example
 Let's take a look at the most simple example: a PatchDef that prints the input. Place this Def anywhere in the Defs folder of your mod:
 ```xml
+<!--Make it Abstract-->
 <XmlExtensions.PatchDef Name="exampleMod_ExamplePatch" Abstract="True">
     <parameters>
         <li>param1</li> <!--We will print any text that is inputted here-->
