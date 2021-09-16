@@ -7,11 +7,11 @@ Let's take a look at the most simple example: a PatchDef that prints the input. 
 ```xml
 <XmlExtensions.PatchDef Name="exampleMod_ExamplePatch" Abstract="True">
     <parameters>
-        <li>param1</li>
+        <li>param1</li> <!--We will print any text that is inputted here-->
     </parameters>
     <apply>
         <Operation Class="XmlExtensions.Log">
-            <text>{param1}</text>
+            <text>{param1}</text> <!--Substituting the parameter value-->
         </Operation>
     </apply>
 </XmlExtensions.PatchDef>
@@ -21,7 +21,7 @@ You then call this patch like so:
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>exampleMod_ExamplePatch</patchName>
     <arguments>
-        <li>Print this text</li>
+        <li>Print this text</li> <!--The argument for param1-->
     </arguments>
 </Operation>
 ```
