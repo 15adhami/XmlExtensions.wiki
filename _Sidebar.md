@@ -54,7 +54,8 @@
 [ForEachDescendant](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEachDescendant)<br>
 [ForLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop)<br>
 [IfStatement](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement)<br>
-[PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)
+[PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)<br>
+[WhileLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop)
 </details>
 <details close>
 <summary>Boolean</summary>
