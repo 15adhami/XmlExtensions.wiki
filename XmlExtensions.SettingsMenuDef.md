@@ -4,6 +4,7 @@
     <modId></modId>
     <label></label>
     <defaultSpacing>default = 2</defaultSpacing>
+    <subMenu>default = false</subMenu>
     <settings>
         <!--List of settings here-->
         <li Class="XmlExtensions.Setting.Something">
@@ -26,8 +27,9 @@ This only creates the settings listed and defines the settings window for your m
 
 * `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
 
+* `bool subMenu = false`: If this is true, then the menu won't be created as a normal settings menu. Instead, you must access it via a Setting.SubMenu. If using a submenu, don't forget to create a "back" button to go back to the main settings menu. If this is true, you may skip the `label` node.
+
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
 # Example
-Read "How to Create Mod Settings".
 
