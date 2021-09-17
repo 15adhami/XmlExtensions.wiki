@@ -24,6 +24,10 @@ This operation is mostly useful when applied along with a SlateDef. Make sure th
 Here is an example of printing the numbers between 0 and 10:
 
 ```xml
+<XmlExtensions.SlateDef Name="ExampleSlate" Abstract="True">
+    <val>0</val>
+</XmlExtensions.SlateDef>
+
 <Operation Class="XmlExtensions.WhileLoop">
     <condition Class="XmlExtensions.Boolean.Comparison">
 	<value1>Defs/XmlExtensions.SlateDef[@Name="ExampleSlate"]/val</value1>
