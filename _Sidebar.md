@@ -83,6 +83,7 @@
 <summary>Setting</summary>
 
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
+[Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
 [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
 [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
@@ -98,7 +99,6 @@
 [Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
 [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
 [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
-[Setting.SubMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SubMenu)<br>
 [Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
 [Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
 [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
