@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.WhileLoop">
     <condition Class="XmlExtensions.Boolean.Something">
-        <!--XmlExtensions.Boolean patch here-->
+        <!--XmlExtensions.Boolean here-->
     </condition>
     <apply> 
         <!--Patch operations here-->
