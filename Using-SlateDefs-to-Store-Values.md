@@ -43,10 +43,10 @@ However, let's say that this list is too long for our liking and now we want to 
 Next, we will create a SlateDef in our `/Defs` folder that will store which column we will add to next:
 ```xml
 <XmlExtensions.SlateDef Name="exampleMod_Slate" Abstract="True">
-    <column>leftCol</column> <!--Default column is leftCol-->
+    <column>left</column> <!--By default, Add to leftCol first-->
 </XmlExtensions.SlateDef>
 ```
-Finally, all we do is load this value from the SlateDef into a variable, and Add to that column:
+Finally, we load this value from the SlateDef into a variable, check what column to Add to using `PatchByCase`, and Add to that column:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/AbilityDef/label</xpath>
@@ -64,14 +64,53 @@ Finally, all we do is load this value from the SlateDef into a variable, and Add
                     <fromXml>true</fromXml>
                     <storeIn>column</storeIn>
                     <apply>
-                        <Operation Class="PatchOperationAdd"> 
-                            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/{column}</xpath>
-                            <value>
-				<li Class="XmlExtensions.Setting.Text">
-				    <text>{label}</text>
-				</li>
-			    </value>
-                        </Operation>
+                        <Operation Class="XmlExtensions.PatchByCase">
+                            <value>{column}</value>
+                            <cases>
+                                <li>
+                                    <value>left</value>
+                                    <apply>
+                                        <Operation Class="PatchOperationAdd"> 
+                                            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/leftCol</xpath>
+                                            <value>
+				                <li Class="XmlExtensions.Setting.Text">
+				                    <text>{label}</text>
+				                </li>
+			                    </value>
+                                        </Operation>
+
+                                        <!--Add to rightCol next time-->
+                                        <Operation Class="PatchOperationReplace">
+                                            <xpath>/Defs/XmlExtensions.SlateDef[@Name="exampleMod_Slate"]/column</xpath>
+                                            <value>
+                                                <column>right</column>
+                                            </value>
+                                        </Operation>
+                                    </apply>
+                                </li>
+                                <li>
+                                    <value>right</value>
+                                    <apply>
+                                        <Operation Class="PatchOperationAdd"> 
+                                            <xpath>/Defs/XmlExtensions.SettingsMenuDef[modId="exampleMod"]/settings/li[tag="columns"]/rightCol</xpath>
+                                            <value>
+				                <li Class="XmlExtensions.Setting.Text">
+				                    <text>{label}</text>
+				                </li>
+			                    </value>
+                                        </Operation>
+
+                                        <!--Add to leftCol next time-->
+                                        <Operation Class="PatchOperationReplace">
+                                            <xpath>/Defs/XmlExtensions.SlateDef[@Name="exampleMod_Slate"]/column</xpath>
+                                            <value>
+                                                <column>left</column>
+                                            </value>
+                                        </Operation>
+                                    </apply>
+                                </li>
+                            </cases>
+                        </Operation>                        
                     </apply>
                 </Operation>
             </apply>
