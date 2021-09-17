@@ -59,6 +59,7 @@ Finally, we load this value from the SlateDef into a variable, check what column
             <fromXml>true</fromXml>
             <storeIn>label</storeIn>
             <apply>
+                <!--Load the column from the SlateDef-->
                 <Operation Class="XmlExtensions.CreateVariable">
                     <value>Defs/XmlExtensions.SlateDef[@Name="exampleMod_Slate"]/column</value>
                     <fromXml>true</fromXml>
