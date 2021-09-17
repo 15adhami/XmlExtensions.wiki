@@ -98,6 +98,7 @@
 [Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
 [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
 [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
+[Setting.SubMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SubMenu)<br>
 [Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
 [Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
 [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
