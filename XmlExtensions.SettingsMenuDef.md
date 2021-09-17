@@ -27,7 +27,7 @@ This only creates the settings listed and defines the settings window for your m
 
 * `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
 
-* `bool subMenu = false`: If this is true, then the menu won't be created as a normal settings menu. Instead, you must access it via a [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>. If using a submenu, don't forget to create a "back" button to go back to the main settings menu. If this is true, you may skip the `label` node.
+* `bool subMenu = false`: If this is true, then the menu won't be created as a normal settings menu. Instead, you must access it via a [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu). If using a submenu, don't forget to create a "back" button to go back to the main settings menu. If this is true, you may skip the `label` node.
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
