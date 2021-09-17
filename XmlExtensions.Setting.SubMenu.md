@@ -5,7 +5,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Setting.SubMenu` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that, when pressed, displays the menu given in `<menu>`.
+`XmlExtensions.Setting.SubMenu` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that displays the menu given in `<menu>` when pressed.
 
 The default height of this setting, not including any extra spacing, is 30px.
 
