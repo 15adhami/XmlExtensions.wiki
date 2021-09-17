@@ -1,4 +1,6 @@
-By creating a SlateDef, you can essentially have a "chalkboard" to work with in your patches. You may temporarily store and use and data in here. These can be very powerful if used properly. Let's look at an example to see why this can be useful:
+By creating a SlateDef, you can essentially have a "chalkboard" to work with in your patches. You may temporarily store and use and data in here. These can be very powerful if used properly. See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop#example) for a very basic but useless example.
+
+Let's look at an example to see why this can be useful:
 
 Assume we want to make a settings menu that lists out the label of every AbilityDef. We can do this by the following patch:
 ```xml
