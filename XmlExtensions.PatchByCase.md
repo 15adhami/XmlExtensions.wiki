@@ -15,7 +15,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.PatchByCase` is a patch operation that is essentially behaves as a long if-else chain. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds it match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the first case by default.
+`XmlExtensions.PatchByCase` is a patch operation that essentially behaves as a long if-else chain. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds it match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the first case by default.
 
 You can dedicate the first case as a "default" case by setting its `<value>` parameter to something you know will never be matched. That way it will act as the "else" case to the if-else chain.
 
