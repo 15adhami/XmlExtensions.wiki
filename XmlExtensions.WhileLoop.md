@@ -29,6 +29,7 @@ Here is an example of printing the numbers between 0 and 10:
 </XmlExtensions.SlateDef>
 
 <Operation Class="XmlExtensions.WhileLoop">
+    <!--Check that <val> is less than or equal to 10-->
     <condition Class="XmlExtensions.Boolean.Comparison">
 	<value1>Defs/XmlExtensions.SlateDef[@Name="ExampleSlate"]/val</value1>
 	<fromXml1>true</fromXml1>
@@ -36,9 +37,12 @@ Here is an example of printing the numbers between 0 and 10:
 	<relation>leq</relation>
     </condition>
     <apply>
+        <!--Log the current value-->
 	<Operation Class="XmlExtensions.Log">
 	    <xpath>Defs/XmlExtensions.SlateDef[@Name="ExampleSlate"]/val</xpath>
 	</Operation>
+
+        <!--Increment <val>-->
 	<Operation Class="XmlExtensions.PatchOperationMath">
 	    <xpath>Defs/XmlExtensions.SlateDef[@Name="ExampleSlate"]/val</xpath>
 	    <value>1</value>
