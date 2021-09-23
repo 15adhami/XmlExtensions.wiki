@@ -13,7 +13,7 @@ Warning: Depending on how this operation is used, it may have on impact on loadi
 # Description
 `XmlExtensions.WhileLoop` is a patch operation that is meant to imitate the while loop that is standard in most programming languages. It takes a `XmlExtensions.Boolean` as input, and as long as it evaluates true, it will keep applying the patches in `<apply>`.
 
-This operation is mostly useful when applied along with a SlateDef. Make sure that some operation in apply is affecting some node that `<condition>` will check (see example). 
+This operation is mostly useful when applied along with a SlateDef. Make sure that some operation in `<apply>` is affecting some node that `<condition>` will check (see example). 
 
 # Parameters
 * `XmlExtensions.Boolean condition`: The condition for the while loop. Will only accept one of the patch operations listed under `XmlExtensions.Boolean`.
