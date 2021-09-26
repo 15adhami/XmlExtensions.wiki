@@ -9,6 +9,7 @@ Let's look at an example of simply printing some text to the screen:
 ```cs
 public class CustomText : CustomSettingContainer
 {
+    // All parameters will appear as a node you can define in the XML
     public string text;
 
     // Calculate height of the text with Small GameFont
