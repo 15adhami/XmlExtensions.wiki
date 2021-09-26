@@ -7,7 +7,7 @@ The process for this is to create a new class that inherits from `CustomSettingC
 Let's look at an example of simply printing some text to the screen:
 
 ```cs
-public class CustomText : CustomSettingContainer
+public class ExampleText : CustomSettingContainer
 {
     // All parameters will appear as a node you can define in the XML
     public string text;
