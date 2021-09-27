@@ -109,5 +109,7 @@
 [Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
 [Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
 </details>
+<details close>
+<summary>C# Reference</summary>
 
-[C# Reference](https://github.com/15adhami/XmlExtensions/wiki/C%23-Methods)
+[SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager)<br>
