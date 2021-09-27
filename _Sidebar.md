@@ -110,4 +110,4 @@
 [Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
 </details>
 
-[C# Methods](https://github.com/15adhami/XmlExtensions/wiki/C%23-Methods)
+[C# Reference](https://github.com/15adhami/XmlExtensions/wiki/C%23-Methods)
