@@ -20,7 +20,7 @@ public abstract class CustomSettingContainer
 
 * `float CalculateHeight(float width, string selectedMod)`: This method must be overridden, and must return the height of your setting in pixels. The `width` parameter is the width of the column the setting is contained in, given in pixels. `selectedMod` is the modId of the mod that is currently active in the "More Mod Settings" menu, usually used in methods from `SettingsManager`.
 
-* `void DoSettingContents(Rect rect, string selectedMod)`: This is the code that will be run every frame the setting is being displayed. The `rect` parameter is the `Unity.Rect` object you must draw your setting in, the height of it will be the value returned by your implementation of `CalculateHeight`. 
+* `void DoSettingContents(Rect rect, string selectedMod)`: This is the code that will be run every frame the setting is being displayed. The `rect` parameter is the `UnityEngine.Rect` object you must draw your setting in, the height of it will be the value returned by your implementation of `CalculateHeight`. 
 
 # Example
 Read [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus).
