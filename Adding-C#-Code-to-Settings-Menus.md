@@ -2,6 +2,8 @@ XML Extensions includes many pre-built settings for you to call in XML. However,
 
 The process for this is to create a new class that inherits from `CustomSettingContainer`. Then you must implement the methods `CalculateHeight` and `DoSettingContents`. In the method `CalculateHeight`, you are given the width of the current column the setting is placed in, and the modId of the currently active mod in the settings menu. This method returns the height of your setting, in pixels. In the method `DoSettingContents`, you are given a `Unity.Rect` whose height is equal to the value returned by `CalculateHeight`, and the modId of the currently selected mod. You must implement the code that displays the setting in this method.
 
+If you are having trouble writing custom settings, join the XML Extensions discord for help.
+
 # Basic Example
 
 Let's look at an example of simply printing some text to the screen:
