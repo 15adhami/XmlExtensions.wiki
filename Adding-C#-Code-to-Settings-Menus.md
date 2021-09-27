@@ -11,7 +11,7 @@ If you are having trouble writing custom settings, join the XML Extensions disco
 Let's look at an example of simply printing some text to the screen:
 
 ```cs
-using XmlExtension;
+using XmlExtensions;
 using XmlExtensions.Setting;
 
 public class ExampleText : CustomSettingContainer
@@ -50,7 +50,7 @@ Now in order to add this setting to your menu, simply add this node to the Setti
 You may access and edit the keyed values that XML Extensions creates as well. To do this, inherit from `CustomKeyedSettingContainer` instead. Your class will automatically inherit the XML nodes `<label>`, `<key>`, and `<defaultValue>`. In addition, initializing the default setting and saving the value with Scribe is done for you automatically; you just need to implement the same methods as before. Use methods from `SettingsManager` to access the settings that XML Extensions manages. Here is an example of creating a checkbox setting:
 
 ```cs
-using XmlExtension;
+using XmlExtensions;
 using XmlExtensions.Setting;
 
 public class ExampleCheckbox : CustomKeyedSettingContainer
