@@ -101,7 +101,7 @@ These are the operations that you may place into `<valueOperations>`:
 </Operation>
 ```
 
-3. Using `root`, you can speedup the XML lookups for the operations in `valueOperations` independently of the operations in `<apply>`. This can be useful if we want to load a lot data from one node, but edit values in another node. In this example, we will load two values from a SlateDef, but store them in a different SlateDef:
+3. Using `root`, you can speedup the XML lookups for the operations in `valueOperations` independently of the operations in `<apply>`. This can be useful if we want to load a lot data from one node, but edit values in another node. In this example, we will copy two values from a SlateDef, and store them in a different SlateDef:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <root>Defs/XmlExtensions.SlateDef[@Name="Slate1"]</root>
