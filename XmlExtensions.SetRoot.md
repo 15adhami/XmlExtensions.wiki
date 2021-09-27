@@ -23,7 +23,7 @@ Here's an example of printing the label and defName of all ResearchProjectDefs:
     <xpath>Defs/ResearchProjectDef[defName and label]</xpath>
     <apply>
         <Operation Class="XmlExtensions.Log">
-            // Need to start the xpath with the name of the root node (ResearchProjectDef)
+            <!--Need to start the xpath with the name of the root node (ResearchProjectDef)-->
             <xpath>ResearchProjectDef/defName</xpath>
         </Operation>
         <Operation Class="XmlExtensions.Log">
