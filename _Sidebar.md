@@ -113,5 +113,6 @@
 <summary>C# Reference</summary>
 
 [SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager)<br>
-[CustomSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/CustomSettingContainer)
+[CustomKeyedSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.CustomKeyedSettingContainer)<br>
+[CustomSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.CustomSettingContainer)
 </details>
