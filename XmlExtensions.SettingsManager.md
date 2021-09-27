@@ -14,7 +14,7 @@ public static class SettingsManager
 `XmlExtensions.SettingsManager` is a static class that contains a few methods to allow you to access and modify the settings that XML Extensions manages.
  
 # Methods
-* `int GetDefaultSpacing()`: Returns the spacing of the currently active SettingsMenuDef.
+* `int GetDefaultSpacing()`: Returns the spacing of the currently active SettingsMenuDef. Used when creating custom settings.
 
 * `string GetSetting(string modId, string key)`: Returns the value of the setting as a string.
 
