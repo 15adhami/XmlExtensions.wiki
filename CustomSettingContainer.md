@@ -14,8 +14,6 @@ public abstract class CustomSettingContainer
 # Methods
 * `void Init()`: This method is called exactly one time right after the game finishes loading. You may override this method to run any sort of initialization code; otherwise you may skip this method entirely.
 
-* `string GetSetting(string modId, string key)`: Returns the value of the setting as a string.
-
 * `float CalculateHeight(float width, string selectedMod)`: This method must be overridden, and must return the height of your setting in pixels. The `width` parameter is the width of the column the setting is contained in, given in pixels. `selectedMod` is the modId of the mod that is currently active in the "More Mod Settings" menu, usually used in methods from `SettingsManager`.
 
 * `void DoSettingContents(Rect rect, string selectedMod)`: This is the code that will be run every frame the setting is being displayed. The `rect` parameter is the `Unity.Rect` object you must draw your setting in, the height of it will be the value returned by your implementation of `CalculateHeight`. 
