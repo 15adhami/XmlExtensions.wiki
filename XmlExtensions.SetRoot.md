@@ -12,15 +12,15 @@
 Because the root of the document is being set, you still need to repeat the name of the node at the start of all of your xpaths, just like how you need to include the `Defs` root node in every xpath normally (see example).
 
 # Parameters
-* `string xpath`: The xpath of the node(s) you want to root. If there are multiples nodes in this xpath, then each one will be iterated through.
+* `string xpath`: The xpath of the you want to root. Must point to a single node.
 
 * `XmlContainer apply`: The patches that will be run.
 
 # Example
-Here's an example of printing the label and defName of all ResearchProjectDefs:
+Here's an example of printing the label and defName of the RecurveBow ResearchProjectDef:
 ```xml
 <Operation Class="XmlExtensions.SetRoot">
-    <xpath>Defs/ResearchProjectDef[defName and label]</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
     <apply>
         <Operation Class="XmlExtensions.Log">
             <!--Need to start the xpath with the name of the root node (ResearchProjectDef)-->
