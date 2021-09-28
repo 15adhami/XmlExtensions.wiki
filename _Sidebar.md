@@ -55,8 +55,7 @@
 [ForEachDescendant](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEachDescendant)<br>
 [ForLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop)<br>
 [IfStatement](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement)<br>
-[PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)<br>
-<!---[SetRoot](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetRoot)<br>-->
+[PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)<br><!---[SetRoot](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetRoot)<br>-->
 [TryCatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.TryCatch)<br>
 [WhileLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop)
 </details>
