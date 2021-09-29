@@ -62,7 +62,8 @@
 <details close>
 <summary>Performance Operations</summary>
 
-[CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)
+[CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
+[ApplyInDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyInDocument)
 </details>
 <details close>
 <summary>Boolean</summary>
