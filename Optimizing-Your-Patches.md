@@ -1,0 +1,54 @@
+If your mod is running many complex patches by using operations such as `ForEach`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
+
+Generally simple mods do not need to worry about this, as they only take a few milliseconds to run either way.
+
+# Basic Usage
+By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML document to run your patches in, then merge them with the main document. Let's look at an example. Assume that we are running the following patches:
+```xml
+<Operation Class="XmlExtensions.Log">
+    <xpath>Defs/ThingDef[defName="SomeDef"]/nodeA<xpath>
+</Operation>
+<Operation Class="XmlExtensions.Log">
+    <xpath>Defs/ThingDef[defName="SomeDef"]/nodeB<xpath>
+</Operation>
+<Operation Class="XmlExtensions.Log">
+    <xpath>Defs/ThingDef[defName="SomeDef"]/nodeC<xpath>
+</Operation>
+```
+So you can see that we are Logging three children of the same Def. This is slow because RimWorld needs to search through all the Defs in the game to find the correct ThingDef, every single time the Log operation is run. What we can do instead is search for the Def one time, and then apply any patches to that Def. We first need to create a new XML document that contains our ThingDef:
+```xml
+<Operation Class="XmlExtensions.CreateDocument">
+    <docName>ExampleDoc</docName>
+    <xpath>Defs/ThingDef[defName="SomeDef"]<xpath>
+</Operation>
+```
+This operation will create a new XML document whose root node is `<ExampleDoc>`, instead of the usual `<Defs>` root node. All the nodes pointed to by the xpath (in this case only the ThingDef we care about), will be added as children to the root node of the document. Now we can apply our patches on this document only, then use `XmlExtensions.MergeDocument`. To apply a patch operation on a different document, you just need to use the `<xmlDoc>` node that every patch operation added by XML Extensions has:
+```xml
+<Operation Class="XmlExtensions.Log">
+    <xmlDoc>ExampleDoc</xmlDoc>
+    <xpath>ExampleDoc/ThingDef[defName="SomeDef"]/nodeA<xpath>
+</Operation>
+```
+Only patch operations added by XML Extensions have the ability to be run in custom XML documents. To run patch operations from Vanilla or other mods, use `XmlExtensions.ApplyInDocument`. The overall patch should like this:
+```xml
+<Operation Class="XmlExtensions.CreateDocument">
+    <docName>ExampleDoc</docName>
+    <xpath>Defs/ThingDef[defName="SomeDef"]<xpath>
+</Operation>
+<Operation Class="XmlExtensions.Log">
+    <xmlDoc>ExampleDoc</xmlDoc>
+    <xpath>ExampleDoc/ThingDef[defName="SomeDef"]/nodeA<xpath>
+</Operation>
+<Operation Class="XmlExtensions.Log">
+    <xmlDoc>ExampleDoc</xmlDoc>
+    <xpath>ExampleDoc/ThingDef[defName="SomeDef"]/nodeB<xpath>
+</Operation>
+<Operation Class="XmlExtensions.Log">
+    <xmlDoc>ExampleDoc</xmlDoc>
+    <xpath>ExampleDoc/ThingDef[defName="SomeDef"]/nodeC<xpath>
+</Operation>
+<Operation Class="XmlExtensions.MergeDocument">
+    <docName>ExampleDoc</docName>
+</Operation>
+```
+It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster!
