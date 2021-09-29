@@ -64,6 +64,7 @@
 [CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
 [MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)<br>
 [StopwatchPause](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchPause)<br>
+[StopwatchResume](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchResume)<br>
 [StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
 [StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)
 </details>
