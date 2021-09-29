@@ -1,6 +1,6 @@
 If your mod is running many complex patches by using operations such as `ForEach`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
 
-Generally simple mods do not need to worry about this, as they only take a few milliseconds to run either way.
+Generally simple mods do not need to worry about this, as they only take a few milliseconds to run either way. If you want help optimizing your patches, join the XML Extensions discord.
 
 # Basic Usage
 By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML document to run your patches in. Let's look at an example, assume that we are running the following patches:
