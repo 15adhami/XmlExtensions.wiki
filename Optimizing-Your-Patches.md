@@ -15,7 +15,7 @@ By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML do
     <xpath>Defs/ThingDef[defName="SomeDef"]/nodeC<xpath>
 </Operation>
 ```
-So you can see that we are Logging three children of the same Def. This is slow because RimWorld needs to search through all the Defs in the game to find the correct ThingDef, every single time the Log operation is run. What we can do instead is search for the Def one time, and then apply any patches to that Def. We first need to create a new XML document that contains our ThingDef:
+So you can see that we are Logging three children of the same Def. This is slow because RimWorld needs to search through all the Defs in the game to find the correct ThingDef, every single time the Log operation is run. What we can do instead is search for the Def one time, and then apply any patches to that Def. To do this, we first need to create a new XML document that contains our ThingDef:
 ```xml
 <Operation Class="XmlExtensions.CreateDocument">
     <docName>ExampleDoc</docName>
