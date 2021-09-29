@@ -26,6 +26,7 @@
 [PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
 [PatchOperationAttributeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeAdd)<br>
 [PatchOperationAttributeRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeRemove)<br>
+[PatchOperationAttributeSet](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeSet)<br>
 [PatchOperationCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy)<br>
 [PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
 [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
