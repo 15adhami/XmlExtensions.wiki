@@ -37,6 +37,7 @@
 [PatchOperationSafeAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace)<br>
 [PatchOperationSafeCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeCopy)<br>
 [PatchOperationSafeRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeRemove)<br>
+[PatchOperationSetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSetName)<br>
 [PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList)
 </details>
 <details close>
