@@ -21,6 +21,7 @@
 <summary>Patch Operations</summary>
 
 [ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch)<br>
+[PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
 [PatchOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAdd)<br>
 [PatchOperationAddModExtension](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddModExtension)<br>
 [PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
@@ -30,7 +31,7 @@
 [PatchOperationCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy)<br>
 [PatchOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationInsert)<br>
 [PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
-[PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
+[PatchOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationRemove)<br>
 [PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd)<br>
 [PatchOperationSafeAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace)<br>
 [PatchOperationSafeCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeCopy)<br>
