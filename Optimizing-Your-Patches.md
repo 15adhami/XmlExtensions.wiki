@@ -51,7 +51,13 @@ Only patch operations added by XML Extensions have the ability to be run in cust
     <docName>ExampleDoc</docName>
 </Operation>
 ```
-It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster! In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed, essentially removing all overhead from the use of SlateDefs.
+It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster! 
+
+# General Uses
+Here are some general tips to improve speed:
+* In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
+* If you are dynamically adding many settings, you might want to temporarily move your entire menu into a separate document.
+* All the operations that consider inheritance, such as `ForEachInherited` and `FindNodeInherited`, are slower than their standard counterparts.
 
 # More Examples
 
