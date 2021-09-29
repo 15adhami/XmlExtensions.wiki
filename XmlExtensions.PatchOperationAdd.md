@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.PatchOperationAdd">
     <xpath></xpath>
-    <Order></Order>
+    <Order>default = Append</Order>
     <value>
         <!--XmlNodes here-->
     </value>
