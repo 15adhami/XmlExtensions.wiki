@@ -14,3 +14,5 @@ This operation can be used to greatly speedup your patches, as the XML lookups w
 
 * `string xpath`: The nodes that will be added to the document.
 
+# Example
+Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches).
