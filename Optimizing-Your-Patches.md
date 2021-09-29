@@ -51,11 +51,11 @@ Only patch operations added by XML Extensions have the ability to be run in cust
     <docName>ExampleDoc</docName>
 </Operation>
 ```
-It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster!
+It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster! In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed, essentially removing all overhead from the use of SlateDefs.
 
 # More Examples
 
-Creating custom XML documents is very versatile. For example, you can quickly load data from many different places within an `XmlExtensions.AggregateValues`:
+There is a lot versality in how you use custom XML documents. For example, you can quickly load data from many different places within an `XmlExtensions.AggregateValues`:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
