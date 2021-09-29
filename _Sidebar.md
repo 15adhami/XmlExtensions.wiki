@@ -62,8 +62,9 @@
 <details close>
 <summary>Performance Operations</summary>
 
+[ApplyInDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyInDocument)<br>
 [CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
-[ApplyInDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyInDocument)
+[MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)
 </details>
 <details close>
 <summary>Boolean</summary>
