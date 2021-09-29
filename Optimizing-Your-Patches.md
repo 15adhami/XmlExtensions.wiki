@@ -3,7 +3,7 @@ If your mod is running many complex patches by using operations such as `ForEach
 Generally simple mods do not need to worry about this, as they only take a few milliseconds to run either way.
 
 # Basic Usage
-By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML document to run your patches in, then merge them with the main document. Let's look at an example. Assume that we are running the following patches:
+By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML document to run your patches in. Let's look at an example, assume that we are running the following patches:
 ```xml
 <Operation Class="XmlExtensions.Log">
     <xpath>Defs/ThingDef[defName="SomeDef"]/nodeA<xpath>
