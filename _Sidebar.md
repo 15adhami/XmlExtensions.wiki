@@ -60,6 +60,11 @@
 [WhileLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop)
 </details>
 <details close>
+<summary>Performance Operations</summary>
+
+[CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)
+</details>
+<details close>
 <summary>Boolean</summary>
 
 [Boolean.And](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.And)<br>
