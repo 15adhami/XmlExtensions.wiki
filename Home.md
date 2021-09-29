@@ -24,7 +24,7 @@ XML Extensions includes many patch operations and features for you to use in you
 Here is a summary of what each category of patch operations do:
 
 * Patch Operations - These are just standard operations that you would expect. They each edit the XML document in a unique way. Includes operations such as `PatchOperationAddOrReplace` and `PatchOperationMath`.
-* Data Operations - These operations are focused on manipulating or accessing data values. Includes operations such as `CreateVariable` and `Log`.
+* Data Operations - These operations are focused on manipulating or accessing data, potentially from the XML document itself. Includes operations such as `CreateVariable` and `Log`.
 * Control Operations - These operations control how other operations should run. Includes operations such as `FindMod`, `ForLoop`, and `IfStatement`.
 * Performance Operations - These operations are meant to help you increase the speed of your patches. Includes operations such as `CreateDocument` and `StopwatchStart`.
 * Boolean - These are a special operation type that are meant to only be used in `IfStatement` or `EvaluateBoolean`. They allow you to form boolean statements which are then evaluated.
