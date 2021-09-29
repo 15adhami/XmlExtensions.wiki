@@ -41,9 +41,7 @@
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
-[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)<br>
-[StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
-[StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)
+[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
 </details>
 <details close>
 <summary>Control Operations</summary>
@@ -64,7 +62,9 @@
 
 [ApplyInDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyInDocument)<br>
 [CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
-[MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)
+[MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)<br>
+[StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
+[StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)
 </details>
 <details close>
 <summary>Boolean</summary>
