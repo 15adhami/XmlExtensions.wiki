@@ -14,6 +14,7 @@ If using this mod as a dependency, don't forget to include these tags in your Ab
     <li>imranfish.xmlextensions</li>
 </loadAfter>
 ``` 
+NuGet link: https://www.nuget.org/packages/15adhami.XmlExtensions/
 
 Join the discord! https://discord.gg/mrrEhHnSQy
 
