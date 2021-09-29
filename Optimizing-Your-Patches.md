@@ -66,16 +66,19 @@ There is a lot versality in how you use custom XML documents. For example, you c
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
         <Operation Class="XmlExtensions.CreateVariable">
+            <xmlDoc>Doc1</xmlDoc>
             <value>Doc1/ThingDef/nodeA</value>
             <fromXml>true</fromXml>
             <storeIn>val1</storeIn>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
+            <xmlDoc>Doc2</xmlDoc>
             <value>Doc2/ThingDef/nodeB</value>
             <fromXml>true</fromXml>
             <storeIn>val2</storeIn>
         </Operation>
         <Operation Class="XmlExtensions.CreateVariable">
+            <xmlDoc>Doc3</xmlDoc>
             <value>Doc3/ThingDef/nodeC</value>
             <fromXml>true</fromXml>
             <storeIn>val3</storeIn>
