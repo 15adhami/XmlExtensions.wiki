@@ -6,9 +6,9 @@
 # Description
 `XmlExtensions.MergeDocument` is a patch operation that merges an XML document back to the main "Defs" document.
 
-Any nodes that were edited in the document will have their changes reflected in the original document.
-Any new nodes that were added to the document will be added as a child to the root `<Defs>` node.
-If a node was deleted in the document, then the corresponding node will be deleted in the main document.
+Any nodes that were edited in the document will have their changes reflected in the original document.<br>
+Any new nodes that were added to the document will be added as a child to the root `<Defs>` node.<br>
+If a node was deleted in the document, then the corresponding node will be deleted in the main document.<br>
 Finally, if a node was deleted in the main `Defs` document while their was a copy of it in the other document, then it will stay deleted even after being merged.
 
 # Parameters
