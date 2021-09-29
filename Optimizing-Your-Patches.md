@@ -29,7 +29,7 @@ This operation will create a new XML document whose root node is `<ExampleDoc>`,
     <xpath>ExampleDoc/ThingDef[defName="SomeDef"]/nodeA<xpath>
 </Operation>
 ```
-Only patch operations added by XML Extensions have the ability to be run in custom XML documents. To run patch operations from Vanilla or other mods, use `XmlExtensions.ApplyInDocument`. The overall patch should like this:
+Only patch operations added by XML Extensions have the ability to be run in custom XML documents like this. To run patch operations from Vanilla or other mods, use `XmlExtensions.ApplyInDocument`. The overall patch should like this:
 ```xml
 <Operation Class="XmlExtensions.CreateDocument">
     <docName>ExampleDoc</docName>
