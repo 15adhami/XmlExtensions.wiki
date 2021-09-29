@@ -7,6 +7,7 @@
 [Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)<br>
+[Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
 [Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
 [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus)
 
