@@ -24,6 +24,7 @@
 [PatchOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAdd)<br>
 [PatchOperationAddModExtension](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddModExtension)<br>
 [PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
+[PatchOperationAttributeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeAdd)<br>
 [PatchOperationCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy)<br>
 [PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
 [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
