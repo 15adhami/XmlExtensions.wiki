@@ -14,3 +14,5 @@
 
 * `XmlContainer apply`: The patches that will be run.
 
+# Example
+Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches).
