@@ -1,0 +1,16 @@
+```xml
+<Operation Class="XmlExtensions.CreateDocument">
+    <docName></docName>
+    <xpath></xpath>
+</Operation>
+```
+# Description
+`XmlExtensions.CreateDocument` is a patch operation that creates a new XML document whose root is `docName`, and whose children are the nodes pointed to by the xpath.
+
+This operation can be used to greatly speedup your patches, as the XML lookups will be much faster.
+
+# Parameters
+* `string docName`: The name of the XML document that will be created.
+
+* `string xpath`: The nodes that will be added to the document.
+
