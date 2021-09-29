@@ -1,6 +1,5 @@
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
-    <root>default = null</root>
     <valueOperations>
         <Operation Class="XmlExtensions.SomeValueOperation">
         </Operation>
@@ -17,8 +16,6 @@
 This operation allows you to create as many variables as you want, while only creating one layer of nesting.
 
 # Parameters
-* `string root = null`: If this is provided, then all the operations in `valueOperations` will be rooted at the node given in this xpath. Can be used to greatly speedup XML lookups (see example 3). ONLY roots `valueOperations`, NOT the operations in `apply`.
-
 * `XmlContainer valueOperations`: A collection of operations that output values into variables. You do not need to supply `<apply>` nodes for the operations in here. The variables get created one at a time, meaning that if an operation depends on the value of an operation before it, it will work as intended (see Examples). List of supported operations given below.
 
 * `XmlContainer apply`: All occurrences of the variables will be replaced by their values. Then every operation defined in this container is applied.
