@@ -18,3 +18,5 @@ After merging is complete, the document is deleted, and the name of the document
 
 * `XmlContainer apply`: The patches that will be run.
 
+# Example
+Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches).
