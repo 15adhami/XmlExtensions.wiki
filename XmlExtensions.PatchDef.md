@@ -16,7 +16,7 @@
 
 PatchDefs need to be Abstract because there is no point in them existing in the DefDatabase after the game finishes applying patches.
 
-Using all the new `Safe` and other operations from XML Extensions will allow you to easily generalize your PatchDefs.
+Using the `Safe` patch operations from XML Extensions will allow you to easily generalize your PatchDefs.
  
 # Parameters
 * `List<string> parameters`: The list of parameters to use in the PatchDef.
