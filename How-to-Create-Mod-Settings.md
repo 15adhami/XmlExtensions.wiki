@@ -1,3 +1,9 @@
+### Contents:
+* [Quick Example](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#quick-example)
+* [Toggleable Patch](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#toggleable-patch)
+* [Dynamically Edit Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#dynamically-edit-settings)
+* [Another Example](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#another-example)
+
 One of the main features of XML Extensions is the ability to easily create and use mod settings, just through XML. You can use these settings in your C# code as you normally would, but you can also use them in your patch operations! Creating settings is done in two parts: Using the settings in your patches via [XmlExtensions.UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting), and creating a [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). Let's take a look at an example to see how.
 
 # Quick Example
