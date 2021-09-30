@@ -51,7 +51,8 @@
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
-[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
+[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)<br>
+[Test](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Test)
 </details>
 <details close>
 <summary>Control Operations</summary>
