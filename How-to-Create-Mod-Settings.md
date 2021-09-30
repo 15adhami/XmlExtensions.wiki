@@ -74,6 +74,7 @@ Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wi
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>exampleMod</modId>
     <key>toggle</key>
+    <!--By default, apply the patch-->
     <defaultValue>true</defaultValue>
     <caseTrue>
         <Operation Class="SomePatchOperation">
