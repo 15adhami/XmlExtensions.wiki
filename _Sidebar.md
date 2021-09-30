@@ -3,11 +3,16 @@
 
 ## Tutorials
 
-[How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
-[Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
+Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)<br>
 [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
+
+Mod Settings:<br>
+[How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
+[Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
+
+C#:<br>
 [Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
 [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus)
 
