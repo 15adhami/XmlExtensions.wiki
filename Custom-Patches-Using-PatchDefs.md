@@ -2,31 +2,77 @@ With XML Extensions, it is possible to create "helper patches". These are equiva
 
 A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call it very quickly using [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch). PatchDefs may call other PatchDefs, and even support recursion!
 
-# Simple Example
-Let's take a look at the most simple example: a PatchDef that prints the input. Place this Def anywhere in the Defs folder of your mod:
+# Basic Use Case
+Let's take a look at a basic use of a PatchDef to help you simplify your mod's patches. Assume you are trying to make a mod that rebalances certain psycasts using patches similar to this:
 ```xml
-<!--Make it Abstract-->
-<XmlExtensions.PatchDef Name="exampleMod_ExamplePatch" Abstract="True">
+<Operation Class="PatchOperationReplace">
+    <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_EntropyGain</xpath>
+    <value>
+        <Ability_EntropyGain>16</Ability_EntropyGain>
+    </value>
+</Operation>
+<Operation Class="PatchOperationReplace">
+    <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_PsyfocusCost</xpath>
+    <value>
+        <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+    </value>
+</Operation>
+<Operation Class="PatchOperationReplace">
+    <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_Duration</xpath>
+    <value>
+        <Ability_Duration>4</Ability_Duration>
+    </value>
+</Operation>
+```
+Assume you have similar patches with different values for many other psycasts. It is tedious to copy/paste all these patches and just edit a few values everytime. In addition, if you need to change something about these patches, you need to edit the patches of every single psycast, meaning it is difficult to maintain as well. Instead, you can create a PatchDef that automates the patches for you. Add the following Def to your mod:
+```xml
+<!--Must be Abstract-->
+<XmlExtensions.PatchDef Name="ExampleMod_Psycast_Patch" Abstract="True">
     <parameters>
-        <li>param1</li> <!--We will print any text that is inputted here-->
+        <li>def</li> <!--The defName of the psycast we want to edit-->
+        <li>entropygain</li> <!--The new Ability_EntropyGain value-->
+        <li>psyfocus</li> <!--The new Ability_PsyfocusCost value-->
+        <li>duration</li> <!--The new Ability_Duration value-->
     </parameters>
     <apply>
-        <Operation Class="XmlExtensions.Log">
-            <text>{param1}</text> <!--Substituting the parameter value-->
+        <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+            <!--Substituting {def} into the xpath-->
+            <xpath>Defs/AbilityDef[defName="{def}"]/statBases</xpath>
+            <value>
+                <!--Using the parameter's value-->
+                <Ability_EntropyGain>{entropygain}</Ability_EntropyGain>
+            </value>
+        </Operation>
+        <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+            <xpath>Defs/AbilityDef[defName="{def}"]/statBases</xpath>
+            <value>
+                <Ability_PsyfocusCost>{psyfocus}</Ability_PsyfocusCost>
+            </value>
+        </Operation>
+        <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
+            <xpath>Defs/AbilityDef[defName="{def}"]/statBases</xpath>
+            <value>
+                <Ability_Duration>{duration}</Ability_Duration>
+            </value>
         </Operation>
     </apply>
 </XmlExtensions.PatchDef>
 ```
-You then call this patch like so:
+So now if we run the PatchDef, it will patch the psycast with the values we inputted. The reason we switched to using `XmlExtensions.PatchOperationAddOrReplace` is because we want our PatchDef to be versatile, and don't want to have to check if a particular psycast already has a node or not.
+
+Finally, we call the PatchDef like so:
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
-    <patchName>exampleMod_ExamplePatch</patchName>
+    <patchName>ExampleMod_Psycast_Patch</patchName>
     <arguments>
-        <li>Print this text</li> <!--The argument for param1-->
+        <li>Stun</li>
+        <li>16</li>
+        <li>0.02</li>
+        <li>4</li>
     </arguments>
 </Operation>
 ```
-That's all you need to do! If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
+That's all you need to do! Just copy/paste this `ApplyPatch` call as many times as you want for all the psycasts you need want to rebalance. In the future if you ever want to change what this mod does, all you need to do is edit one PatchDef, and it will apply to all the psycasts. If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
 
 See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
 
