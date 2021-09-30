@@ -58,7 +58,7 @@ Assume you have similar patches with different values for many other psycasts. I
     </apply>
 </XmlExtensions.PatchDef>
 ```
-So now if we run the PatchDef, it will patch the psycast with the values we inputted. The reason we switched to using `XmlExtensions.PatchOperationAddOrReplace` is because we want our PatchDef to be versatile, and don't want to have to check if a particular psycast already has a node or not.
+So now if we run the PatchDef, it will patch the psycast with the values we inputted. The reason we switched to using `XmlExtensions.PatchOperationAddOrReplace` is because we want our PatchDef to be versatile; we don't want to have to check if a particular psycast already has a node or not.
 
 Finally, we call the PatchDef like so:
 ```xml
