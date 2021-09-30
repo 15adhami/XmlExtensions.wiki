@@ -32,6 +32,7 @@ Assume that the key `radioKey` is a key for a setting that is associated to a `S
 <Operation Class="XmlExtensions.UseSetting">
     <modId>exampleMod</modId>
     <key>radioKey</key>
+    <defaultValue>option1</defaultValue>
     <apply>
         <Operation Class="XmlExtensions.PatchByCase">
             <value>{radioKey}</value>
