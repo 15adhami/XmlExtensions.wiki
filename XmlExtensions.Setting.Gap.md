@@ -1,7 +1,7 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Gap">
+<li Class="XmlExtensions.Setting.Gap">
     <spacing>default = 24</spacing>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Gap` is a setting that is meant to only be used in SettingsMenuDefs. It simply creates a vertical empty gap, counted in number of pixels.
