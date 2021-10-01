@@ -34,6 +34,7 @@ The quickest way to reset every setting with one button. Because the list of key
 Resetting a specific setting with no confirmation:
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
+    <label>Reset someKey</label>
     <confirm>false</confirm>
     <keys>
         <li>someKey</li>
