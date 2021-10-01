@@ -23,13 +23,13 @@
 <li Class="XmlExtensions.Setting.Section">
     <settings>
 	<li Class="XmlExtensions.Setting.Text">
+	    <text>1</text>
+	</li>
+	<li Class="XmlExtensions.Setting.Text">
 	    <text>2</text>
 	</li>
 	<li Class="XmlExtensions.Setting.Text">
 	    <text>3</text>
-	</li>
-	<li Class="XmlExtensions.Setting.Text">
-	    <text>1</text>
 	</li>
 	<li Class="XmlExtensions.Setting.Text">
 	    <text>4</text>
