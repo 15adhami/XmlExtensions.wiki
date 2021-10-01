@@ -1,7 +1,7 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.SetColor">
+<li Class="XmlExtensions.Setting.SetColor">
     <color>default = (255,255,255)</color>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.SetColor` is a setting that is meant to only be used in SettingsMenuDefs. It sets the GUI color of every setting following this one to the specified color.
