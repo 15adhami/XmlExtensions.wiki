@@ -1,8 +1,8 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.GapLine">
+<li Class="XmlExtensions.Setting.GapLine">
     <spacing>default = 24</spacing>
     <thickness>default = 1</thickness>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.GapLine` is a setting that is meant to only be used in SettingsMenuDefs. It simply creates a gap, and places a horizontal line through the middle of it.
