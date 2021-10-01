@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Numeric">
+<li Class="XmlExtensions.Setting.Numeric">
     <key></key>
     <label></label>
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Numeric` is a setting that is meant to only be used in SettingsMenuDefs. It creates a textbox that only allows numeric entry, and saves it into the value associated with `key`. It will create a new float setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
