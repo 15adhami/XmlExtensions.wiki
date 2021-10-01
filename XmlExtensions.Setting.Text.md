@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Text">
+<li Class="XmlExtensions.Setting.Text">
     <text></text>
     <font>default = Small</font>
     <anchor>default = Left</anchor>
@@ -8,7 +8,7 @@
     <keys>
         default = null
     </keys>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Text` is a setting that is meant to only be used in SettingsMenuDefs. It simply prints whatever is in `text` to the mod settings window.
