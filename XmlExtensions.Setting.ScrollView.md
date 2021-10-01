@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.ScrollView">
+<li Class="XmlExtensions.Setting.ScrollView">
     <height>default = 72</height>
     <settings>
         <li Class="XmlExtensions.Setting.SomeSetting">
         </li>
     </settings>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.ScrollView` is a setting that is meant to only be used in SettingsMenuDefs. It will create a scrolling view with the given height, and draw all the given settings within that view. You may place any settings within a ScrollView, including other ScrollViews.
