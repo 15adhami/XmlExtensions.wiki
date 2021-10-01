@@ -1,12 +1,12 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.MiddleColumn">
+<li Class="XmlExtensions.Setting.MiddleColumn">
     <split>default = 0.5</split>
     <settings>
         <li Class="XmlExtensions.Setting.SomeSetting">
         </li>
         <!--Settings here-->
     </settings>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.MiddleColumn` is a setting that is meant to only be used in SettingsMenuDefs. It creates a column in the middle of the current rectangle.
