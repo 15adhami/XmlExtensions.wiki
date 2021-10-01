@@ -1,9 +1,9 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Textbox">
+<li Class="XmlExtensions.Setting.Textbox">
     <key></key>
     <label></label>
     <defaultValue>default = null</defaultValue>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Textbox` is a setting that is meant to only be used in SettingsMenuDefs. It creates a textbox that saves its string into the value associated with `key`. It will create a new string setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
