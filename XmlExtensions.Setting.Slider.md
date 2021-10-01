@@ -1,12 +1,12 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Slider">
+<li Class="XmlExtensions.Setting.Slider">
     <key></key>
     <label>default = null</label>
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
     <decimals>default = 6</decimals>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Slider` is a setting that is meant to only be used in SettingsMenuDefs. It creates a slider in the mod settings window, to edit the float associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
