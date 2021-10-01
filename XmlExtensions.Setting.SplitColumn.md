@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.SplitColumn">
+<li Class="XmlExtensions.Setting.SplitColumn">
     <split>default = 0.5</split>
     <leftCol>
         <li Class="XmlExtensions.Setting.SomeSetting">
@@ -11,7 +11,7 @@
         </li>
         <!--Settings here-->
     </rightCol>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.SplitColumn` is a setting that is meant to only be used in SettingsMenuDefs. It splits the settings menu into two columns, and puts settings on either side. The height of the columns will automatically fit to the settings listed.
