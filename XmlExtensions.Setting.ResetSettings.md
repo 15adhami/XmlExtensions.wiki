@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.ResetSettings">
+<li Class="XmlExtensions.Setting.ResetSettings">
     <label>default = Reset Settings</label>
     <confirm>default = true</confirm>
     <keys>default = null</keys>
     <message>default = null</message>
     <tKeyMessage>default = null</tKeyMessage>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that reset the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear.
