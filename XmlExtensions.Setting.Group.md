@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Group">
+<li Class="XmlExtensions.Setting.Group">
     <settings>
         <li Class="XmlExtensions.Setting.Something">
         </li>
         <!--As many settings as you want-->
     </settings>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Group` is a setting that is meant to only be used in SettingsMenuDefs. It does nothing by itself, but allows you to more easily group together settings to reference via xpath.
