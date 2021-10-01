@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.RadioButtons">
+<li Class="XmlExtensions.Setting.RadioButtons">
     <key></key>
     <defaultValue>default = null</defaultValue>
     <spacing>default = -1</spacing>
@@ -11,7 +11,7 @@
         </li>
         <!--All buttons listed here-->
     </buttons>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.RadioButtons` is a setting that is meant to only be used in SettingsMenuDefs. It creates a set of radio buttons in the settings menu. Each option has a label that is printed to the user, and a value that gets assigned to the setting associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
