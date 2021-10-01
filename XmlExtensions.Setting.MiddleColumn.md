@@ -19,5 +19,5 @@ Useful if you are trying to create a simple settings menu, and don't need all th
 * `List<SettingContainer> settings`: The list of settings that will appear in the column.
 
 # Example
-This settings is mostly useful for simple settings menus that only need a small list of settings and don't require the space of the full menu:
+This setting is mostly useful for simple settings menus that only need a small list of settings and don't require the space of the full menu:
 ![image](https://user-images.githubusercontent.com/35755361/135549396-57a048f1-ff54-463d-8cfb-7d325ea754e7.png)
