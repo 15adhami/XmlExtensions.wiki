@@ -1,8 +1,8 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.DisplayMenu">
+<li Class="XmlExtensions.Setting.DisplayMenu">
     <label></label>
     <menu></menu>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.DisplayMenu` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that displays the menu given in `<menu>` when pressed.
