@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.SwitchSettings">
+<li Class="XmlExtensions.Setting.SwitchSettings">
     <key></key>
     <cases>
         <li>
@@ -12,7 +12,7 @@
         </li>
         <!--As many cases as you want-->
     </cases>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.SwitchSettings` is a setting that is meant to only be used in SettingsMenuDefs. You may give a key, and depending on the value of that key, it will display a different set of settings.
