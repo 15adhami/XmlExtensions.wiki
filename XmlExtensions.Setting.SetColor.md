@@ -11,4 +11,4 @@
 
 # Example
 
-Read "How to Create Mod Settings"
+See [here](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#another-example).
