@@ -1,10 +1,10 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Checkbox">
+<li Class="XmlExtensions.Setting.Checkbox">
     <key></key>
     <label></label>
     <defaultValue>default = null</defaultValue>
     <tooltip>default = null</tooltip>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Checkbox` is a setting that is meant to only be used in SettingsMenuDefs. It creates a checkbox in the mod settings window, to edit the boolean associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
