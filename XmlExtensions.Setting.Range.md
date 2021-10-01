@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.Range">
+<li Class="XmlExtensions.Setting.Range">
     <key></key>
     <key2>default = null</key2>
     <defaultValue>default = null</defaultValue>
     <min></min>
     <max></max>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.Range` is a setting that is meant to only be used in SettingsMenuDefs. It creates an integer range selector in the mod settings window, to edit the value associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
