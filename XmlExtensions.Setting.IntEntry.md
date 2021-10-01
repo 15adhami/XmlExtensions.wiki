@@ -1,11 +1,11 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.IntEntry">
+<li Class="XmlExtensions.Setting.IntEntry">
     <key></key>
     <defaultValue>default = null</defaultValue>
     <multiplier>default = 1</multiplier>
     <min>default = null</min>
     <max>default = null</max>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.IntEntry` is a setting that is meant to only be used in SettingsMenuDefs. It creates a textbox in the mod settings window, to edit the integer associated with `key`. The textbox will have buttons on either side of it that will increment or decrement the value by either 1 or 10. It will create a new integer setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
