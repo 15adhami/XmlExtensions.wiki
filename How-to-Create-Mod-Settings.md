@@ -67,6 +67,7 @@ XML Extensions has many settings for you to use in your menu. It is possible to 
 5. [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap) and [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine): These simply create a gap, or create a gap with a line through it.
 6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
 7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
+8. [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn): Useful if you are making a simple menu and don't need a full-sized menu.
 
 # Toggleable Patch
 Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
