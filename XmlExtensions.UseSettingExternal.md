@@ -9,7 +9,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.UseSettingExternal` allows you to use values stored in vanilla mod settings in your patch operations. It can be used to access any C# value from any class, however.
+`XmlExtensions.UseSettingExternal` allows you to use values stored in vanilla mod settings in your patch operations. It can be used to access any static C# value from any class, however.
 
 This is intended for modders who want to use mod settings in their patches, but don't want to use XML Extension's mod settings framework.
 
