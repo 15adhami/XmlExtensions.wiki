@@ -24,7 +24,7 @@ The height of this setting depends on `font` and how many lines the text will be
 
 * `string tooltip = null`: The tooltip that appears when you hover your mouse over this text.
 
-* `string xpath = null`: If this is provided, then the text that is displayed will be taken from the node that this xpath is pointing to instead.
+* `string xpath = null`: If this is provided, then the text that is displayed will be the text contained in the node that this xpath is pointing to.
 
 * `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` are replaced by their values in real-time. 
 
