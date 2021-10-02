@@ -55,7 +55,7 @@ In addition, it is highly recommend that after finishing writing your settings m
 
 All mod settings are located under the menu called "More Mod Settings" which is located under the normal "Mod Settings" button.
 
-Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamName.modName or steamName_modName.
+Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamname.modname or steamname_modname.
 
 ### Basic Settings
 XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
