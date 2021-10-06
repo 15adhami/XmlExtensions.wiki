@@ -69,3 +69,68 @@ public class ExampleCheckbox : CustomKeyedSettingContainer
     }        
 }
 ```
+<!---
+# Settings That Contain Other Settings
+Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The base parent class of all settings is `SettingContainer`, and the method that needs to be called is `DrawSetting(Listing_Standard listing, string modId)`. The reason it uses a Listing_Standard instead of a `Rect` is because it makes it easy to draw a list of settings. Also, you need to make sure you override the `Init()` and `SetDefaultValue()` methods appropriately. Here is an example of how to implement `Setting.ToggleableSettings`:
+```cs
+using XmlExtensions;
+using XmlExtensions.Setting;
+
+public class CustomToggleableSettings : CustomSettingContainer
+{
+    public List<SettingContainer> caseTrue;
+    public List<SettingContainer> caseFalse;
+    public string key;
+
+    public override void Init()
+    {
+        if (caseTrue != null)
+        {
+            foreach (SettingContainer setting in caseTrue)
+            {
+                setting.Init();
+            }
+        }
+        if (caseFalse != null)
+        {
+            foreach (SettingContainer setting in caseFalse)
+            {
+                setting.Init();
+            }
+        }
+    }
+
+    public override void DoSettingContents(Rect rect, string selectedMod)
+    {
+        if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
+        {            ​
+            ​if (caseTrue != null)
+            {
+                Listing_Standard listing = new Listing_Standard();
+                listing.Begin(rect);
+                listing.verticalSpacing = SettingsManager.GetDefaultSpacing();
+                ​foreach (SettingContainer setting in caseTrue)
+               ​ {
+                    ​setting.DrawSetting(listing, selectedMod);
+                ​}
+                listing.End();
+            }
+        ​}
+        else
+        {            ​
+            ​if (caseFalse != null)
+            {
+                Listing_Standard listing = new Listing_Standard();
+                listing.Begin(rect);
+                listing.verticalSpacing = SettingsManager.GetDefaultSpacing();
+                ​foreach (SettingContainer setting in caseFalse)
+               ​ {
+                    ​setting.DrawSetting(listing, selectedMod);
+                ​}
+                listing.End();
+            }
+        ​}
+    ​}
+}
+```
+The reason why we aren't inheriting from CustomKeyedSettingContainer is because we don't want to use edit the value of the key, just access it-->
