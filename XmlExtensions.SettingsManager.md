@@ -16,7 +16,7 @@ public static class SettingsManager
 # Methods
 * `int GetDefaultSpacing()`: Returns the spacing of the currently active SettingsMenuDef. Used when creating custom settings.
 
-* `string GetSetting(string modId, string key)`: Returns the value of the setting as a string.
+* `string GetSetting(string modId, string key)`: Returns the current value of the setting as a string.
 
 * `void SetSetting(string modId, string key, string value)`: Sets the value of the setting to the `value` argument. Creates a new setting if one doesn't yet exist with the given `key`.
 
