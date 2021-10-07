@@ -30,5 +30,28 @@ public abstract class KeyedSettingContainer
 
 * `bool PreClose(string selectedMod)`: This method will be called when the user closes a mod menu that contains your setting. For example, you could use this method to update the DefDatabase with the new settings values, so the user won't have to restart the game to see the changes. Return `false` if there was an error.
 
+# Helper Methods
+In order to help you create your settings, your class will inherit some useful methods that you may use to automatically do some things. Alternatively, you may manually initialize settings and skip these methods.
+
+* `int GetDefaultSpacing()`: Returns the default spacing of the active menu.
+
+* `void SetActiveMenu(string defName)`: Sets the active menu to the one given by the defName provided.
+
+* `bool SetDefaultValueSettingsList(string modId, List<SettingContainer> settings)`: Iterates through the list of settings and sets their default values. Will automatically handle error reporting for you as well. Returns false if any of them failed.
+
+* `bool SetDefaultValueSettingsList(string modId, List<SettingContainer> settings, string name)`: Iterates through the list of settings and sets their default values. Will automatically handle error reporting for you as well, the `name` parameter will be used in error reporting if there was a failure. Returns false if any of them failed. Use this one over the previous one if your setting requires more than one list of settings, such as `Setting.SplitColumn`.
+
+* `bool InitializeSettingsList(List<SettingContainer> settings)`: Iterates through the list of settings and initializes the settings. Will automatically handle error reporting for you as well. Returns false if any of them failed.
+
+* `bool InitializeSettingsList(List<SettingContainer> settings, string name)`: Iterates through the list of settings and initializes the settings. Will automatically handle error reporting for you as well, the `name` parameter will be used in error reporting if there was a failure. Returns false if any of them failed. Use this one over the previous one if your setting requires more than one list of settings, such as `Setting.SplitColumn`.
+
+* `float GetHeightSettingsList(float width, string selectedMod, List<SettingContainer> settings)`: Calculates the the total height of a list of settings.
+
+* `void DrawSettingsList(Rect rect, string selectedMod, List<SettingContainer> settings)`: Draws a list of settings. The height of the `UnityEngine.Rect` must be the height of the list of settings.
+
+* `bool DoPreCloseSettingsList(string modId, List<SettingContainer> settings)`: Iterates through the list of settings and runs the `PreClose()` method for each setting. Will automatically handle error reporting for you as well. Returns false if any of them failed.
+
+* `bool DoPreCloseSettingsList(string modId, List<SettingContainer> settings, string name)`: Iterates through the list of settings and runs the `PreClose()` method for each setting. Will automatically handle error reporting for you as well, the `name` parameter will be used in error reporting if there was a failure. Returns false if any of them failed. Use this one over the previous one if your setting requires more than one list of settings, such as `Setting.SplitColumn`.
+
 # Example
 Read [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus).
