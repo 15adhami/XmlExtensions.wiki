@@ -2,7 +2,7 @@ XML Extensions includes many pre-built settings for you to call in XML. However,
 
 The process for this is to create a new class that inherits from `SettingContainer`. Then you must implement the methods `CalculateHeight` and `DrawSettingContents`. In the method `CalculateHeight`, you are given the width of the current column the setting is placed in, and the modId of the currently active mod in the settings menu. This method returns the height of your setting, in pixels. In the method `DrawSettingContents`, you are given a `UnityEngine.Rect` whose height is equal to the value returned by `CalculateHeight`, and the modId of the currently selected mod. You must implement the code that displays the setting in this method.
 
-The class `SettingsManager` contains useful methods for writing custom settings.
+The class `SettingsManager` contains useful methods for writing custom settings. Read the C# reference to see everything you can do.
 
 If you are having trouble writing custom settings, join the XML Extensions discord for help.
 
@@ -69,68 +69,76 @@ public class ExampleCheckbox : KeyedSettingContainer
     }        
 }
 ```
-<!---
-# Settings That Contain Other Settings
-Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The base parent class of all settings is `SettingContainer`, and the method that needs to be called is `DrawSetting(Listing_Standard listing, string modId)`. The reason it uses a Listing_Standard instead of a `Rect` is because it makes it easy to draw a list of settings. Also, you need to make sure you override the `Init()` and `SetDefaultValue()` methods appropriately. Here is an example of how to implement `Setting.ToggleableSettings`:
-```cs
-using XmlExtensions;
-using XmlExtensions.Setting;
 
-public class CustomToggleableSettings : CustomSettingContainer
+# Settings That Contain Other Settings
+Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The process for doing this is a little more work, as you need to make sure you override the `SetDefaultValue()`, `Init()`, and `PreClose()` methods as well. However, your class will inherit many useful methods that will automate most of the process for you. This is a copy/paste of the implementation of `Setting.ToggleableSettings`:
+```cs
+public class ToggleableSettings : SettingContainer
 {
+    public string key;
     public List<SettingContainer> caseTrue;
     public List<SettingContainer> caseFalse;
-    public string key;
 
-    public override void Init()
+    protected override bool SetDefaultValue(string modId)
     {
-        if (caseTrue != null)
+        if (!SetDefaultValueSettingsList(modId, caseTrue, "caseTrue"))
         {
-            foreach (SettingContainer setting in caseTrue)
-            {
-                setting.Init();
-            }
+            return false;
         }
-        if (caseFalse != null)
+        if (!SetDefaultValueSettingsList(modId, caseFalse, "caseFalse"))
         {
-            foreach (SettingContainer setting in caseFalse)
-            {
-                setting.Init();
-            }
+            return false;
+        }
+        return true;
+    }
+
+    protected override bool Init()
+    {
+        if (!InitializeSettingsList(caseTrue, "caseTrue"))
+        {
+            return false;
+        }
+        if (!InitializeSettingsList(caseFalse, "caseFalse"))
+        {
+            return false;
+        }
+        return true;
+    }
+
+    protected override float CalculateHeight(float width, string selectedMod)
+    {
+        return bool.Parse(SettingsManager.GetSetting(selectedMod, key)) ? GetHeightSettingsList(width, selectedMod, caseTrue) : GetHeightSettingsList(width, selectedMod, caseFalse);
+    }
+
+    protected override void DrawSettingContents(Rect inRect, string selectedMod)
+    {
+        List<SettingContainer> settings;
+        if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
+        {
+            settings = caseTrue;
+        }
+        else
+        {
+            settings = caseFalse;
+        }
+        if (settings != null)
+        {
+            DrawSettingsList(inRect, selectedMod, settings);
         }
     }
 
-    public override void DoSettingContents(Rect rect, string selectedMod)
+    protected override bool PreClose(string selectedMod)
     {
-        if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
-        {            ​
-            ​if (caseTrue != null)
-            {
-                Listing_Standard listing = new Listing_Standard();
-                listing.Begin(rect);
-                listing.verticalSpacing = SettingsManager.GetDefaultSpacing();
-                ​foreach (SettingContainer setting in caseTrue)
-               ​ {
-                    ​setting.DrawSetting(listing, selectedMod);
-                ​}
-                listing.End();
-            }
-        ​}
-        else
-        {            ​
-            ​if (caseFalse != null)
-            {
-                Listing_Standard listing = new Listing_Standard();
-                listing.Begin(rect);
-                listing.verticalSpacing = SettingsManager.GetDefaultSpacing();
-                ​foreach (SettingContainer setting in caseFalse)
-               ​ {
-                    ​setting.DrawSetting(listing, selectedMod);
-                ​}
-                listing.End();
-            }
-        ​}
-    ​}
+        if (!DoPreCloseSettingsList(selectedMod, caseTrue, "caseTrue"))
+        {
+            return false;
+        }
+        if (!DoPreCloseSettingsList(selectedMod, caseFalse, "caseFalse"))
+        {
+            return false;
+        }
+        return true;
+    }
 }
 ```
-The reason why we aren't inheriting from CustomKeyedSettingContainer is because we don't want to use edit the value of the key, just access it-->
+The `SetDefaultValue()` method is run immediately after the game finishes booting, it sets the default value of the settings. After that, the `Init()` method is run, it is usually used to do any precomputation or run any initialization code. When a user closes a settings menu for a mod, all the `PreClose()` methods for the settings that mod uses will be run. You can update the DefDatabase or do anything else at this time.
