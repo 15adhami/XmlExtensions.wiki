@@ -142,3 +142,5 @@ public class ToggleableSettings : SettingContainer
 }
 ```
 The `SetDefaultValue()` method is run immediately after the game finishes booting, it sets the default value of the settings. After that, the `Init()` method is run, it is usually used to do any precomputation or run any initialization code. When a user closes a settings menu for a mod, all the `PreClose()` methods for the settings that mod uses will be run. You can update the DefDatabase or do anything else at this time.
+
+It is recommended you read through the source of XML Extensions to see how the settings are implemented if you need more examples. The files for settings are located in `Source/XmlObjects/Setting/Settings`.
