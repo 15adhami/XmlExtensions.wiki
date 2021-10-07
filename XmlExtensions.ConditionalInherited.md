@@ -20,7 +20,7 @@
 # Parameters
 * `string xpathDef`: The xpath of the Def you want to check. Must point to a single node.
 
-* `string xpathLocal`: The xpath of the node within the Def you want to check. Must point to a single node.
+* `string xpathLocal`: The xpath of the node within the Def you want to check.
 
 * `XmlContainer caseTrue = null`: If provided, the patches in here will be applied if there is a match.
 
