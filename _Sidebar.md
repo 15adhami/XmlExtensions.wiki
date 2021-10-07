@@ -139,5 +139,5 @@ C#:<br>
 
 [SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager)<br>
 [CustomKeyedSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.CustomKeyedSettingContainer)<br>
-[CustomSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.CustomSettingContainer)
+[SettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SettingContainer)
 </details>
