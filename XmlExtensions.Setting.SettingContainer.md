@@ -7,7 +7,7 @@ public abstract class SettingContainer
 
     protected virtual float CalculateHeight(float width, string selectedMod);
 
-    protected abstract void DoSettingContents(Rect rect, string selectedMod);
+    protected abstract void DrawSettingContents(Rect rect, string selectedMod);
 
     protected virtual bool PreClose(string selectedMod);
 }
