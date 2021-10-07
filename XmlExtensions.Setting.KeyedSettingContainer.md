@@ -19,7 +19,7 @@ public abstract class KeyedSettingContainer
 # Description
 `XmlExtensions.Setting.KeyedSettingContainer` is an abstract class that allows you to inherit from it to embed C# code in your SettingsMenuDef. It is identical to `SettingContainer`, but automates the use of one key in your setting. Your class will automatically inherit the tags `<key>`, `<label>`, and `defaultValue`. If you only want to edit one key with your setting, such as `Checkbox` or `Textbox`, then you only need to override `CalculateHeight` and `DrawSettingContents`.
  
-# Methods
+# Methods To Override
 * `bool SetDefaultValue(string modId)`: The method for initializing the defaultValue of the setting, it runs one time before all the other methods, right after the game finishes booting. If you only want to edit one key, do not override this setting. Alternatively, you may call `base.SetDefaultValue(modId)`.
 
 * `bool Init()`: This method is called exactly one time right after `SetDefaultValue()`. You may override this method to run any sort of initialization code; otherwise you may skip this method entirely (see the implementation of `Setting.DrawImage` for an example). Return `false` if there is an error.
