@@ -73,7 +73,7 @@ Finally, we call the PatchDef like so:
     </arguments>
 </Operation>
 ```
-That's all you need to do! Just copy/paste this `ApplyPatch` call as many times as you want for all the psycasts you need want to rebalance. In the future if you ever want to change what this mod does, all you need to do is edit one PatchDef, and it will apply to all the psycasts. If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
+That's all you need to do! Just copy/paste this `ApplyPatch` call as many times as you want for all the psycasts you want to rebalance. In the future if you ever want to change what this mod does, all you need to do is edit one PatchDef, and it will apply to all the psycasts. If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
 
 See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
 
