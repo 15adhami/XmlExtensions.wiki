@@ -56,9 +56,7 @@ C#:<br>
 [FindNodeInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindNodeInherited)<br>
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
-[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
 [SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)<br>
-[Test](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Test)
 </details>
 <details close>
 <summary>Control Operations</summary>
@@ -79,11 +77,13 @@ C#:<br>
 
 [ApplyInDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyInDocument)<br>
 [CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
+[Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
 [MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)<br>
 [StopwatchPause](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchPause)<br>
 [StopwatchResume](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchResume)<br>
 [StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
-[StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)
+[StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop)<br>
+[Test](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Test)
 </details>
 <details close>
 <summary>Boolean</summary>
