@@ -3,7 +3,7 @@ With XML Extensions, it is possible to create "helper patches". These are equiva
 A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call it very quickly using [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch). PatchDefs may call other PatchDefs, and even support recursion!
 
 # Basic Use Case
-Let's take a look at a basic use of a PatchDef to help you simplify your mod's patches. Assume you are trying to make a mod that rebalances certain psycasts using patches similar to this:
+Let's take a look at a basic use of a PatchDef to help you simplify your mod's patches. Assume you are trying to make a mod that rebalances certain psycasts using patches similar to these:
 ```xml
 <Operation Class="PatchOperationReplace">
     <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_EntropyGain</xpath>
