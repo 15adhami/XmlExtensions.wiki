@@ -1,6 +1,6 @@
 By creating a SlateDef, you can essentially have a "chalkboard" to work with in your patches. You may temporarily store and use data in here. These can be very powerful if used properly. See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop#example) for a very basic but useless example.
 
-If your mod is using SlateDefs heavily, consider putting them into their own XML document to speedup lookups. 
+If your mod is using SlateDefs heavily, consider putting them into their own XML document to speedup lookups. (See Optimizing Your Patches)
 
 Let's look at an example to see why this can be useful:
 
