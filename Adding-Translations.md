@@ -39,12 +39,16 @@ As a modder, your job is very simple. First create the settings window however y
 	            <label>Checkbox 1</label>
 		    <defaultValue>true</defaultValue>
                     <tKey>exampleMod_checkbox1</tKey>
+                    <tooltip>Example tooltip</tooltip>
+                    <tKeyTip>exampleMod_exampleTooltip</tKeyTip>
 		</li>
 		<li Class="XmlExtensions.Setting.Checkbox">
 		    <key>checkbox2</key>
 		    <label>Checkbox 2</label>
 		    <defaultValue>false</defaultValue>
                     <tKey>exampleMod_checkbox2</tKey>
+                    <tooltip>Example tooltip</tooltip>
+                    <tKeyTip>exampleMod_exampleTooltip2</tKeyTip>
 		</li>
 	    </leftCol>
 	    <rightCol>
