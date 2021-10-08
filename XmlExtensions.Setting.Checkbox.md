@@ -4,6 +4,7 @@
     <label></label>
     <defaultValue>default = null</defaultValue>
     <tooltip>default = null</tooltip>
+    <highlight>default = true</highlight>
 </li>
 ```
 # Description
@@ -19,6 +20,8 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `bool defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` operation. This is generally only used if the setting will only be accessed with C# code.
 
 * `string tooltip = null`: This will be displayed when the user hovers their mouse over this setting.
+
+* `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it.
 
 # Example
 Creating two checkboxes, one that is true, the other false:
