@@ -164,11 +164,13 @@ Here is an image of an example mod settings window and the xml code required to 
 		    <key>checkbox1</key>
 	            <label>Checkbox 1</label>
 		    <defaultValue>true</defaultValue>
+                    <tooltip>Example tooltip</tooltip>
 		</li>
 		<li Class="XmlExtensions.Setting.Checkbox">
 		    <key>checkbox2</key>
 		    <label>Checkbox 2</label>
 		    <defaultValue>false</defaultValue>
+                    <tooltip>Example tooltip2</tooltip>
 		</li>
 	    </leftCol>
 	    <rightCol>
