@@ -28,6 +28,18 @@ The default height of each button, not including any extra spacing, is 28px.
 
 * `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in `XmlExtensions.CreateSettings`.
 
+* `List<RadioButton> buttons`: The list of radio buttons.
+
+Each radio button has these parameters:
+
+* `string value`: This is the value that will be assigned to the key if this button is selected.
+
+* `string label`: The string that will be displayed in the menu.
+
+* `string tooltip = null`: If provided, this string will appear as a tooltip if the mouse is hovered over this setting.
+
+* `bool highlight = true`: If this is true, then the button will be highlighted if the mouse is placed over it.
+
 # Example
 ```xml
 <li Class="XmlExtensions.Setting.RadioButtons">
