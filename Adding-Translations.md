@@ -47,7 +47,7 @@ As a modder, your job is very simple. First create the settings window however y
 		    <label>Checkbox 2</label>
 		    <defaultValue>false</defaultValue>
                     <tKey>exampleMod_checkbox2</tKey>
-                    <tooltip>Example tooltip</tooltip>
+                    <tooltip>Example tooltip2</tooltip>
                     <tKeyTip>exampleMod_exampleTooltip2</tKeyTip>
 		</li>
 	    </leftCol>
