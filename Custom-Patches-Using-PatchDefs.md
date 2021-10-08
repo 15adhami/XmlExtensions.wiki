@@ -5,6 +5,7 @@ A PatchDef is a type of Def that allows you to write a custom patch operation us
 # Basic Use Case
 Let's take a look at a basic use of a PatchDef to help you simplify your mod's patches. Assume you are trying to make a mod that rebalances certain psycasts using patches similar to these:
 ```xml
+<!--Rebalancing Stun-->
 <Operation Class="PatchOperationReplace">
     <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_EntropyGain</xpath>
     <value>
