@@ -8,6 +8,7 @@
             <label></label>
             <value></value>
             <tooltip>default = null</tooltip>
+            <highlight>default = true</highlight>
         </li>
         <!--All buttons listed here-->
     </buttons>
