@@ -18,6 +18,8 @@ NuGet link: https://www.nuget.org/packages/15adhami.XmlExtensions/
 
 Join the discord! https://discord.gg/mrrEhHnSQy
 
+Steam link: https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
+
 # Overview
 XML Extensions includes many patch operations and features for you to use in your mod. Tools to help you debug and analyze your XML code are also included, look at [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools) to read a summary.
 
