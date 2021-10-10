@@ -31,7 +31,7 @@ In order to help you create your settings, your class will inherit some useful m
 
 * `bool InitializeSettingsList(List<SettingContainer> settings, string name = null)`: Iterates through the list of settings and initializes the settings. Will automatically handle error reporting for you as well, the `name` parameter will be used in error reporting if there was a failure. Returns false if any of them failed. If you are initializing multiple lists within the same setting, such as how `Setting.SplitColumn` does, then provide the name of each list so the error reporting is more clear.
 
-* `float GetHeightSettingsList(float width, string selectedMod, List<SettingContainer> settings)`: Calculates the the total height of a list of settings.
+* `float CalculateHeightSettingsList(float width, string selectedMod, List<SettingContainer> settings)`: Calculates the the total height of a list of settings.
 
 * `void DrawSettingsList(Rect rect, string selectedMod, List<SettingContainer> settings)`: Draws a list of settings. The height of the `UnityEngine.Rect` must be the height of the list of settings.
 
