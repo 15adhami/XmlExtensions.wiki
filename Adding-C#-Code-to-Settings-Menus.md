@@ -114,23 +114,8 @@ public class ToggleableSettings : SettingContainer
             DrawSettingsList(inRect, selectedMod, settings);
         }
     }
-
-    protected override bool PreClose(string selectedMod)
-    {
-        if (!DoPreCloseSettingsList(selectedMod, caseTrue, "caseTrue"))
-        {
-            return false;
-        }
-        if (!DoPreCloseSettingsList(selectedMod, caseFalse, "caseFalse"))
-        {
-            return false;
-        }
-        return true;
-    }
 }
 ```
 The `Init()` method is run right after the game finishes loading, it is usually used to do any precomputation or run any initialization code.
-
-When a user closes a settings menu for a mod, all the `PreClose()` methods for the settings that mod uses will be run. You can update the DefDatabase or do anything else at this time.
 
 It is recommended you read through the source of XML Extensions to see how the settings are implemented if you need more examples. The files for settings are located in `Source/XmlObjects/Setting/Settings`.
