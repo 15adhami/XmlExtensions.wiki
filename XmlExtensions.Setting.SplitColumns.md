@@ -12,7 +12,7 @@
             </li>
             <!--As many settings as you want-->
         </li>
-        <!--As many lists of settings as the number of splits + 1-->
+        <!--As many lists of settings as the number of columns (splits + 1)-->
     </settings>
 </li>
 ```
