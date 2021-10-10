@@ -115,6 +115,7 @@ C#:<br>
 [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
 [Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
+[Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
 [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
 [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
 [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
