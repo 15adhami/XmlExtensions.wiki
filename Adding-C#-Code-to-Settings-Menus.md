@@ -97,11 +97,11 @@ public class ToggleableSettings : SettingContainer
     {
         if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
         {
-            return GetHeightSettingsList(width, selectedMod, caseTrue);
+            return CalculateHeightSettingsList(width, selectedMod, caseTrue);
         }
         else
         {
-            return GetHeightSettingsList(width, selectedMod, caseFalse);
+            return CalculateHeightSettingsList(width, selectedMod, caseFalse);
         }
     }
 
