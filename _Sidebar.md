@@ -126,6 +126,7 @@ C#:<br>
 [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons)<br>
 [Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range)<br>
 [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings)<br>
+[Setting.ScrollArea](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollArea)<br>
 [Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
 [Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
 [Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
