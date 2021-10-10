@@ -3,6 +3,7 @@
     <xpath></xpath>
     <paste></paste>
     <safetyDepth>default = -1</safetyDepth>
+    <checkAttributes>default = false</checkAttributes>
 </Operation>
 ```
 # Description
