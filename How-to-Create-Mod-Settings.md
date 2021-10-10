@@ -58,7 +58,7 @@ All mod settings are located under the menu called "More Mod Settings" which is 
 Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamname.modname or steamname_modname.
 
 ### Basic Settings
-XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
+XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. To help you with designing your menu, every setting as another tag called `<showDimensions>` that when set to `true` shows you how big the `UnityEngine.Rect` the setting is residing in. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
 
 1. [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox): Makes a checkbox that gives a boolean `true` or `false` value to the key.
 2. [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider) and [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric): Used for numeric input. Can be set to a float or an integer value.
