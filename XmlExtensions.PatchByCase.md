@@ -1,6 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.PatchByCase">
     <value></value>
+    <defaultCase>default = null</defaultCase>
     <cases>
         <li>
             <value></value>
@@ -15,14 +16,14 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.PatchByCase` is a patch operation that essentially behaves as a long if-else chain. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds it match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the first case by default.
+`XmlExtensions.PatchByCase` is a patch operation that essentially behaves as a switch-case block. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds it match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the case whose `<value>` is the same as `<defaultCase>`.
 
-You can dedicate the first case as a "default" case by setting its `<value>` parameter to something you know will never be matched. That way it will act as the "else" case to the if-else chain.
-
-This operation is useful when used alongside `XmlExtensions.Setting.RadioButton`. You can use `XmlExtensions.UseSetting` along with this operation to apply different patches depending on which radio button is selected. 
+This operation is useful when used alongside `Setting.RadioButton`. You can use `XmlExtensions.UseSetting` along with this operation to apply different patches depending on which radio button is selected (see example). 
 
 # Parameters
 * `value`: The value that you are testing.
+
+* `string defaultCase = null`: If this is provided, then if there is no matching case, the case whose `value` node is the same as this node will be run. Otherwise if this is not provided, then none of the cases will be run when there is no match.
 
 * `List<Case> cases`: The list of cases. Each case contains a value that will be compared to, and an `<apply>` node that contains all the operations that will be run if matched.
 
