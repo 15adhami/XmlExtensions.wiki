@@ -119,6 +119,7 @@ C#:<br>
 [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
 [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
 [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
+[Setting.HorizontalScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HorizontalScrollView)<br>
 [Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
 [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
 [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
