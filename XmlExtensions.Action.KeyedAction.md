@@ -51,4 +51,4 @@ Now in our SettingsMenuDef, it should look like this:
 </XmlExtensions.SettingsMenuDef>
 ```
 
-What this does, is that every time the key "exampleKey" is saved (usually when your settings menu is closed), the method we defined will be called, with they value for `<text>` that we gave.
+What this does, is that every time the key "exampleKey" is saved (usually when your settings menu is closed), the method we defined will be called with the value for `<text>` that we gave. So it will print "This is the text: banana" and on the next line, "This is the new value of the key: {value}" where {value} is whatever value the key is.
