@@ -71,7 +71,7 @@ public class ExampleCheckbox : KeyedSettingContainer
 ```
 
 # Settings That Contain Other Settings
-Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The process for doing this is a little more work, as you need to make sure you override the `Init()` and `PreClose()` methods as well. However, your class will inherit many useful methods that will automate most of the process for you. This is the implementation of `Setting.ToggleableSettings`:
+Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The process for doing this is a little more work, as you need to make sure you override the `Init()` method as well.  However, your class will inherit many useful methods that will automate most of the process for you. This is the implementation of `Setting.ToggleableSettings`:
 ```cs
 // Not inheriting from KeyedSettingContainer because we only want to read the setting value, not edit it
 public class ToggleableSettings : SettingContainer
