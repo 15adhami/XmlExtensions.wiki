@@ -1,6 +1,8 @@
 ```xml
 <li Class="XmlExtensions.Setting.SplitColumn">
     <split>default = 0.5</split>
+    <gapSize>default = 6</gapSize>
+    <drawLine>default = false</drawLine>
     <leftCol>
         <li Class="XmlExtensions.Setting.SomeSetting">
         </li>
@@ -18,6 +20,10 @@
 
 # Parameters
 * `float split = 0.5`: The fraction of the total width that the left column will occupy.
+
+* `int gapSize = 6`: The size of the gap, in number of pixels, in between the two columns.
+
+* `bool drawLine = false`: If this is true, then a vertical line will be drawn in between the two columns.
 
 * `List<SettingContainer> leftCol`: The list of settings that will appear in the left column. 
 
