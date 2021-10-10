@@ -128,9 +128,9 @@ C#:<br>
 [Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
 [Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
 [Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
-[Setting.ShowWidth](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ShowWidth)<br>
 [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
 [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
+[Setting.SplitColumns](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumns)<br>
 [Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
 [Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
 [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
