@@ -107,18 +107,13 @@ public class ToggleableSettings : SettingContainer
 
     protected override void DrawSettingContents(Rect inRect, string selectedMod)
     {
-        List<SettingContainer> settings;
         if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
         {
-            settings = caseTrue;
+            DrawSettingsList(inRect, selectedMod, caseTrue);
         }
         else
         {
-            settings = caseFalse;
-        }
-        if (settings != null)
-        {
-            DrawSettingsList(inRect, selectedMod, settings);
+            DrawSettingsList(inRect, selectedMod, caseFalse);
         }
     }
 }
