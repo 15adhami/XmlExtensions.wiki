@@ -95,8 +95,7 @@ public class ToggleableSettings : SettingContainer
 
     protected override float CalculateHeight(float width, string selectedMod)
     {
-        bool b = bool.Parse(SettingsManager.GetSetting(selectedMod, key));
-        if (b)
+        if (bool.Parse(SettingsManager.GetSetting(selectedMod, key)))
         {
             return GetHeightSettingsList(width, selectedMod, caseTrue);
         }
