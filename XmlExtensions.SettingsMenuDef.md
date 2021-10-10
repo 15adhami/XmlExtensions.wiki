@@ -2,9 +2,8 @@
 <XmlExtensions.SettingsMenuDef>
     <defName></defName>
     <modId></modId>
-    <label></label>
+    <label>default = null</label>
     <defaultSpacing>default = 2</defaultSpacing>
-    <subMenu>default = false</subMenu>
     <settings>
         <!--List of settings here-->
         <li Class="XmlExtensions.Setting.Something">
@@ -26,11 +25,9 @@ This only creates the settings listed and defines the settings window for your m
 
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
 
-* `string label`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod.
+* `string label = null`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod. If this node is skipped, then this menu will become a submenu and must be opened using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
 * `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
-
-* `bool subMenu = false`: If this is true, then the menu won't be created as a normal settings menu. Instead, you must access it via a [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu). If using a submenu, don't forget to create a "back" button to go back to your main settings menu. If this is true, you may skip the `label` node.
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
