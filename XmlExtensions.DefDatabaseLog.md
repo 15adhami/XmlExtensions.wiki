@@ -6,7 +6,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseOperationLog` is a patch operation that simply prints an object in the DefDatabase. The object must contain a `.ToString()` method for it to work.
+`XmlExtensions.DefDatabaseLog` is a patch operation that simply prints an object in the DefDatabase. The object must contain a `.ToString()` method for it to work.
 
 # Parameters
 
