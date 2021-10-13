@@ -3,7 +3,7 @@
     <defType></defType>
     <defName></defName>
     <objPath></objPath>
-    <Order>default = Append</Order>
+    <order>default = Append</order>
     <value>
         <!--XmlNodes here-->
     </value>
@@ -19,6 +19,8 @@
 * `string defName`: The defName of the Def you want to modify.
 
 * `string objPath`: The `objPatch` pointing to the list you want to add to.
+
+* `Order order = Append`: Can be `Append` or `Prepend`.
 
 # Example
 Here is an example of adding a new verb to the Revolver ThingDef directly while in the DefDatabase:
