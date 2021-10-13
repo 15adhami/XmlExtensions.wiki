@@ -49,6 +49,7 @@ public void LoadDataFromXmlCustom(XmlNode xmlRoot)
 So we see that each `StatModifier` object contains a StatDef named `stat`, which is taken from the name of the XML node. So essentially, from the list of StatModifiers, we want to select the StatModifier whose `stat` object (which is a StatDef) is Ability_EntropyGain. We can choose the StatDef we want by checking its defName.
 
 Combining this altogether, we get the objPath: `statBases/[stat/defName="Ability_EntropyGain"]`; this will select the specific StatModifier from the list. What this objPath does is starting from the statBases object (which is a list), we want to select the element whose `stat` object (which is a StatDef!) has a defName of "Ability_EntropyGain".
+
 From here, we want to edit the `value` object, so we get the new objPath: `statBases/[stat/defName="Ability_EntropyGain"]/value`. We can now place this into `XmlExtensions.DefDatabaseOperationReplace`:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationReplace">
