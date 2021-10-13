@@ -13,4 +13,4 @@ Every SettingsMenuDef has the nodes `<preOpenActions>`, `<postCloseActions>`, an
     </li>
 </postCloseActions>
 ```
-At this point the XML docuement that RimWorld uses during game boot is no longer active, meaning that any operations that use the document (such as `PatchOperationAdd`) will fail. You must use DefDatabase operations if you want to make edits.
+At this point the XML document that RimWorld uses during game boot is no longer active, meaning that any operations that use the document (such as `PatchOperationAdd`) will fail. You must use DefDatabase operations if you want to make edits.
