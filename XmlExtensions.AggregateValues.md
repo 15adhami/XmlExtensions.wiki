@@ -37,6 +37,8 @@ These are the operations that you may place into `<valueOperations>`:
 
 * `XmlExtensions.UseSettingExternal`
 
+* `XmlExtensions.DefDatabaseCreateVariable` (Only works when applied in-game)
+
 # Example
 1. Here is a simple example of aggregating two variables then printing them:
 ```xml
