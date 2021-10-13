@@ -29,7 +29,7 @@ Some objects are not as they appear in the XML, and use a custom XML loader. Whe
     <Ability_Duration>3</Ability_Duration>
 </statBases>
 ```
-Assume we want to set the Ability_EntropyGain to 16. The xpath for this would simply be `statBases/Ability_EntropyGain`, as those are the name of the nodes. However, let's look at how is statBases really defined (use a decompiler):
+Assume we want to set the Ability_EntropyGain to 16. The xpath for this would simply be `statBases/Ability_EntropyGain`, as those are the name of the nodes. However, let's look at how statBases is really defined (use a decompiler):
 ```cs
 public List<StatModifier> statBases;
 ```
