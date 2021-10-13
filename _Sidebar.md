@@ -47,7 +47,7 @@ C#:<br>
 [PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList)
 </details>
 <details close>
-<summary>Data Operations</summary>
+<summary>DefDatabase Operations</summary>
 
 [DefDatabaseOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAdd)
 </details>
