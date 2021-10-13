@@ -155,6 +155,11 @@ C#:<br>
 [Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
 </details>
 <details close>
+<summary>Action</summary>
+
+[Action.ApplyOperations](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ApplyOperations)
+</details>
+<details close>
 <summary>C# Reference</summary>
 
 [Action.KeyedAction](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.KeyedAction)<br>
