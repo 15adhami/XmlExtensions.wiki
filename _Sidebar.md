@@ -12,6 +12,7 @@ Patching:<br>
 Mod Settings:<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
 [Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
+[Applying Patches in Real-Time](https://github.com/15adhami/XmlExtensions/wiki/Applying-Patches-in-Real-Time)<br>
 
 C#:<br>
 [Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
