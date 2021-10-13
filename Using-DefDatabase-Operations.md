@@ -20,6 +20,8 @@ In the cases where you need to access a list or if an object has a custom XML lo
 
 * Use brackets `[]` to pick from list elements. Pretend that we want to print some list named `listObject`, and that we want to access the 3rd element of the list. We would put `listObject/[3]/` to represent that. This is saying to select the object named `listObject`, then select the object at index 3. objPaths are 1-indexed, just like xpath. It possible to filter using the Class of an object as well, for example, `listObject/[@Class="ClassNameHere"]`. You can also select an object that has a particular sub-object. For example, `listObject/[objA/objB="someValue"]`. You MUST place the quotation marks after the equals sign. Finally it is possible to nest these in order to filter deeper, just like as in xpath.
 
+These are currently all the features supported by objPath. It is very basic, but it is powerful enough to allow you to edit the objects you need.
+
 # Dealing With Custom XML Loading
 Some objects are not as they appear in the XML, and use a custom XML loader. When they get placed into the DefDatabase, the internal object structure might be completely different from how you see it in the XML. In these cases you must use a decompiler such ILSpy or dnSpy to see how to write your objPath. Usually it isn't too difficult, but there might be some cases where you have to know how to read basic C#. Let's look at an example of such an objPath. Consider the `<statBases>` node of the Stun AbilityDef:
 ```xml
