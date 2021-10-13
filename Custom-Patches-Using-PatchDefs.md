@@ -77,6 +77,8 @@ That's all you need to do! Just copy/paste this `ApplyPatch` call as many times 
 
 See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
 
+If you want to call a PatchDef in-game, such as calling a DefDatabase operation, you may make your PatchDef non-Abstract and reference it via defName instead.
+
 # Recursion Example
 As stated earlier, recursion is supported. However, only void return types are supported. This means that you need to be creative in how you use the input parameters if you want to emulate return types. This is an example of printing the fibonacci sequence:
 ```xml
