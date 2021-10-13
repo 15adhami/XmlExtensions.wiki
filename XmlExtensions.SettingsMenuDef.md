@@ -10,9 +10,18 @@
             <!-- Setting code here-->
         </li>        
     </settings>
+    <preOpenActions>
+        <!--List of MenuActions here-->
+    </preOpenActions>
+    <onFrameActions>
+        <!--List of MenuActions here-->
+    </onFrameActions>
+    <preCloseActions>
+        <!--List of MenuActions here-->
+    </preCloseActions>
     <keyedActions>
         <!--List of KeyedActions here-->
-    <keyedActions>
+    </keyedActions>
 </XmlExtensions.SettingsMenuDef>
 ```
 # Description
