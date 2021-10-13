@@ -1,0 +1,19 @@
+```xml
+<li Class="XmlExtensions.Setting.ApplyActions">
+    <label></label>
+    <actions>
+        <li Class="Namespace.ActionName">
+        </li>
+    </actions>
+</li>
+```
+# Description
+`XmlExtensions.Setting.ApplyActions` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that applies the actions provided when pressed.
+
+The default height of this setting, not including any extra spacing, is 30px.
+
+# Parameters
+* `string label`: The text that appears on the button.
+
+* `List<MenuAction> actions`: The list of actions that will be applied.
+
