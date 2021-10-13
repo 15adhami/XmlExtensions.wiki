@@ -1,6 +1,6 @@
 Using DefDatabase operations, it is possible to apply patch operations whenever you want, not just when the game is booting. You may apply these patches when your settings menu is closed, so avoid having the user having to reboot their game, for example. Let's look at an example of simply printing some text to the log when your settings menu is closed.
 
-# Settings Menu Patches
+# Settings Menu Actions
 Every SettingsMenuDef has the nodes `<preOpenActions>`, `<postCloseActions>`, and `<onFrameActions>`. We will use the `<postCloseActions>` to print some text to the log. Add this to your SettingsMenuDef:
 ```xml
 <postCloseActions>
