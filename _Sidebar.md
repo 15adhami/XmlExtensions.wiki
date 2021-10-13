@@ -50,6 +50,7 @@ C#:<br>
 <summary>DefDatabase Operations</summary>
 
 [DefDatabaseOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAdd)<br>
+[DefDatabaseForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseForEach)<br>
 [DefDatabaseOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationInsert)<br>
 [DefDatabaseLog](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseLog)<br>
 [DefDatabaseOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationRemove)<br>
