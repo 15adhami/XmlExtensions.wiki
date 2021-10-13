@@ -50,6 +50,7 @@ C#:<br>
 <summary>DefDatabase Operations</summary>
 
 [DefDatabaseConditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseConditional)<br>
+[DefDatabaseCreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseCreateVariable)<br>
 [DefDatabaseForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseForEach)<br>
 [DefDatabaseLog](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseLog)<br>
 [DefDatabaseOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAdd)<br>
