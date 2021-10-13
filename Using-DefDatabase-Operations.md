@@ -3,7 +3,7 @@ Using the DefDatabase operations, it is possible to write patch operations that 
 The way that these operations work is that when you call them in your patches, they will be added to a queue instead. After the game finishes booting, all of the queued patches will be applied on the DefDatabase. If a DefDatabase operation is called while the game is already running (either through C# or through your settings menu), then the operation will be applied immediately. Because you are editing objects in the DefDatabase rather than an XML document, using xpath is no longer possible. Instead, another system that uses a different type of paths called `objPaths` will be used instead. These paths are less powerful than xpath, but allow you to search through objects in memory instead. Let's look at an example:
 
 # Basic example
-Let's begin by just printing the range value of the Stun AbilityDef, but directly from the DefDatabase. We will use `XmlExtensions.DefDatabaseLog` for this. Normally to do this, you would use `XmlExtensions.CreateVariable` and put the xpath of the node as an input. This is what it would like using DefDatabase operations instead:
+Let's begin by just printing the range value of the Stun AbilityDef, but directly from the DefDatabase. We will use `XmlExtensions.DefDatabaseLog` for this. Normally to do this, you would use `XmlExtensions.Log` and put the xpath of the node as an input. This is what it would like using DefDatabase operations instead:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseLog">
     <defType>AbilityDef</defType> <!--The type of Def-->
