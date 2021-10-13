@@ -15,3 +15,5 @@
 * `string defType`: The type of Def (ThingDef, etc).
 
 * `string storeIn`: The name of the variable you want to store the defName in.
+
+* `XmlContainer apply`: An XmlContainer that contains the patches that will be run, after variable substitution.
