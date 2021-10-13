@@ -10,8 +10,8 @@
 
 # Parameters
 
-* `string defType`: The type of Def you want to modify (ThingDef, etc).
+* `string defType`: The type of Def (ThingDef, etc).
 
-* `string defName`: The defName of the Def you want to modify.
+* `string defName`: The defName of the Def.
 
 * `string objPath`: The `objPatch` pointing to the object you want to print.
