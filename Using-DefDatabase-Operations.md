@@ -11,7 +11,7 @@ Let's begin by just printing the range value of the Stun AbilityDef, but directl
     <objPath>verbProperties/range</objPath> <!--The objPath to the object-->
 </Operation>
 ```
-The objPath here points to the `range` object in the `verbProperties` object that is contained in the Def. In this case, range is an object of Type `float`. The `verbProperties` object is of a Type that is defined by RimWorld. In this case, the objPath is basically identical to the xpath you would need to write, except that the defName and defType are separate. In these types of cases where the objects are just simple objects, the objPath is essentially identical.
+The objPath here points to the `range` object in the `verbProperties` object that is contained in the Def. In this case, range is an object of Type `float`. The `verbProperties` object is of a Type that is defined by RimWorld. In this case, the objPath is basically identical to the xpath you would need to write, except that the defName and defType are separate. In these types of cases where the objects are just simple objects, the objPath and xpath are essentially identical.
 
 # objPath Syntax
 In the cases where you need to access a list or if an object has a custom XML loader, then the objPath might not be the same as how xpath works. It is important to remember that you are accessing objects in memory and not an XML document, so you are no longer searching through nodes. Let's cover how objPath syntax works.
