@@ -49,6 +49,11 @@ C#:<br>
 <details close>
 <summary>Data Operations</summary>
 
+[DefDatabaseOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAdd)
+</details>
+<details close>
+<summary>Data Operations</summary>
+
 [AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues)<br>
 [CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
 [CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
