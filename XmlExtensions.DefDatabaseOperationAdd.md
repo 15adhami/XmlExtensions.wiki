@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationAdd">
     <defType></defType>
-    <defName></defName
+    <defName></defName>
     <objPath></objPath>
     <Order>default = Append</Order>
     <value>
