@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseCreateVariable` is a patch operation that searches the DefDatabase for an object, and stores the value in a variable.
+`XmlExtensions.DefDatabaseCreateVariable` is a patch operation that searches the DefDatabase for an object, and stores the value in a variable. It is similar to `XmlExtensions.CreateVariable`.
 
 # Parameters
 
