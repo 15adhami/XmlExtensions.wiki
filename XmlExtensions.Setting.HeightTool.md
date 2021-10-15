@@ -2,7 +2,7 @@
 <li Class="XmlExtensions.Setting.HeightTool"/>
 ```
 # Description
-`XmlExtensions.Setting.HeightTool` is a setting that is meant to only be used in SettingsMenuDefs. It creates a tool to help you design you settings menu. It will draw a border around the current `UnityEngine.Rect` that it is contained in, and allows you to pick it's height.
+`XmlExtensions.Setting.HeightTool` is a setting that is meant to only be used in SettingsMenuDefs. It creates a tool to help you design your settings menu. It will draw a border around the current `UnityEngine.Rect` that it is contained in, and allows you to pick it's height.
 
 # Example
 ![image](https://user-images.githubusercontent.com/35755361/136694070-9844fedd-bdcf-4377-ae2d-237fceea840d.png)
