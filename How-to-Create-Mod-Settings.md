@@ -51,6 +51,8 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
 ```
 And that's it! Your patch operation is now using a mod setting that the user can edit. The `defName` parameter is required of every Def, so you may pick it to be anything you want. Usually your modId but with no periods is enough. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string.
 
+To help you with designing your menu, every setting as another tag called `<showDimensions>` that when set to `true`, shows you exactly how large the setting is.
+
 In addition, it is highly recommend that after finishing writing your settings menu that you add translation support to it; it is very quick and even if you don't plan on adding translations yourself, other people can make translation patches for you.
 
 All mod settings are located under the menu called "More Mod Settings" which is located under the normal "Mod Settings" button.
@@ -58,7 +60,7 @@ All mod settings are located under the menu called "More Mod Settings" which is 
 Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is something similar to: steamname.modname or steamname_modname.
 
 ### Basic Settings
-XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. To help you with designing your menu, every setting as another tag called `<showDimensions>` that when set to `true` shows you how big the `UnityEngine.Rect` the setting is residing in. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
+XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
 
 1. [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox): Makes a checkbox that gives a boolean `true` or `false` value to the key.
 2. [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider) and [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric): Used for numeric input. Can be set to a float or an integer value.
