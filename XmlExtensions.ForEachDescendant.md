@@ -9,7 +9,7 @@
     </apply>
 </Operation>
 ```
-Warning: Depending on how its used, this operation may have an impact on loading times.
+Warning: Depending on how its used, this operation may have an impact on loading times. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact, if needed.
 
 # Description
 `XmlExtensions.ForEachDescendant` is a patch operation that is similar to `XmlExtensions.ForEach`, but recursively loops through all Defs that inherit from a given parent Def.
