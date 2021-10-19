@@ -9,7 +9,7 @@
     </apply>
 </Operation>
 ```
-Warning: Depending on how its used, this operation may have an impact on loading times.
+Warning: Depending on how its used, this operation may have an impact on loading times. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact, if needed.
 
 # Description
 `XmlExtensions.ForLoop` is a patch operation that is meant to imitate the for loops that most programming languages have. It takes a lower bound, upper bound, increment, and XmlContainer as inputs. A variable is looped through the lower bound to the upper bound incrementing by the given amount, each time running the XmlContainer.
