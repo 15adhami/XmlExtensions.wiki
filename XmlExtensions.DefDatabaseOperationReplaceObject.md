@@ -9,7 +9,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseOperationSetObject` is a patch operation that sets any object in the DefDatabase to another object contained in the DefDatabase. This operation is used to get around the fact that Def binding takes place only once. See examples for usage.
+`XmlExtensions.DefDatabaseOperationSetObject` is a patch operation that sets any object in the DefDatabase to another object contained in the DefDatabase. This operation is used to get around the fact that you cannot store certain objects, such as entire Defs, into a variable using `DefDatabaseCreateVariable`. See examples for usage.
 
 # Parameters
 
