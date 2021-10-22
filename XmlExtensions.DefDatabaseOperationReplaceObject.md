@@ -26,13 +26,14 @@
 * `string objPath2`: The `objPath` pointing to the object you want to copy. If this is empty, then it will copy the entire Def.
 
 # Examples
-In this example, we will change the prerequisite research of Cocoa from TreeSowing to RecurveBow:
+In this example, we will change the product of the Make_Pemmican RecipeDef to instead output Kibble:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationReplaceObject">
-    <defType>ResearchProjectDef</defType>
-    <defName>Cocoa</defName>
-    <objPath>prerequisites/[defName="TreeSowing"]</objPath> <!--prerequisites is a list of ResearchProjectDefs-->
-    <defType2>ResearchProjectDef</defType2>
-    <defName2>RecurveBow</defName2>
+    <defType>RecipeDef</defType>
+    <defName>Make_Pemmican</defName>
+    <objPath>products/[thingDef/defName="Pemmican"]/thingDef</objPath> <!--products uses a custom XML loader-->
+    <defType2>ThingDef</defType2>
+    <defName2>Kibble</defName2>
+    <!--Skipping objPath2 since we want to set to the entire Def-->
 </Operation>
 ```
