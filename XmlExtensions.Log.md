@@ -19,7 +19,7 @@
 * `string xpath = null`: If provided, all the nodes this xpath is pointing to will be printed to the Log.
 
 # Example
-The most common use for this operation will simply be to print to the Log for debugging and testing purposes. It can be done quickly by typing one line:
+The most common use for this operation is simply to print to the Log for debugging and testing purposes. It can be done quickly by typing one line:
 ```xml
 <Operation Class="XmlExtensions.Log"/>
 ```
