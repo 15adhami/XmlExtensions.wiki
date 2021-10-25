@@ -1,0 +1,21 @@
+```xml
+<Operation Class="XmlExtensions.ApplyAction">
+    <action Class="SomeAction">
+    </action>
+    <storeIn>default = null</storeIn>
+    <apply>
+        default = null
+    </apply>
+</Operation>
+```
+# Description
+`XmlExtensions.ApplyAction` is a patch operation that allows you to apply any Action. If the Action has an output, then it will be stored in `storeIn`, and the patches in `apply` will be run, otherwise only the Action will be run.
+
+This is used if you want to run C# code during the patching phase.
+
+# Parameters
+* `ActionContainer action`: The action that will be run.
+
+* `string storeIn`: This is name of the variable that the output of `action` will be stored in. May be skipped if the Action does not output anything.
+
+* `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied. May be skipped if the Action does not output anything.
