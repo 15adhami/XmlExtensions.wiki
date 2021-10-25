@@ -12,7 +12,7 @@
 # Description
 `XmlExtensions.ApplyAction` is a patch operation that allows you to apply any Action. If the Action has an output, then it will be stored in `storeIn`, and the patches in `apply` will be run, otherwise only the Action will be run.
 
-This is used if you want to run C# code during the patching phase.
+This is used if you want to run C# code during the patching phase. You must implement a class that inherits from [ActionContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ActionContainer).
 
 # Parameters
 * `ActionContainer action`: The action that will be run. Remember to prepend your namespace.
