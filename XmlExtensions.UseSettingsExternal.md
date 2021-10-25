@@ -1,7 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.UseSettingsExternal">
     <ModClass></ModClass>
-    <brackets>default = {}</brackets>
     <fields>
         <li>fieldHere</li>
         <!--As many fields as you want-->
