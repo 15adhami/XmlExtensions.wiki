@@ -9,7 +9,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.XmlExtensions.GetAttribute` is a patch operation that finds the attribute in the node pointed to by an xpath, and stores it into a variable.
+`XmlExtensions.GetAttribute` is a patch operation that finds the attribute in the node pointed to by an xpath, and stores it into a variable.
 
 # Parameters
 * `string xpath`: The xpath of the node you want to get the attribute of.
