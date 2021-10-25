@@ -16,7 +16,7 @@
 # Parameters
 * `string ModClass`: The name of the class for the mod. The class is the one that inherits from `Verse.Mod`. Don't forget to prepend your namespace.
 
-* `string field`: The list of the fields that stores the settings you want to access. It should come from the class that inherits from `Verse.ModSettings`.
+* `List<string> fields`: The list of the fields that stores the settings you want to access. It should come from the class that inherits from `Verse.ModSettings`.
 
 * `XmlContainer apply`: The patch operations in this container will be run, after replacing all occurrences of the variables with the values stored in the mod settings.
 
