@@ -14,7 +14,7 @@
 This is used if you want to run C# code during the patching phase.
 
 # Parameters
-* `ActionContainer action`: The action that will be run.
+* `ActionContainer action`: The action that will be run. Remember to prepend your namespace.
 
 * `string storeIn`: This is name of the variable that the output of `action` will be stored in. May be skipped if the Action does not output anything.
 
