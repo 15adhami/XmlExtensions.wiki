@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.OptionalPatchExternal">
-    <ModSettingsClass></ModSettingsClass>
+    <ModClass></ModClass>
     <field></field>
     <caseTrue>
         <!--Patch operations here-->
@@ -16,13 +16,10 @@
 This is intended for modders who want to use mod settings in their patches, but don't want to use XML Extension's mod settings framework.
 
 # Parameters
-* `string ModSettingsClass`: The name of the class for the mod settings. The class is the one that inherits from `Verse.ModSettings`. Don't forget to prepend your namespace.
+* `string ModClass`: The name of the class for the mod. The class is the one that inherits from `Verse.Mod`. Don't forget to prepend your namespace.
 
-* `string field`: The name of the field that stores the boolean you want to access.
+* `string field`: The name of the field that stores the setting you want to access. It should come from the class that inherits from `Verse.ModSettings`.
 
 * `XmlContainer caseTrue = null`: The patches in this container will be run if the setting is true. Can be skipped if no patches are needed to be run.
 
 * `XmlContainer caseFalse = null`: The patches in this container will be run if the setting is false. Can be skipped if no patches are needed to be run.
-
-# Example
-
