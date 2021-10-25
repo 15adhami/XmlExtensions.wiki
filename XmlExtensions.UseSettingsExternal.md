@@ -25,7 +25,7 @@
 Here is an example of using three different settings:
 ```xml
 <Operation Class="XmlExtensions.UseSettingsExternal">
-    <modId>exampleId</modId>
+    <ModClass>YourNameSpace.YourMod</ModClass>
     <fields>
 	<li>field1</li>
 	<li>field2</li>
