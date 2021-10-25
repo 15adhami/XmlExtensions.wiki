@@ -1,6 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.ApplyAction">
     <action Class="SomeAction">
+        <!--Any inputs, if required-->
     </action>
     <storeIn>default = null</storeIn>
     <apply>
