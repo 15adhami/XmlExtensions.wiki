@@ -6,7 +6,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseOperationAddDef` is a patch operation that adds a new Def directly to the DefDatabase.
+`XmlExtensions.DefDatabaseOperationAddDef` is a patch operation that adds new Defs directly to the DefDatabase.
 
 # Parameters
 
