@@ -4,7 +4,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseOperationRemove` is a patch operation that removes an object from a list in the DefDatabase. It behaves identically to `PatchOperationRemove`.
+`XmlExtensions.DefDatabaseOperationRemove` is a patch operation that removes objects from lists in the DefDatabase. It behaves identically to `PatchOperationRemove`, but only works on lists.
 
 # Parameters
-* `string objPath`: The `objPatch` pointing to the element of list you want to remove.
+* `string objPath`: The `objPath` pointing to the objects you want to remove.
