@@ -7,4 +7,4 @@
 `XmlExtensions.DefDatabaseLog` is a patch operation that simply prints an object in the DefDatabase. The object must contain a `.ToString()` method for it to work.
 
 # Parameters
-* `string objPath`: The `objPatch` pointing to the object you want to print.
+* `string objPath`: The `objPath` pointing to the objects you want to print.
