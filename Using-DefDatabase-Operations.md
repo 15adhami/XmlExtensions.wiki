@@ -17,10 +17,10 @@ In the cases where you need to access a list or if an object has a custom XML lo
 * Every '/' character in an objPath means that you want to search another object. You should think of it similar to the '.' character in programming, it means you want to access a member/method of an object. So in the above example, the objPath `verbProperties/range` means to look into the object named "verbProperties", then the '/' character is next, which means we want to look deeper. The next element is `range`, which means to look for the object named "range".
 
 * Use brackets `[]` to pick from list elements. One difference in objPath is that you do not need to write "li" in front of the brackets, since are no named nodes.
-In the above example, we start by choosing all AbilityDefs. Then we put a "/" to say that we want to select another object (in this case, from the list). We use "[]" to denote filtering from a list. In this example, we are saying to match the given defName.
+In the above example with the Stun AbilityDef, we start by typing `AbilityDef`, which will return a list containing all AbilityDefs. Then we put a "/" to say that we want to select another object (in this case, from this list). We use "[]" to denote filtering from a list. In this example, we are saying to match the defName "Stun".
 It is also possible to pick an element directly using an index; we would put `listObject/[3]/` for example. objPaths are 1-indexed, just like xpath.
-It is possible to filter using the Class of an object as well, for example, `listObject/[@Class="ClassNameHere"]`.
-You can also select an object that has a particular sub-object. For example, `listObject/[objA/objB="someValue"]` (this is what we did in the previous example to pick the AbilityDef). You MUST place the quotation marks after the equals sign.
+It is possible to filter using the class of an object as well, for example, `listObject/[@Class="ClassNameHere"]`.
+You can also select an object that has a particular sub-object. For example, `listObject/[objA/objB="someValue"]` (this is what we did in the previous example to pick the AbilityDef, with objA=defName and no objB). You MUST place the quotation marks after the equals sign.
 You can use "*" to denote that you want to select all elements from the list. For example, selecting all AbilityDefs: `AbilityDef/*` (no "[]" needed).
 
 These are currently all the features supported by objPath. It is very basic, but it is powerful enough to allow you to edit the objects you need.
