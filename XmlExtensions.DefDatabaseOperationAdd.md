@@ -18,10 +18,7 @@
 # Example
 Here is an example of adding a new verb to the Revolver ThingDef directly while in the DefDatabase:
 ```xml
-<Operation Class="XmlExtensions.DefDatabaseOperationAdd">
-    <defType>ThingDef</defType>
-    <defName>Revolver</defName>
-    <objPath>verbs</objPath>
+<Operation Class="XmlExtensions.DefDatabaseOperationAdd">   <objPath>ThingDef/[defName="Revolver"]/verbs</objPath>
     <value>
         <li>
             <!--Verb nodes here-->
