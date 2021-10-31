@@ -10,7 +10,7 @@
 * `string objPath`: The `objPath` pointing to the objects you want to print.
 
 # Example
-Here is an example of printing the label of every "Word of" psycast (the `<category>` node is actaully an AbilityCategoryDef):
+Here is an example of printing the label of every "Word of" psycast (the `<category>` node is actually an AbilityCategoryDef):
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseLog">
     <objPath>AbilityDef/[category/defName="WordOf"]/label</objPath>
