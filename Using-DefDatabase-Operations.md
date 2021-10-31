@@ -6,19 +6,22 @@ The way that these operations work is that when you call them in your patches, t
 Let's begin by just printing the range value of the Stun AbilityDef, but directly from the DefDatabase. We will use `XmlExtensions.DefDatabaseLog` for this. Normally to do this, you would use `XmlExtensions.Log` and put the xpath of the node as an input. This is what it would like using DefDatabase operations instead:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseLog">
-    <defType>AbilityDef</defType> <!--The type of Def-->
-    <defName>Stun</defName> <!--The defName-->
-    <objPath>verbProperties/range</objPath> <!--The objPath to the object-->
+    <objPath>AbilityDef/[defName="Stun"]/verbProperties/range</objPath> <!--The objPath to the object-->
 </Operation>
 ```
-The objPath here points to the `range` object in the `verbProperties` object that is contained in the Def. In this case, range is an object of Type `float`. The `verbProperties` object is of a Type that is defined by RimWorld. In this case, the objPath is basically identical to the xpath you would need to write, except that the defName and defType are separate. In these types of cases where the objects are just simple objects, the objPath and xpath are essentially identical.
+The objPath here is saying to look through the AbilityDefs, pick the one whose defName is "Stun", search into the verbProperties object, then search the range object. In this case, the objPath is basically identical to the xpath you would need to write, except that a "/" needs to be inserted between the defType and defName. In these types of cases where the objects are just simple objects and you are accessing a specific Def, the objPath and xpath are almost identical.
 
 # objPath Syntax
 In the cases where you need to access a list or if an object has a custom XML loader, then the objPath might not be the same as how xpath works. It is important to remember that you are accessing objects in memory and not an XML document, so you are no longer searching through nodes. Let's cover how objPath syntax works.
 
 * Every '/' character in an objPath means that you want to search another object. You should think of it similar to the '.' character in programming, it means you want to access a member/method of an object. So in the above example, the objPath `verbProperties/range` means to look into the object named "verbProperties", then the '/' character is next, which means we want to look deeper. The next element is `range`, which means to look for the object named "range".
 
-* Use brackets `[]` to pick from list elements. Pretend that we want to print some list named `listObject`, and that we want to access the 3rd element of the list. We would put `listObject/[3]/` to represent that. This is saying to select the object named `listObject`, then select the object at index 3. objPaths are 1-indexed, just like xpath. It possible to filter using the Class of an object as well, for example, `listObject/[@Class="ClassNameHere"]`. You can also select an object that has a particular sub-object. For example, `listObject/[objA/objB="someValue"]`. You MUST place the quotation marks after the equals sign. Finally it is possible to nest these in order to filter deeper, just like as in xpath.
+* Use brackets `[]` to pick from list elements. One difference in objPath is that you do not need to write "li" in front of the brackets, since are no named nodes.
+In the above example, we start by choosing all AbilityDefs. Then we put a "/" to say that we want to select another object (in this case, from the list). We use "[]" to denote filtering from a list. In this example, we are saying to match the given defName.
+It is also possible to pick an element directly using an index; we would put `listObject/[3]/` for example. objPaths are 1-indexed, just like xpath.
+It is possible to filter using the Class of an object as well, for example, `listObject/[@Class="ClassNameHere"]`.
+You can also select an object that has a particular sub-object. For example, `listObject/[objA/objB="someValue"]` (this is what we did in the previous example to pick the AbilityDef). You MUST place the quotation marks after the equals sign.
+You can use "*" to denote that you want to select all elements from the list. For example, selecting all AbilityDefs: `AbilityDef/*` (no "[]" needed).
 
 These are currently all the features supported by objPath. It is very basic, but it is powerful enough to allow you to edit the objects you need.
 
@@ -53,9 +56,7 @@ Combining this altogether, we get the objPath: `statBases/[stat/defName="Ability
 From here, we want to edit the `value` object, so we get the new objPath: `statBases/[stat/defName="Ability_EntropyGain"]/value`. We can now place this into `XmlExtensions.DefDatabaseOperationReplace`:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationReplace">
-    <defType>AbilityDef</defType>
-    <defName>Stun</defName>
-    <objPath>statBases/[stat/defName="Ability_EntropyGain"]/value</objPath>
+    <objPath>AbilityDef/[defName="Stun"]/statBases/[stat/defName="Ability_EntropyGain"]/value</objPath>
     <value>
         <val>16</val> <!--The name of the node doesn't matter, only the inner text will be parsed-->
     </value>
