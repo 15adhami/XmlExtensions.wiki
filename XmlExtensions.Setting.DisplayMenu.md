@@ -13,4 +13,3 @@ The default height of this setting, not including any extra spacing, is 30px.
 * `string label`: The text that appears on the button.
 
 * `string name`: The defName of the SettingsMenuDef you want to display.
-
