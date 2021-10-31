@@ -11,6 +11,6 @@
 `XmlExtensions.DefDatabaseOperationInsert` is a patch operation that adds a new object to a list in the DefDatabase. It behaves identically to `PatchOperationInsert`.
 
 # Parameters
-* `string objPath`: The `objPatch` pointing to the element of list you want to insert next to.
+* `string objPath`: The `objPatch` pointing to the objects you want to insert next to.
 
 * `Order order = Prepend`: Can be `Append` or `Prepend`.
