@@ -34,7 +34,7 @@ This only creates the settings listed and defines the settings window for your m
 
 * `string modId`: A string which uniquely identifies your mod. Usually your mod name with no spaces is sufficient, it just needs to be unique enough where no one else will use the same ID for their mod.
 
-* `string label = null`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod. If this node is skipped, then this menu will become a submenu and must be opened using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
+* `string label = null`: The string that will appear in the "More Mod Settings" menu. Usually should set to the name of your mod. If this node is skipped, then this menu will become a submenu and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
 * `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
 
