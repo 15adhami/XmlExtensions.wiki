@@ -17,3 +17,17 @@
 * `string storeIn`: The name of the variable you want to store the defName in.
 
 * `XmlContainer apply`: An XmlContainer that contains the patches that will be run, after variable substitution.
+
+# Example
+Basic example of iterating through every ThingDef:
+```xml
+<Operation Class="XmlExtensions.DefDatabaseForEach">
+    <defType>ThingDef</defType>
+    <storeIn>var</storeIn>
+    <apply>
+        <Operation Class="SomeDefDatabaseOperation">
+            <objPath>ThingDef/[defName="{var}"]</objPath>
+        </Operation>
+    </apply>
+</Operation>
+```
