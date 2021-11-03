@@ -26,7 +26,7 @@ Basic example of iterating through every ThingDef:
     <storeIn>var</storeIn>
     <apply>
         <Operation Class="SomeDefDatabaseOperation">
-            <objPath>ThingDef/[defName="{var}"]</objPath>
+            <objPath>ThingDef/[defName="{var}"]</objPath> <!--Make any objPath using {var}-->
         </Operation>
     </apply>
 </Operation>
