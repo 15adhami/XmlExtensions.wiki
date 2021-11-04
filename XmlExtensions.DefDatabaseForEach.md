@@ -1,3 +1,5 @@
+NOTE: This operation is being reworked
+
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseForEach">
     <defType></defType>
