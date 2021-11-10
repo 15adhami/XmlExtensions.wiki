@@ -2,7 +2,7 @@ NOTE: This operation is being reworked
 
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseForEach">
-    <defType></defType>
+    <objPath></objPath>
     <storeIn></storeIn>
     <apply>
         <!--Patch operations here-->
