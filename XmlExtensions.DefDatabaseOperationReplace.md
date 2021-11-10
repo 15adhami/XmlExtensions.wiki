@@ -1,6 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationReplace">
     <objPath></objPath>
+    <objPath2>default = null</objPath2>
     <value>
         <!--XmlNode here-->
     </value>
@@ -12,4 +13,6 @@
 # Parameters
 * `string objPath`: The `objPath` pointing to the objects you want to replace.
 
-* `XmlContainer value`: The XmlContainer that contains the object (in XML format) you want to replace with.
+* `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`.
+
+* `XmlContainer value`: The XmlContainer that contains the object (in XML format) you want to replace with. Either provide this or `objPath2`.
