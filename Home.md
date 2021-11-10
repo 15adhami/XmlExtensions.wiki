@@ -21,16 +21,9 @@ Join the discord! https://discord.gg/mrrEhHnSQy
 Steam link: https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
 # Overview
-XML Extensions includes many patch operations and features for you to use in your mod. Tools to help you debug and analyze your XML code are also included; look at [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools) to read a summary.
+XML Extensions includes many new patch operations for you to use in your mod. For a quick summary of what is available, read [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations) for a summary of what is available.
 
-Here is a summary of what each category of patch operations do:
+Tools to help you debug and analyze your XML code are also included; look at [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools) for more details. One of the main features is the addition of stack traces for XML patch operation errors.
 
-* Patch Operations - These are just standard operations that you would expect. They each edit the XML document in a unique way. Includes operations such as `PatchOperationAddOrReplace` and `PatchOperationMath`.
-* DefDatabase Operations - These are like the regular patch operations, but they directly patch the DefDatabase rather than the XML Document. You can use this to avoid dealing with inheritance or to patch generated Defs such as meat. Includes operations such as `DefDatabaseOperationAdd` and `DefDatabaseOperationReplace`.
-* Data Operations - These operations are focused on manipulating or accessing data, potentially from the XML document itself. Includes operations such as `CreateVariable` and `GetAttribute`.
-* Control Operations - These operations control how other operations should run. Includes operations such as `FindMod`, `ForLoop`, and `IfStatement`.
-* Performance Operations - These operations are meant to help you increase the speed of your patches. Includes operations such as `CreateDocument` and `StopwatchStart`. Other debugging related operations are included here as well, such as `Log`.
-* Boolean - These are a special operation type that are meant to only be used in `IfStatement` or `EvaluateBoolean`. They allow you to form boolean statements which are then evaluated.
-* Mod Settings - These patch operations are all related to mod settings. You can use these operations to reference mod settings in your patch operations. Includes operations such as `UseSetting` and `OptionalPatch`.
-* Setting - These are special containers that are meant to be used in SettingsMenuDefs. Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings) to learn more.
+XML Extensions allows you to create mod settings for your mod, all through XML! All the available pre-built UI elements are listed under "Setting" in the Reference. Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings) to learn more.
 
