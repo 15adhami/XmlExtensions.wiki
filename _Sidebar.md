@@ -1,6 +1,7 @@
 [Home](https://github.com/15adhami/XmlExtensions/wiki)<br>
-[Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)<br>
-[Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations)
+[Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations)<br>
+[Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)
+
 
 ## Tutorials
 
