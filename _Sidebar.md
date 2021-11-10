@@ -61,7 +61,8 @@ C#:<br>
 [DefDatabaseOperationAddDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAddDef)<br>
 [DefDatabaseOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationInsert)<br>
 [DefDatabaseOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationRemove)<br>
-[DefDatabaseOperationReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationReplace)
+[DefDatabaseOperationReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationReplace)<br>
+[DefDatabaseOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationSortList)
 </details>
 <details close>
 <summary>Data Operations</summary>
