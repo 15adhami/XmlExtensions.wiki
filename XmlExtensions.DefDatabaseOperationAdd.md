@@ -2,6 +2,7 @@
 <Operation Class="XmlExtensions.DefDatabaseOperationAdd">
     <objPath></objPath>
     <order>default = Append</order>
+    <objPath2>default = null</objPath2>
     <value>
         <!--XmlNodes here-->
     </value>
@@ -14,6 +15,10 @@
 * `string objPath`: The `objPatch` pointing to the list you want to add to.
 
 * `Order order = Append`: Can be `Append` or `Prepend`.
+
+* `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`.
+
+* `XmlContainer value`: The objects you want to Add. Either provide this or `objPath2`.
 
 # Example
 Here is an example of adding a new verb to the Revolver ThingDef directly while in the DefDatabase:
