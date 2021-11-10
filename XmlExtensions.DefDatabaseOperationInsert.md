@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.DefDatabaseOperationInsert">
     <objPath></objPath>
     <order>default = Append</order>
-    <objPath2></objPath2>
+    <objPath2>default = null</objPath2>
     <value>
         <!--XmlNodes here-->
     </value>
@@ -16,6 +16,6 @@
 
 * `Order order = Prepend`: Can be `Append` or `Prepend`.
 
-* `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`.
+* `string objPath2`: The `objPath` pointing to the objects you want to Insert. Either provide this or `value`.
 
-* `XmlContainer value`: The objects you want to Add. Either provide this or `objPath2`.
+* `XmlContainer value`: The objects you want to Insert. Either provide this or `objPath2`.
