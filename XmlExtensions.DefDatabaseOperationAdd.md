@@ -12,11 +12,11 @@
 `XmlExtensions.DefDatabaseOperationAdd` is a patch operation that adds a new object to a list in the DefDatabase. It behaves identically to `PatchOperationAdd`.
 
 # Parameters
-* `string objPath`: The `objPatch` pointing to the list you want to add to.
+* `string objPath`: The `objPath` pointing to the list you want to add to.
 
 * `Order order = Append`: Can be `Append` or `Prepend`.
 
-* `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`.
+* `string objPath2`: The `objPath` pointing to the objects you want to Add. Either provide this or `value`.
 
 * `XmlContainer value`: The objects you want to Add. Either provide this or `objPath2`.
 
