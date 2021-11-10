@@ -1,13 +1,22 @@
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseLog">
-    <objPath></objPath>
+    <text>default = null</text>
+    <warning>default = null</warning>
+    <error>default = null</error>
+    <objPath>default = null</objPath>
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseLog` is a patch operation that simply prints an object in the DefDatabase. The object must contain a `.ToString()` method for it to work.
+`XmlExtensions.DefDatabaseLog` is identical to `XmlExtensions.Log`, but uses objPath instead of xpath.
 
 # Parameters
-* `string objPath`: The `objPath` pointing to the objects you want to print.
+* `string text = null`: If provided, this string will be printed to the Log.
+
+* `string warning = null`: If provided, this string will be printed as a warning to the Log.
+
+* `string error = null`: If provided, this string will be printed as an error to the Log.
+
+* `string objPath = null`: If provided, all the objects this objPath is pointing to will be printed to the Log.
 
 # Example
 Here is an example of printing the label of every "Word of" psycast (the `<category>` node is actually an AbilityCategoryDef):
