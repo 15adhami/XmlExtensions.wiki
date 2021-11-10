@@ -10,13 +10,13 @@ NOTE: This operation is being reworked
 </Operation>
 ```
 # Description
-`XmlExtensions.DefDatabaseForEach` is a patch operation that is similar to `XmlExtensions.ForEach`, but iterates over every Def of the given type in the DefDatabase, and stores the `defName` of the Def rather than an xpath.
+`XmlExtensions.DefDatabaseForEach` is a patch operation that is similar to `XmlExtensions.ForEach`, but iterates over objects in the DefDatabase.
 
 # Parameters
 
-* `string defType`: The type of Def (ThingDef, etc).
+* `string objPath`: The objPath of the objects you want to iterate over.
 
-* `string storeIn`: The name of the variable you want to store the defName in.
+* `string storeIn`: The name of the variable you want to store the objPath of the current iteration in.
 
 * `XmlContainer apply`: An XmlContainer that contains the patches that will be run, after variable substitution.
 
@@ -24,11 +24,11 @@ NOTE: This operation is being reworked
 Basic example of iterating through every ThingDef:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseForEach">
-    <defType>ThingDef</defType>
-    <storeIn>var</storeIn>
+    <objPath>ThingDef/*</objPath>
+    <storeIn>path</storeIn>
     <apply>
         <Operation Class="SomeDefDatabaseOperation">
-            <objPath>ThingDef/[defName="{var}"]</objPath> <!--Make any objPath using {var}-->
+            <objPath>{path}/...</objPath> <!--Make any objPath using {path}-->
         </Operation>
     </apply>
 </Operation>
