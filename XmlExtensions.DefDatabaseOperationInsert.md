@@ -16,6 +16,6 @@
 
 * `Order order = Prepend`: Can be `Append` or `Prepend`.
 
-* `string objPath2`: The `objPath` pointing to the objects you want to Insert. Either provide this or `value`.
+* `string objPath2`: The `objPath` pointing to the objects you want to Insert. Either provide this or `value`. (Can be used to Insert an existing Def to the products of a RecipeDef, for example)
 
 * `XmlContainer value`: The objects you want to Insert. Either provide this or `objPath2`.
