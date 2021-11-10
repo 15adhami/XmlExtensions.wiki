@@ -1,3 +1,5 @@
+A detailed tutorial on how to create a mod using XML Extensions will be released soon.
+
 Welcome to the XML Extensions wiki! Use the sidebar to navigate the wiki. This framework supports RimWorld version 1.3. Version 1.2 also exists, but is no longer supported. You may still use it, but expect the UI to look different and expect a few missing features.
 
 If using this mod as a dependency, don't forget to include these tags in your About.xml:
