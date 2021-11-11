@@ -235,3 +235,6 @@ This is how our settings menu looks like at this stage:
 ![image](https://user-images.githubusercontent.com/35755361/141226404-113fd103-081f-4327-9419-10cc663736ea.png)
 
 It is possible to go through and copy/paste the Setting.Section and the patch operation, and edit the values and defNames, etc for the other Stats. However, you will notice that this is very tedious and that if you need to change how anything behaves in the future, it will be a massive pain to go through your entire mod and edit everything. Instead, you can write a custom patch operation by making a PatchDef. A PatchDef is essentially identical to a method from other programming languages, it allows to input any arguments you want, then it will run a series of patches you defined earlier.
+
+[Next: Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-PatchDefs)<br>
+[Previous: The Basic Patch](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-The-Basic-Patch)
