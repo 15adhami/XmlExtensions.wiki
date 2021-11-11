@@ -2,7 +2,7 @@ By creating a PatchDef, you are able to write custom PatchOperations. It is reco
 
 Note that since SettingsMenuDefs are just like regular Defs, this means you can patch them using patch operations. So we will write a PatchDef which will patch the StatDef with the correct values, and then write another PatchDef that will inject the settings for that StatDef to our menu. (Or you may combine these into one single PatchDef)
 
-We will begin by writing a PatchDef that will patch the StatDef. For reference, this is a copy of our current patch so far (from the previous page):
+We will begin by writing a PatchDef that will patch the StatDef. For reference, this is a copy of our current patch so far (from the previous tutorial section):
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>steamname.moodmattersexample</modId>
