@@ -1,6 +1,6 @@
 Note: This tutorial is under construction
 
-In this tutorial, we will cover how to create the mod [Mood Matters](https://steamcommunity.com/sharedfiles/filedetails/?id=2581603685). We will go step-by-step and slowly add features until we end up with the final mod.
+In this tutorial, we will show how to create the mod [Mood Matters](https://steamcommunity.com/sharedfiles/filedetails/?id=2581603685). We will go step-by-step and slowly add features until we end up with the final mod.
 
 This tutorial will use many features that XML Extensions offers, and is a good way to get acquainted with this framework.
 
@@ -16,3 +16,5 @@ The main topics that will be covered:
 * Using DefDatabase operations
 
 * Applying patches in-game
+
+The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath. Optionally, it would be useful to have an basic understanding of simple Object-Oriented-Programming (OOP) concepts, in order to make it easier to understand how to use the DefDatabase operations.
