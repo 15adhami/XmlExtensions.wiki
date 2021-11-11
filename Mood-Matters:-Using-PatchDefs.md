@@ -221,7 +221,7 @@ So we now have a PatchDef that we can call that will actaully patch the stat, an
     </apply>
 </XmlExtensions.PatchDef>
 ```
-So we now have one PatchDef we can easily call that will patch a given stat, and create settings in your menu. We can now finally call this PatchDef for the MoveSpeed and the rest of the StatDefs like so:
+Now we have a single PatchDef that will patch a given stat, and create settings in your menu. We can now finally call this PatchDef for the MoveSpeed and the rest of the StatDefs like so:
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>MoodMattersExample_MoodPatch</patchName>
