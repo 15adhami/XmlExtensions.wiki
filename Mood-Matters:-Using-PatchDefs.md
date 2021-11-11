@@ -1,6 +1,6 @@
-By creating a PatchDef, you are able to write custom PatchOperations. It is recommended that you read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) first. Another major benefit is that it is possible to define these custom patch operations in different XML files, making your file structure easier to manage.
+By creating a PatchDef, you are able to write custom PatchOperations. It is recommended that you read the first half of [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) first. Another major benefit is that it is possible to define these custom patch operations in different XML files, making your file structure easier to manage.
 
-Note that since SettingsMenuDefs are just like regular Defs, this means you can patch them using patch operations. So we will write a PatchDef which we will call that will patch the StatDef with the correct values, and then write another PatchDef that will inject the settings for that StatDef to our menu. (Or you may combine these into one single PatchDef)
+Note that since SettingsMenuDefs are just like regular Defs, this means you can patch them using patch operations. So we will write a PatchDef which will patch the StatDef with the correct values, and then write another PatchDef that will inject the settings for that StatDef to our menu. (Or you may combine these into one single PatchDef)
 
 We will begin by writing a PatchDef that will patch the StatDef. For reference, this is a copy of our current patch so far (from the previous page):
 ```xml
