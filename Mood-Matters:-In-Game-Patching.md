@@ -32,7 +32,7 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
                                     <valueOperations>
                                         <Operation Class="XmlExtensions.UseSetting">
                                             <modId>steamname.moodmattersexample</modId>
-                                            <key>{stat}max</key>
+                                            <key>{stat}maxpercentage</key>
                                             <defaultValue>{defaultMax}</defaultValue>
                                         </Operation>
                                         <Operation Class="XmlExtensions.UseSetting">
