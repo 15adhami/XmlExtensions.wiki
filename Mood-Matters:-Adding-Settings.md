@@ -1,5 +1,5 @@
 ## Adding Settings
-We will now add settings to the mod. For now, we will only be doing this for MoveSpeed. First we will add a checkbox to toggle the above patch. We use the [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch) patch operation to do this. Change the patch to this:
+We will now add settings to the mod. For now, we will only be doing this for MoveSpeed. First we will add a checkbox to toggle the patch. We use the [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch) patch operation to do this. Change the patch to this:
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>steamname.moodmattersexample</modId>
