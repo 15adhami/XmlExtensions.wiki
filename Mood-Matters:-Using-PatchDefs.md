@@ -188,7 +188,7 @@ Now we will write the PatchDef that will inject the settings. Add this PatchDef 
 ```
 So we now have a PatchDef that will actually patch the stat, and another PatchDef that will inject settings. Let's make a third PatchDef that simply calls the other two PatchDefs, so we will only have to call one. (It may seem redundant to have so many PatchDefs, but we will keep adding-on to them). Add this PatchDef to your mod:
 ```xml
-<XmlExtensions.PatchDef Name="MoodMattersExample_MoodPatch" Abstract="True">
+<XmlExtensions.PatchDef Name="MoodMattersExample_FullPatch" Abstract="True">
     <parameters>
         <li>stat</li> <!--Name of stat (no spaces)-->
         <li>label</li> <!--Label for settings menu-->
@@ -224,7 +224,7 @@ So we now have a PatchDef that will actually patch the stat, and another PatchDe
 Now we have a single PatchDef that will patch a given stat, and create settings in your menu. We can now finally call this PatchDef for the MoveSpeed and the rest of the StatDefs like so:
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
-    <patchName>MoodMattersExample_MoodPatch</patchName>
+    <patchName>MoodMattersExample_FullPatch</patchName>
     <arguments>
 	<li>movespeed</li> <!--Name of stat (no spaces)-->
 	<li>Move Speed</li> <!--Label for settings menu-->
