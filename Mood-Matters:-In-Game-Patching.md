@@ -109,3 +109,6 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
     </apply>
 </XmlExtensions.PatchDef>
 ```
+
+
+[Previous: Using SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-SlateDefs)
