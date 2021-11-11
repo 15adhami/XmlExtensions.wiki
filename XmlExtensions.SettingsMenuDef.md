@@ -16,9 +16,9 @@
     <onFrameActions>
         <!--List of ActionContainers here-->
     </onFrameActions>
-    <preCloseActions>
+    <postCloseActions>
         <!--List of ActionContainers here-->
-    </preCloseActions>
+    </postCloseActions>
     <keyedActions>
         <!--List of KeyedActions here-->
     </keyedActions>
