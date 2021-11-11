@@ -147,7 +147,7 @@ Next, we will write a PatchDef that injects the settings into our settings menu 
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-We used a [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group) to contain our settings. This setting does not do anything, it just makes it easier to inject/move/delete groups of settings. In addition, every setting has another node named `<tag>` which does nothing, it just exists to help you target nodes via xpath, which we will use these in our PatchDef below. Note that the reference does not list this as a possible input parameter, since it would be too redundant to list it everytime. The same applies to the `<showDimensions>` node of every Setting.
+We used a [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group) to contain our settings. This setting does not do anything, it just makes it easier to inject/move/delete groups of settings. In addition, every setting has another node named `<tag>` which does nothing, it just exists to help you target nodes via xpath; we reference this Setting.Group by its `<tag>` node. Note that the Reference does not list `<tag>` as a possible input parameter, since it would be too redundant to list it everytime. The same applies to the `<showDimensions>` node of every Setting.
 
 Now we will write the PatchDef that will inject the settings. Add this PatchDef to your mod:
 ```xml
@@ -186,7 +186,7 @@ Now we will write the PatchDef that will inject the settings. Add this PatchDef 
     </apply>
 </XmlExtensions.PatchDef>
 ```
-So we now have a PatchDef that we can call that will actaully patch the stat, and another PatchDef that will inject settings. Let's make a third PatchDef that simply calls the other two PatchDefs, so we will only have to call one. (It may seem redundant to have so many PatchDefs, but we will keep adding on to them). Add this PatchDef to your mod:
+So we now have a PatchDef that will actually patch the stat, and another PatchDef that will inject settings. Let's make a third PatchDef that simply calls the other two PatchDefs, so we will only have to call one. (It may seem redundant to have so many PatchDefs, but we will keep adding-on to them). Add this PatchDef to your mod:
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_MoodPatch" Abstract="True">
     <parameters>
