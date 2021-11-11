@@ -15,7 +15,9 @@ The main topics that will be covered:
 
 * Applying patches in-game
 
-The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath. Optionally, it would be useful to have an basic understanding of simple Object-Oriented-Programming (OOP) concepts, to make it easier to understand how to use the DefDatabase operations.
+The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath.
+
+The tutorial is designed so that the most fundamental features of XML Extensions are taught in the first few sections. The sections about SlateDefs and DefDatabaseOperations are optional.
 
 [Next: The Basic Patch](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-The-Basic-Patch)
 
