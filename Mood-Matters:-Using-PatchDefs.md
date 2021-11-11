@@ -1,6 +1,8 @@
-By creating a PatchDef, you are able to write custom PatchOperations. It is recommended that you read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) first. Note that since SettingsMenuDefs are just like regular Defs, this means you can patch them using patch operations. So we will write a PatchDef which we will call that will patch the StatDef with the correct values, and then inject the settings for that StatDef to our menu.
+By creating a PatchDef, you are able to write custom PatchOperations. It is recommended that you read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) first. Another major benefit is that it is possible to define these custom patch operations in different XML files, making your file structure easier to manage.
 
-We will begin by writing a PatchDef that will patch the StatDef. This is a copy of the our current patch:
+Note that since SettingsMenuDefs are just like regular Defs, this means you can patch them using patch operations. So we will write a PatchDef which we will call that will patch the StatDef with the correct values, and then write another PatchDef that will inject the settings for that StatDef to our menu. (Or you may combine these into one single PatchDef)
+
+We will begin by writing a PatchDef that will patch the StatDef. For reference, this is a copy of our current patch so far (from the previous page):
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>steamname.moodmattersexample</modId>
@@ -121,3 +123,115 @@ So which values should become input parameters in our PatchDef? We need to abstr
 </XmlExtensions.PatchDef>
 ```
 Compare this PatchDef to the patch that we hard earlier. All we did was abstract the details specific to the MoveSpeed stat, and can now easily apply the patch to any StatDef. Also note that it is possible to use a variable inside the name of another variable (like in `{{stat}minpercent}`). Also because some StatDefs do not have a `<parts>` node already, we used [XmlExtensions.PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd) instead.
+
+Next, we will write a PatchDef that injects the settings into our settings menu using patch operations. This means we won't have to manually copy/paste them in our menu. But first, we should prepare our SettingsMenuDef to be ready to have settings injected into it. This is totally optional, but it makes it easier to target your xpath. Replace the SettingsMenuDef with this new one:
+```xml
+<XmlExtensions.SettingsMenuDef>
+    <defName>MoodMattersExampleMenu</defName>
+    <modId>steamname.moodmattersexample</modId>
+    <label>Mood Matters Example</label>
+    <settings>
+        <li Class="XmlExtensions.Setting.Text">
+            <text>Mood Matters Example</text>
+            <anchor>Middle</anchor>
+            <font>Medium</font>
+        </li>
+        <li Class="XmlExtensions.Setting.GapLine"/>
+        <li Class="XmlExtensions.Setting.Group">
+            <tag>injectHere</tag>
+            <settings>
+                <!--Will inject settings here-->
+            </settings>
+        </li>
+        <li Class="XmlExtensions.Setting.ResetSettings"/>
+    </settings>
+</XmlExtensions.SettingsMenuDef>
+```
+We used a [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group) to contain our settings. This setting does not do anything, it just makes it easier to inject/move/delete groups of settings. In addition, every setting has another node named `<tag>` which does nothing, it just exists to help you target nodes via xpath, which we will use these in our PatchDef below. Note that the reference does not list this as a possible input parameter, since it would be too redundant to list it everytime. The same applies to the `<showDimensions>` node of every Setting.
+
+Now we will write the PatchDef that will inject the settings. Add this PatchDef to your mod:
+```xml
+<XmlExtensions.PatchDef Name="MoodMattersExample_InjectSettings" Abstract="True">
+    <parameters>
+        <li>stat</li> <!--Name of stat (no spaces)-->
+        <li>label</li> <!--Label for Checkbox-->
+        <li>defaultMin</li> <!--Default min modifier-->
+        <li>defaultMax</li> <!--Default max modifier-->
+    </parameters>
+    <apply>
+        <Operation Class="PatchOperationAdd">
+            <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="MoodMattersExampleMenu"]/settings/li[tag="injectHere"]/settings</xpath>
+            <value>
+                <li Class="XmlExtensions.Setting.Section">
+                    <settings>
+                        <li Class="XmlExtensions.Setting.Checkbox">
+                            <label>{label}</label>
+                            <key>{stat}toggle</key>
+                            <highlight>false</highlight>
+                        </li>
+                        <li Class="XmlExtensions.Setting.Range">
+                            <key>{stat}min</key>
+                            <key2>{stat}max</key2>
+                            <defaultValue>{defaultMin}~{defaultMax}</defaultValue>
+                            <min>0</min>
+                            <max>200</max>
+                        </li>
+                    </settings>
+                </li>
+                <li Class="XmlExtensions.Setting.Gap">
+                    <spacing>6</spacing>
+                </li>
+            </value>
+        </Operation>
+    </apply>
+</XmlExtensions.PatchDef>
+```
+So we now have a PatchDef that we can call that will actaully patch the stat, and another PatchDef that will inject settings. Let's make a third PatchDef that simply calls the other two PatchDefs, so we will only have to call one. (It may seem redundant to have so many PatchDefs, but we will keep adding on to them). Add this PatchDef to your mod:
+```xml
+<XmlExtensions.PatchDef Name="MoodMattersExample_MoodPatch" Abstract="True">
+    <parameters>
+        <li>stat</li> <!--Name of stat (no spaces)-->
+        <li>label</li> <!--Label for settings menu-->
+        <li>defName</li> <!--defname of the StatDef-->
+        <li>defaultMin</li> <!--Default min modifier-->
+        <li>defaultMax</li> <!--Default max modifier-->
+    </parameters>
+    <apply>
+        <!--Apply the patch-->
+        <Operation Class="XmlExtensions.ApplyPatch">
+            <patchName>MoodMattersExample_PatchStat</patchName>
+            <arguments>
+                <li>{stat}</li>
+                <li>{defName}</li>
+                <li>{defaultMin}</li>
+                <li>{defaultMax}</li>
+            </arguments>
+        </Operation>
+    
+        <!--Inject settings to the menu-->
+        <Operation Class="XmlExtensions.ApplyPatch">
+            <patchName>MoodMattersExample_InjectSettings</patchName>
+            <arguments>
+                <li>{stat}</li>
+                <li>{label}</li>
+                <li>{defaultMin}</li>
+                <li>{defaultMax}</li>
+            </arguments>
+        </Operation>
+    </apply>
+</XmlExtensions.PatchDef>
+```
+So we now have one PatchDef we can easily call that will patch a given stat, and create settings in your menu. We can now finally call this PatchDef for the MoveSpeed and the rest of the StatDefs like so:
+```xml
+<Operation Class="XmlExtensions.ApplyPatch">
+    <patchName>MoodMattersExample_MoodPatch</patchName>
+    <arguments>
+	<li>movespeed</li> <!--Name of stat (no spaces)-->
+	<li>Move Speed</li> <!--Label for settings menu-->
+	<li>MoveSpeed</li> <!--defname of the StatDef-->
+	<li>90</li> <!--Default min modifier-->
+	<li>110</li> <!--Default max modifier-->
+    </arguments>
+</Operation>
+```
+We can also use `PatchOperationFindMod` to easily conditionally patch stats, such as Meditation Rate. This is how our menu looks at this point:
