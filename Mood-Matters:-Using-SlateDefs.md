@@ -66,8 +66,8 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                                                     <highlight>false</highlight>
                                                 </li>
                                                 <li Class="XmlExtensions.Setting.Range">
-                                                    <key>{stat}min</key>
-                                                    <key2>{stat}max</key2>
+                                                    <key>{stat}minpercent</key>
+                                                    <key2>{stat}maxpercent</key2>
                                                     <defaultValue>{defaultMin}~{defaultMax}</defaultValue>
                                                     <min>0</min>
                                                     <max>200</max>
@@ -103,8 +103,8 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                                                     <highlight>false</highlight>
                                                 </li>
                                                 <li Class="XmlExtensions.Setting.Range">
-                                                    <key>{stat}min</key>
-                                                    <key2>{stat}max</key2>
+                                                    <key>{stat}minpercent</key>
+                                                    <key2>{stat}maxpercent</key2>
                                                     <defaultValue>{defaultMin}~{defaultMax}</defaultValue>
                                                     <min>0</min>
                                                     <max>200</max>
