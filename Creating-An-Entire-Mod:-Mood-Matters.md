@@ -133,8 +133,8 @@ So the multipliers are being stored in their own keys. We can now use [XmlExtens
                                 <li Class="StatPart_Mood">
                                     <factorFromMoodCurve>
                                         <points>
-                                            <li>(0,{movespeedmin}})</li>
-                                            <li>(1,{movespeedmax}})</li>
+                                            <li>(0,{movespeedmin})</li>
+                                            <li>(1,{movespeedmax})</li>
                                         </points>
                                     </factorFromMoodCurve>
                                 </li>
@@ -175,8 +175,8 @@ You can see that we called XmlExtensions.UseSetting two times, once for each set
                         <li Class="StatPart_Mood">
                             <factorFromMoodCurve>
                                 <points>
-                                    <li>(0,{movespeedmin}})</li>
-                                    <li>(1,{movespeedmax}})</li>
+                                    <li>(0,{movespeedmin})</li>
+                                    <li>(1,{movespeedmax})</li>
                                 </points>
                             </factorFromMoodCurve>
                         </li>
