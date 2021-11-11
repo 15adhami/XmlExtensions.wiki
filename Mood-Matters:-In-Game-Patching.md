@@ -6,3 +6,106 @@ If you read the reference for [SettingsMenuDef](https://github.com/15adhami/XmlE
 <postCloseActions>
 </postCloseActions>
 ```
+
+Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" which will inject the `Action.ApplyOperations` calls. In this PatchDef, we will use `PatchOperationAdd` to add a new `Action.ApplyOperations` to the already existing `postCloseActions` in our SettingsMenuDef. This `Action.ApplyOperations` will contain an `XmlExtensions.OptionalPatch` which will check the value of the toggle. If it is `false`, then we need to disable the StatPart. So we will use [XmlExtensions.DefDatabaseConditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseConditional) to see if the StatPart exists, if it does remove it, if it does not, do nothing. On the other hand, if the toggle is `true`, then we need to use `XmlExtensions.DefDatabaseConditional` again to see if the StatPart exists. If it does not, we need to add it with the correct values, if it already exists, we need to replace it with a new one with updated values. This is the full PatchDef:
+```xml
+<XmlExtensions.PatchDef Name="MoodMattersExample_InjectActions" Abstract="True">
+    <parameters>
+        <li>stat</li> <!--Name of stat (no spaces)-->
+        <li>defName</li> <!--defName for the stat-->
+        <li>defaultMin</li> <!--Default min modifier-->
+        <li>defaultMax</li> <!--Default max modifier-->
+    </parameters>
+    <apply>
+        <Operation Class="PatchOperationAdd">
+            <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="MoodMattersExampleMenu"]/postCloseActions</xpath>
+            <value>
+                <li Class="XmlExtensions.Action.ApplyOperations">
+                    <apply>
+                        <Operation Class="XmlExtensions.OptionalPatch">
+                            <modId>steamname.moodmattersexample</modId>
+                            <key>{stat}toggle</key>
+                            <defaultValue>true</defaultValue>
+                            <caseTrue>
+                                <!--The setting is set to true, so we need to add the StatPart with the new values-->
+                                <Operation Class="XmlExtensions.AggregateValues">
+                                    <valueOperations>
+                                        <Operation Class="XmlExtensions.UseSetting">
+                                            <modId>steamname.moodmattersexample</modId>
+                                            <key>{stat}max</key>
+                                            <defaultValue>{defaultMax}</defaultValue>
+                                        </Operation>
+                                        <Operation Class="XmlExtensions.UseSetting">
+                                            <modId>steamname.moodmattersexample</modId>
+                                            <key>{stat}min</key>
+                                            <defaultValue>{defaultMin}</defaultValue>
+                                        </Operation>
+                                        <Operation Class="XmlExtensions.CreateVariable">
+                                            <storeIn>{stat}max</storeIn>
+                                            <value>{{stat}max}</value>
+                                            <value2>100</value2>
+                                            <operation>/</operation>
+                                        </Operation>
+                                        <Operation Class="XmlExtensions.CreateVariable">
+                                            <storeIn>{stat}min</storeIn>
+                                            <value>{{stat}min}</value>
+                                            <value2>100</value2>
+                                            <operation>/</operation>
+                                        </Operation>
+                                    </valueOperations>
+                                    <apply>
+                                        <!--Use DefDatabase operations instead-->
+                                        <Operation Class="XmlExtensions.DefDatabaseConditional">
+                                            <objPath>StatDef/[defName="{defName}"]/parts/[@Class="StatPart_Mood"]</objPath>
+                                            <caseTrue>
+                                                <!--If the StatPart exists already (if the user only changes the min/max values), then just update the numbers-->
+                                                <Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+                                                    <objPath>StatDef/[defName="{defName}"]/parts/[@Class="StatPart_Mood"]/factorFromMoodCurve/points</objPath>
+                                                    <value>
+                                                        <points>
+                                                            <li>(0,{{stat}min})</li>
+                                                            <li>(1,{{stat}max})</li>
+                                                        </points>
+                                                    </value>
+                                                </Operation>
+                                            </caseTrue>
+                                            <caseFalse>
+                                                <!--If the StatPart does not exist (the user had previously disabled the setting), then add the StatPart-->
+                                                <Operation Class="XmlExtensions.DefDatabaseOperationAdd">
+                                                    <objPath>StatDef/[defName="{defName}"]/parts</objPath>
+                                                    <value>
+                                                        <li Class="StatPart_Mood">
+                                                            <factorFromMoodCurve>
+                                                                <points>
+                                                                    <li>(0,{{stat}min})</li>
+                                                                    <li>(1,{{stat}max})</li>
+                                                                </points>
+                                                            </factorFromMoodCurve>
+                                                        </li>
+                                                    </value>
+                                                </Operation>
+                                            </caseFalse>
+                                        </Operation>
+                                    </apply>
+                                </Operation>
+                            </caseTrue>
+                            <caseFalse>
+                                <!--The setting is set to false, so we need to remove the StatPart-->
+                                <Operation Class="XmlExtensions.DefDatabaseConditional">
+                                    <objPath>StatDef/[defName="{defName}"]/parts/[@Class="StatPart_Mood"]</objPath>
+                                    <caseTrue>
+                                        <!--If the StatPart exists, remove it-->
+                                        <Operation Class="XmlExtensions.DefDatabaseOperationRemove">
+                                            <objPath>StatDef/[defName="{defName}"]/parts/[@Class="StatPart_Mood"]</objPath>
+                                        </Operation>
+                                    </caseTrue>
+                                </Operation>
+                            </caseFalse>
+                        </Operation>
+                    </apply>
+                </li>
+            </value>
+        </Operation>
+    </apply>
+</XmlExtensions.PatchDef>
+```
