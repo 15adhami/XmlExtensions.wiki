@@ -32,23 +32,23 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
                                     <valueOperations>
                                         <Operation Class="XmlExtensions.UseSetting">
                                             <modId>steamname.moodmattersexample</modId>
-                                            <key>{stat}maxpercentage</key>
+                                            <key>{stat}maxpercent</key>
                                             <defaultValue>{defaultMax}</defaultValue>
                                         </Operation>
                                         <Operation Class="XmlExtensions.UseSetting">
                                             <modId>steamname.moodmattersexample</modId>
-                                            <key>{stat}min</key>
+                                            <key>{stat}minpercent</key>
                                             <defaultValue>{defaultMin}</defaultValue>
                                         </Operation>
                                         <Operation Class="XmlExtensions.CreateVariable">
                                             <storeIn>{stat}max</storeIn>
-                                            <value>{{stat}max}</value>
+                                            <value>{{stat}maxpercent}</value>
                                             <value2>100</value2>
                                             <operation>/</operation>
                                         </Operation>
                                         <Operation Class="XmlExtensions.CreateVariable">
                                             <storeIn>{stat}min</storeIn>
-                                            <value>{{stat}min}</value>
+                                            <value>{{stat}minpercent}</value>
                                             <value2>100</value2>
                                             <operation>/</operation>
                                         </Operation>
