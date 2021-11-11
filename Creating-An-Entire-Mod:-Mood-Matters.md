@@ -42,7 +42,7 @@ First, let's make it so that colonists will walk 10% slower at minimum mood, and
     </value>
 </Operation>
 ```
-We can now simply go through every StatDef in the game, pick the ones that we want to scale based on mood, and add this StatPart to it, with any values we desire. You will notice, however, that some StatDefs, such as GlobalLearningFactor, do not already have a `<parts>` node, and so you must add that along with the StatPart itself. (Do not actually make the patches for all the StatDefs yet)
+We can now simply go through every StatDef in the game, pick the ones that we want to scale based on mood, and add this StatPart to it, with any values we desire. You will notice that some StatDefs, such as GlobalLearningFactor, do not already have a `<parts>` node; and so you must add that along with the StatPart itself. (Do not actually make the patches for all the StatDefs yet)
 
 Nonetheless, at this point we have a basic mod that we can already release after making a thumbnail and finalizing it. However, with the use of XML Extensions, we can do much more. We will continue by adding a settings menu to make the values customizable.
 
