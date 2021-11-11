@@ -239,5 +239,5 @@ We can also use `PatchOperationFindMod` to easily conditionally patch stats, suc
 
 If you compare this image to the one in [Mood Matter's workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2581603685), you will notice that the one in the workshop has two columns of settings rather than just one. We will cover how to do this by using SlateDefs.
 
-[Next: Using SlateDefs]()<br>
+[Next: Using SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-SlateDefs)<br>
 [Previous: Adding Settings](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Adding-Settings)
