@@ -107,8 +107,8 @@ So which values should become input parameters in our PatchDef? We need to abstr
                                     <li Class="StatPart_Mood">
                                         <factorFromMoodCurve>
                                             <points>
-                                                <li>(0,{{stat}minmultiplier})</li>
-                                                <li>(1,{{stat}maxmultiplier})</li>
+                                                <li>(0,{{stat}min})</li>
+                                                <li>(1,{{stat}max})</li>
                                             </points>
                                         </factorFromMoodCurve>
                                     </li>
