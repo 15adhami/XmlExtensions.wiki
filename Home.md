@@ -1,5 +1,3 @@
-Don't know where to start? Read [Creating An Entire Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-An-Entire-Mod:-Mood-Matters).
-
 Welcome to the XML Extensions wiki! Use the sidebar to navigate the wiki. This framework supports RimWorld version 1.3. Version 1.2 also exists, but is no longer supported. You may still use it, but expect the UI to look different and expect a few missing features.
 
 If using this mod as a dependency, don't forget to include these tags in your About.xml:
@@ -29,3 +27,6 @@ Tools to help you debug and analyze your XML code are also included; look at [De
 
 XML Extensions allows you to create mod settings for your mod, all through XML! All the available pre-built UI elements are listed under "Setting" in the Reference. Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings) to learn more.
 
+Don't know where to start? Read [Creating An Entire Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-An-Entire-Mod:-Mood-Matters). This mod uses many of the core features offered by XML Extensions, and is a good way to learn what this framework has to offer. 
+
+The reference contains all the info about this framework.
