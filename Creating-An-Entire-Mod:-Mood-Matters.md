@@ -280,4 +280,4 @@ We now have to convert these percentages to the actual multipliers by dividing b
 You can see, all we did was input {movespeedminpercent} immediately into a CreateVariable, and divided the value by 100. We then use this new value in our patch instead of the percentage value. We do the same thing for the maximum value as well.
 
 This is how our settings menu looks like at this stage:
-![image](https://user-images.githubusercontent.com/35755361/141226362-58b9eb2b-c874-42ff-a863-ca9d74a305b4.png)
+![image](https://user-images.githubusercontent.com/35755361/141226404-113fd103-081f-4327-9419-10cc663736ea.png)
