@@ -111,7 +111,7 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
 ```
 Finally, edit the overall "MoodMattersExample_MoodPatch" PatchDef to also call this new one:
 ```xml
-<XmlExtensions.PatchDef Name="MoodMattersExample_MoodPatch" Abstract="True">
+<XmlExtensions.PatchDef Name="MoodMattersExample_FullPatch" Abstract="True">
     <parameters>
         <li>stat</li> <!--Name of stat (no spaces)-->
         <li>label</li> <!--Label for settings menu-->
