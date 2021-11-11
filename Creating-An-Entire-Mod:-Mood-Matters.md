@@ -98,4 +98,186 @@ Within this SettingsMenuDef, we gave it a defName, which can be basically anythi
 
 In this case, we gave it a [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text) to display the name of our mod, we then placed a [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine) to separate the title of the mod from the rest of the settings, placed a [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox) to allow the user to toggle the patch, and finally placed a [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings) to allow the user to easily reset all the settings.
 
-At this point, it is possible to boot the game and you can enable/disable the patch with the menu. Rebooting the game is required to apply the changes of course, since XML patching only occurs during boot. (We will make it so restarting is not required at the end of this tutorial)
+We will now make the multiplier values customizable as well. We will use a [Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range). If you read the reference for this setting, you will notice that it can accept two keys instead of just one. If two are provided, then the maximum and minimum values will be stored separately, which is what we need. So we can add the following setting underneath the checkbox:
+
+```xml
+<li Class="XmlExtensions.Setting.Range">
+    <key>movespeedmin</key>
+    <key2>movespeedmax</key2>
+    <defaultValue>0.9~1.1</defaultValue>
+    <min>0</min>
+    <max>2</max>
+    <decimals>2</decimals>
+</li>
+```
+So the multipliers are being stored in their own keys. We can now use [XmlExtensions.UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting) to use these values within a patch. Modify our earlier patch operation to this:
+```xml
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>steamname.moodmattersexample</modId>
+    <key>movespeedtoggle</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+        <Operation Class="XmlExtensions.UseSetting">
+            <modId>steamname.moodmattersexample</modId>
+            <key>movespeedmin</key>
+            <defaultValue>0.9</defaultValue>
+            <apply>
+                <Operation Class="XmlExtensions.UseSetting">
+                    <modId>steamname.moodmattersexample</modId>
+                    <key>movespeedmax</key>
+                    <defaultValue>1.1</defaultValue>
+                    <apply>
+                        <Operation Class="PatchOperationAdd">
+                            <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+                            <value>
+                                <li Class="StatPart_Mood">
+                                    <factorFromMoodCurve>
+                                        <points>
+                                            <li>(0,{movespeedmin}})</li>
+                                            <li>(1,{movespeedmax}})</li>
+                                        </points>
+                                    </factorFromMoodCurve>
+                                </li>
+                            </value>
+                        </Operation>
+                    </apply>
+                </Operation>
+            </apply>
+        </Operation>
+    </caseTrue>
+</Operation>
+```
+
+You can see that we called XmlExtensions.UseSetting two times, once for each setting. Then anywhere we want to use the values of those settings, we replaced that value with the name of the key, surrounded by brackets `{}`. If we want to use more settings, then we need to call XmlExtensions.UseSetting again, and add another layer of nesting to our code, which can be annoying. We can circumvent this by either using [XmlExtensions.UseSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettings), or by using [XmlExtensions.AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues). We will use AggregateValues in this case. AggregateValues essentially allows you to list out operations rather than requiring you to nest them. Replace the patch with this:
+```xml
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>steamname.moodmattersexample</modId>
+    <key>movespeedtoggle</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+        <Operation Class="XmlExtensions.AggregateValues">
+            <valueOperations>
+                <Operation Class="XmlExtensions.UseSetting">
+                    <modId>steamname.moodmattersexample</modId>
+                    <key>movespeedmin</key>
+                    <defaultValue>0.9</defaultValue>
+                </Operation>
+                <Operation Class="XmlExtensions.UseSetting">
+                    <modId>steamname.moodmattersexample</modId>
+                    <key>movespeedmax</key>
+                    <defaultValue>1.1</defaultValue>
+                </Operation>
+            </valueOperations>
+            <apply>
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+                    <value>
+                        <li Class="StatPart_Mood">
+                            <factorFromMoodCurve>
+                                <points>
+                                    <li>(0,{movespeedmin}})</li>
+                                    <li>(1,{movespeedmax}})</li>
+                                </points>
+                            </factorFromMoodCurve>
+                        </li>
+                    </value>
+                </Operation>
+            </apply>
+        </Operation>
+    </caseTrue>
+</Operation>
+```
+
+We are almost done with creating settings. There is one more minor detail which is optional to fix. If you boot into your menu, you will see that the Range setting allows you to pick a decimal value between 0 and 2. It is slightly more user-friendly to tell the user to pick a percentage from 0% to 200%, and then do the conversion yourself rather than making the user do it. One more thing we can do is surround the checkbox and the range setting with a [Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section) to make it look nicer. This is how the final SettingsMenuDef should look like:
+```xml
+<XmlExtensions.SettingsMenuDef>
+    <defName>MoodMattersExampleMenu</defName>
+    <modId>steamname.moodmattersexample</modId>
+    <label>Mood Matters Example</label>
+    <settings>
+        <li Class="XmlExtensions.Setting.Text">
+            <text>Mood Matters Example</text>
+            <anchor>Middle</anchor>
+            <font>Medium</font>
+        </li>
+        <li Class="XmlExtensions.Setting.GapLine"/>
+        <li Class="XmlExtensions.Setting.Section">
+            <settings>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <label>Move Speed</label>
+                    <key>movespeedtoggle</key>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Range">
+                    <key>movespeedminpercent</key>
+                    <key2>movespeedmaxpercent</key2>
+                    <defaultValue>90~110</defaultValue>
+                    <min>0</min>
+                    <max>200</max>
+                    <decimals>0</decimals>
+                </li>
+            </settings>
+        </li>
+        <!-- Add a small gap -->
+        <li Class="XmlExtensions.Setting.Gap">
+            <spacing>6</spacing>
+        </li>
+        <li Class="XmlExtensions.Setting.ResetSettings"/>
+    </settings>
+</XmlExtensions.SettingsMenuDef>
+```
+We now have to convert these percentages to the actual multipliers by dividing by 100. [XmlExtensions.CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable) allows us to do mathematical operations. This operation is a very important operation that has many uses, so you might want to read through the entire reference page about it. Replace our earlier patch with this new one:
+```xml
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>steamname.moodmattersexample</modId>
+    <key>movespeedtoggle</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+        <Operation Class="XmlExtensions.AggregateValues">
+            <valueOperations>
+                <Operation Class="XmlExtensions.UseSetting">
+                    <modId>steamname.moodmattersexample</modId>
+                    <key>movespeedminpercent</key>
+                    <defaultValue>90</defaultValue>
+                </Operation>
+                <Operation Class="XmlExtensions.UseSetting">
+                    <modId>steamname.moodmattersexample</modId>
+                    <key>movespeedmaxpercent</key>
+                    <defaultValue>110</defaultValue>
+                </Operation>
+                <Operation Class="XmlExtensions.CreateVariable">
+                    <value>{movespeedminpercent}</value>
+                    <value2>100</value2>
+                    <operation>/</operation>
+                    <storeIn>movespeedmin</storeIn>
+                </Operation>
+                <Operation Class="XmlExtensions.CreateVariable">
+                    <value>{movespeedmaxpercent}</value>
+                    <value2>100</value2>
+                    <operation>/</operation>
+                    <storeIn>movespeedmax</storeIn>
+                </Operation>
+            </valueOperations>
+            <apply>
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+                    <value>
+                        <li Class="StatPart_Mood">
+                            <factorFromMoodCurve>
+                                <points>
+                                    <li>(0,{movespeedmin})</li>
+                                    <li>(1,{movespeedmax})</li>
+                                </points>
+                            </factorFromMoodCurve>
+                        </li>
+                    </value>
+                </Operation>
+            </apply>
+        </Operation>
+    </caseTrue>
+</Operation>
+```
+You can see, all we did was input {movespeedminpercent} immediately into a CreateVariable, and divided the value by 100. We then use this new value in our patch instead of the percentage value. We do the same thing for the maximum value as well.
+
+This is how our settings menu looks like at this stage:
+![image](https://user-images.githubusercontent.com/35755361/141226362-58b9eb2b-c874-42ff-a863-ca9d74a305b4.png)
