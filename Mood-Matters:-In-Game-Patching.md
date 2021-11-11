@@ -7,7 +7,7 @@ If you read the reference for [SettingsMenuDef](https://github.com/15adhami/XmlE
 </postCloseActions>
 ```
 
-Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" which will inject the `Action.ApplyOperations` calls. In this PatchDef, we will use `PatchOperationAdd` to add a new `Action.ApplyOperations` to the already existing `postCloseActions` in our SettingsMenuDef. This `Action.ApplyOperations` will contain an `XmlExtensions.OptionalPatch` which will check the value of the toggle. If it is `false`, then we need to disable the StatPart. So we will use [XmlExtensions.DefDatabaseConditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseConditional) to see if the StatPart exists, if it does remove it, if it does not, do nothing. On the other hand, if the toggle is `true`, then we need to use `XmlExtensions.DefDatabaseConditional` again to see if the StatPart exists. If it does not, we need to add it with the correct values, if it already exists, we need to replace it with a new one with updated values. This is the full PatchDef:
+Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" which will inject the `Action.ApplyOperations` calls. In this PatchDef, we will use `PatchOperationAdd` to add a new `Action.ApplyOperations` to the already existing `postCloseActions` in our SettingsMenuDef. This `Action.ApplyOperations` will contain an `XmlExtensions.OptionalPatch` which will check the value of the toggle. If it is `false`, then we need to disable the StatPart. So we will use [XmlExtensions.DefDatabaseConditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseConditional) to see if the StatPart exists, and if it does, remove it; if it does not exist, do nothing. On the other hand, if the toggle is `true`, then we need to use `XmlExtensions.DefDatabaseConditional` again to see if the StatPart exists; if it does not, we need to add it with the correct values; if it already exists, we need to replace it with a new one with updated values. This is the full PatchDef:
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_InjectActions" Abstract="True">
     <parameters>
@@ -109,6 +109,53 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
     </apply>
 </XmlExtensions.PatchDef>
 ```
+Finally, edit the overall "MoodMattersExample_MoodPatch" PatchDef to also call this new one:
+```xml
+<XmlExtensions.PatchDef Name="MoodMattersExample_MoodPatch" Abstract="True">
+    <parameters>
+        <li>stat</li> <!--Name of stat (no spaces)-->
+        <li>label</li> <!--Label for settings menu-->
+        <li>defName</li> <!--defname of the StatDef-->
+        <li>defaultMin</li> <!--Default min modifier-->
+        <li>defaultMax</li> <!--Default max modifier-->
+    </parameters>
+    <apply>
+    
+        <!--Apply the initial patch-->
+        <Operation Class="XmlExtensions.ApplyPatch">
+            <patchName>MoodMattersExample_PatchStat</patchName>
+            <arguments>
+                <li>{stat}</li>
+                <li>{defName}</li>
+                <li>{defaultMin}</li>
+                <li>{defaultMax}</li>
+            </arguments>
+        </Operation>
+    
+        <!--Add new settings to the menu-->
+        <Operation Class="XmlExtensions.ApplyPatch">
+            <patchName>MoodMattersExample_InjectSettings</patchName>
+            <arguments>
+                <li>{stat}</li>
+                <li>{label}</li>
+                <li>{defaultMin}</li>
+                <li>{defaultMax}</li>
+            </arguments>
+        </Operation>
 
+        <!--Add the Actions to the menu-->
+        <Operation Class="XmlExtensions.ApplyPatch">
+            <patchName>MoodMattersExample_InjectActions</patchName>
+            <arguments>
+                <li>{stat}</li>
+                <li>{defName}</li>
+                <li>{defaultMin}</li>
+                <li>{defaultMax}</li>
+            </arguments>
+        </Operation>
+        
+    </apply>
+</XmlExtensions.PatchDef>
+```
 
 [Previous: Using SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-SlateDefs)
