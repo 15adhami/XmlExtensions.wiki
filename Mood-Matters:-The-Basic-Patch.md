@@ -25,5 +25,5 @@ We can now simply go through every StatDef in the game, pick the ones that we wa
 
 Nonetheless, at this point we have a basic mod that we can already release after making a thumbnail and finalizing it. However, with the use of XML Extensions, we can do much more. We will continue by adding a settings menu to make the values customizable.
 
-[Next: Adding Settings](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Adding-Settings)
+[Next: Adding Settings](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Adding-Settings)<br>
 [Previous: Introduction](https://github.com/15adhami/XmlExtensions/wiki/Creating-An-Entire-Mod:-Mood-Matters)
