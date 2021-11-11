@@ -120,4 +120,4 @@ So which values should become input parameters in our PatchDef? We need to abstr
     </apply>
 </XmlExtensions.PatchDef>
 ```
-Compare this PatchDef to the patch that we hard earlier. All we did was abstract the details specific to the MoveSpeed stat, and can now easily apply the patch to any StatDef. Also note that it is possible to use a variable inside the name of another variable (like in `{{stat}minpercent}`).
+Compare this PatchDef to the patch that we hard earlier. All we did was abstract the details specific to the MoveSpeed stat, and can now easily apply the patch to any StatDef. Also note that it is possible to use a variable inside the name of another variable (like in `{{stat}minpercent}`). Also because some StatDefs do not have a `<parts>` node already, we used [XmlExtensions.PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd) instead.
