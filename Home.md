@@ -7,7 +7,7 @@ Join the discord! https://discord.gg/mrrEhHnSQy
 Steam link: https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
 # Overview
-XML Extensions includes many new patch operations for you to use in your mod. For a quick summary of what is available, read [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations).
+XML Extensions includes many new patch operations for you to use in your mod. One of the main use-cases is to write auto-patchers for your mod for easy compatibility. For a quick summary of what is available, read [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations).
 
 Tools to help you debug and analyze your XML code are also included; look at [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools) for more details. One of the main features is the addition of stack traces for XML patch operation errors.
 
