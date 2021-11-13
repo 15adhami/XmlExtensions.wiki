@@ -4,7 +4,7 @@
 
 
 ## Tutorials
-[Creating A Full Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-An-Entire-Mod:-Mood-Matters)
+[Creating A Full Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-A-Full-Mod:-Mood-Matters)
 
 Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
