@@ -47,7 +47,7 @@ Written by [Oken](https://steamcommunity.com/id/okendaturret/myworkshopfiles/?ap
     </apply>
 </Operation>
 ```
-Here is a basic example of logging the defName of every AbilityDef:
+Here is an example of logging the defName of every AbilityDef:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>Defs/AbilityDef/defName</xpath>
