@@ -109,6 +109,8 @@ Next, we will write a new PatchDef called "MoodMattersExample_InjectActions" whi
     </apply>
 </XmlExtensions.PatchDef>
 ```
+Explanation of the objPath `StatDef/[defName="{defName}"]/parts/[@Class="StatPart_Mood"]`: The objPath starts with "StatDef", which will return a list of every StatDef. So we now need to filter from this list using brackets "[]"; we pick the StatDef that matches the given defName. Now that we have the StatDef, we select the objects contained in the "parts" field. This object is a list of StatParts, so again we must filter using brackets "[]", this time we will pick the StatPart with the given class type.
+
 Finally, edit the overall "MoodMattersExample_FullPatch" PatchDef to also call this new one:
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_FullPatch" Abstract="True">
