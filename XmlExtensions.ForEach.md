@@ -50,7 +50,7 @@ Written by [Oken](https://steamcommunity.com/id/okendaturret/myworkshopfiles/?ap
 Here is a basic example of logging the defName of every AbilityDef:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
-    <xpath>/Defs/AbilityDef/defName</xpath>
+    <xpath>Defs/AbilityDef/defName</xpath>
     <storeIn>DEF</storeIn>
     <apply> 
 	<Operation Class="XmlExtensions.Log">
