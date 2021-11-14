@@ -51,6 +51,19 @@ Here is an example of logging the defName of every AbilityDef:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>Defs/AbilityDef/defName</xpath>
+    <storeIn>defPath</storeIn>
+    <apply> 
+	<Operation Class="XmlExtensions.Log">
+	    <xpath>{defPath}/defName</xpath>
+	</Operation>
+    </apply>
+</Operation>
+```
+An alternative way of doing the same thing:
+```xml
+<Operation Class="XmlExtensions.ForEach">
+    <xpath>Defs/AbilityDef/defName</xpath>
+    <prefixLength>3</prefixLength>
     <storeIn>defNamePath</storeIn>
     <apply> 
 	<Operation Class="XmlExtensions.Log">
