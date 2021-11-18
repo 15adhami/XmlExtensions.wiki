@@ -6,10 +6,12 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>Defs/ResearchProjectDef[techLevel="Neolithic"]</xpath>
+    <!--Store the xpath into {path}-->
     <storeIn>path</storeIn>
     <apply>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>{path}/defName</value>
+            <!--Store the defName into {defName}-->
             <storeIn>defName</storeIn>
             <apply>
                 <Operation Class="PatchOperationAdd">
