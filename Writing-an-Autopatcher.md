@@ -16,7 +16,7 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
                     <xpath>Defs/ScenarioDef[defName="ExampleScenario"]/scenario/parts</xpath>
                     <value>
                         <li Class="ScenPart_StartingResearch">
-                            <def>ScenPart_StartingResearch</def>
+                            <def>StartingResearch</def>
                             <project>{defName}</project>
                         </li>
                     </value>
