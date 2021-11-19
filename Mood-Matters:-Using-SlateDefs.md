@@ -32,7 +32,7 @@ This SlateDef only stores information about which column should be injected to n
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-You can see that all we did was replace the Setting.Group with a Setting.SplitColumn. Now we need to edit the inject settings PatchDef inject to the correct column. We will use [XmlExtensions.CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable) to load the value of the `<column>` node from the SlateDef into a variable. We will then use [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) to do a different patch depending on the value. Replace the PatchDef with this one:
+You can see that all we did was replace the Setting.Group with a Setting.SplitColumn. Now we need to edit the inject settings PatchDef to inject to the correct column. We will use [XmlExtensions.CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable) to load the value of the `<column>` node from the SlateDef into a variable. We will then use [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) to do a different patch depending on the value. Replace the PatchDef with this one:
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_InjectSettings" Abstract="True">
     <parameters>
