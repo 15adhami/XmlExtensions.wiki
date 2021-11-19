@@ -159,6 +159,6 @@ Finally, edit the overall "MoodMattersExample_FullPatch" PatchDef to also call t
     </apply>
 </XmlExtensions.PatchDef>
 ```
-And this is the full mod Mood Matters! This tutorial covered many of the main features of XML Extensions, however there are still more that this mod doesn't use. For example, it is possible to write auto-patchers by using `XmlExtensions.ForEach` and other related operations. You can also speedup patches by creating custom XML documents. Read through the reference to see everything that this framework offers.
+And this is the full mod Mood Matters! This tutorial covered many of the main features of XML Extensions, however there are still more that this mod doesn't use. For example, it is possible to write auto-patchers by using `XmlExtensions.ForEach` and other related operations. You can also speedup patches by creating custom XML documents. If you want to add settings to your menu that XML Extensions doesn't support natively, you may embed your own C# code and write custom Settings. Read through the reference to see everything that this framework offers.
 
 [Previous: Using SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-SlateDefs)
