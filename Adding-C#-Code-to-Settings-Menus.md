@@ -27,7 +27,7 @@ public class ExampleText : SettingContainer
         float h = (float)Math.Ceiling(Verse.Text.CalcHeight(text, width));
         Verse.Text.Font = currFont;
         // Adding some spacing so it looks nicer when the settings are stacked on top of each other
-        return h + SettingsManager.GetDefaultSpacing();
+        return h + GetDefaultSpacing();
     }
 
     public override void DrawSettingContents(Rect rect, string selectedMod)
@@ -58,7 +58,7 @@ public class ExampleCheckbox : KeyedSettingContainer
     public override float CalculateHeight(float width, string selectedMod)
     {
         // The height of a checkbox is 22px
-        return 22 + SettingsManager.GetDefaultSpacing();
+        return 22 + GetDefaultSpacing();
     }
 
     public override void DrawSettingContents(Rect rect, string selectedMod)
