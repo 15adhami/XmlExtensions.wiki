@@ -28,4 +28,4 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
     </apply>
 </Operation>
 ```
-This was a simple example of an autopatcher, but it is possible to create more complex ones. You can also add settings to your SettingsMenuDef dynamically by doing this. If you need to extract many values using `CreateVariable`, you might want to use [XmlExtensions.AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues) to make the code cleaner. 
+This was a simple example of an autopatcher, but it is possible to create more complex ones. You can also add settings to your SettingsMenuDef dynamically by doing this.
