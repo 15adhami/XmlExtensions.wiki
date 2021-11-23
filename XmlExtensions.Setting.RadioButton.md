@@ -16,7 +16,7 @@ The default height of each button, not including any extra spacing, is 28px.
 # Parameters
 * `string key`: This is the key of the setting that will be associated with the radio buttons.
 
-* `string defaultValue = null`: The default value of this setting. You only need to define this tag for one of the radio buttons.
+* `string defaultValue = null`: The default value of this setting. You only need to define this tag for one of the radio buttons associated with the key.
 
 * `string label`: The label that will be printed to the settings menu.
 
