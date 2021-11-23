@@ -146,6 +146,7 @@ C#:<br>
 [Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
 [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
 [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
+[Setting.RadioButton](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButton)<br>
 [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons)<br>
 [Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range)<br>
 [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings)<br>
