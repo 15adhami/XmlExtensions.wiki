@@ -19,7 +19,7 @@
 # Example
 Here's a basic example of catching an xpath error:
 ```xml
-<Operation Class="XmlExtensions.TryApply">
+<Operation Class="XmlExtensions.TryCatch">
     <tryApply>
         <Operation Class="PatchOperationTest">
             <xpath>This/Path/Is/Incorrect</xpath>
