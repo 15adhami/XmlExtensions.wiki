@@ -13,6 +13,7 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
             <value>{path}/defName</value>
             <!--Store the defName into {defName}-->
             <storeIn>defName</storeIn>
+            <fromXml>true</fromXml>
             <apply>
                 <Operation Class="PatchOperationAdd">
                     <xpath>Defs/ScenarioDef[defName="ExampleScenario"]/scenario/parts</xpath>
