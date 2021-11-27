@@ -1,5 +1,6 @@
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
+    <rows>default = 1</rows>
     <tabs>
         <li>
             <label>Tab label here</label>
@@ -16,9 +17,11 @@
 # Description
 `XmlExtensions.Setting.TabView` is a setting that is meant to only be used in SettingsMenuDefs. It creates a bar of tabs, and displays settings under each of them depending on which tab is currently selected. Each tab has a label and a list of settings that will be associated with it.
 
-The total extra height added by the tabs is 36px.
+The total height is 31 times the number of rows.
 
 # Parameters
+* `int rows = 1`: The number of rows of tabs.
+
 * `List<Tab> tabs`: The list of tabs that will be displayed.
 
 # Example
