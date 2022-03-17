@@ -4,12 +4,8 @@
     <value></value>
     <operation></operation>
     <fromXml>default = false</fromXml>
-    <rangeMin>
-        default = null
-    <rangeMin>
-    <rangeMax>
-        default = null
-    <rangeMax>
+    <rangeMin>default = null<rangeMin>
+    <rangeMax>default = null<rangeMax>
 </Operation>
 ```
 # Description
