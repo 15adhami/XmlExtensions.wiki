@@ -8,7 +8,6 @@
     </value>
 </Operation>
 ```
-Warning: Due to the nature of this operation, it will be harder to test if there is an error.
 
 # Description
 `XmlExtensions.PatchOperationSafeReplace` is a patch operation that recursively checks all of the subnodes in `value`. If a child in `value` matches a child in the xpath, then the node will be replaced if it is a leaf node. If the node contains another child, then it will be recursively applied on it instead. If there is no match, nothing happens. See examples to see how this operation works.
