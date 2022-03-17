@@ -52,19 +52,5 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
     </value>
 </Operation>
 ```
-Alternatively, we can set `checkAttributes` to `true` and leave `safetyDepth` at -1. This will only add the `<comps>` node if it doesn't already exist, and will only add this specific comp class if it doesn't already exist.
-```xml
-<Operation Class="XmlExtensions.PatchOperationSafeAdd">
-    <xpath>Defs/ThingDef[defName="someDef"]</xpath>
-    <checkAttributes>true</checkAttributes>
-    <value>
-        <comps>
-            <li Class="someCompClass">
-                <!--Comp definition here-->
-            </li>
-        </comps>
-    </value>
-</Operation>
-```
 
 
