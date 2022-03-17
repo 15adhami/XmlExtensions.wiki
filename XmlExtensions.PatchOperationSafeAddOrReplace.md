@@ -9,7 +9,6 @@
     </value>
 </Operation>
 ```
-Warning: Due to the nature of this operation, it will be harder to test if there is an error.
 
 # Description
 `XmlExtensions.PatchOperationSafeAddOrReplace` is a patch operation that does the same thing as `PatchOperationAddOrReplace`, but also has the same safety checks from `PatchOperationSafeAdd`. It will keep applying the safety check until the depth limit is reached, and then will apply PatchOperationAddOrReplace on the resulting nodes.
