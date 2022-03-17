@@ -2,6 +2,7 @@
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath></xpath>
     <safetyDepth>default = -1</safetyDepth>
+    <compare>default = Name</compare>
     <checkAttributes>default = false</checkAttributes>
     <value>
         <!--XmlNodes here-->
@@ -17,6 +18,10 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
+
+* `compare = Name`: Defines how the patch operation determines when two nodes are equal. Can be set to `Name`, `InnerText`, or `Both`. If set to `Name`, then only the name of the nodes are compared. If set to `InnerText`, then only the inner text contained in the nodes must be equal (can be useful when used on a list, since every node has the name `li`). When set to `Both`, then both the name and the inner text of the nodes must be the same.
+
+* `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
 * `XmlContainer value`: The nodes that will be added to the nodes satisfying `xpath`. If there is more than one node given in here, then it will apply the patch operation separately to each one.
 
@@ -48,6 +53,19 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
     </value>
 </Operation>
 ```
-
+Alternatively, we can set `checkAttributes` to `true` and leave `safetyDepth` at -1. This will only add the `<comps>` node if it doesn't already exist, and will only add this specific comp class if it doesn't already exist.
+```xml
+<Operation Class="XmlExtensions.PatchOperationSafeAdd">
+    <xpath>Defs/ThingDef[defName="someDef"]</xpath>
+    <checkAttributes>true</checkAttributes>
+    <value>
+        <comps>
+            <li Class="someCompClass">
+                <!--Comp definition here-->
+            </li>
+        </comps>
+    </value>
+</Operation>
+```
 
 
