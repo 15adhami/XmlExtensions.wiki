@@ -24,9 +24,9 @@ This patch operation computes a binary operation between the value in the xpath 
 
 * `bool fromXml = false`: If `true`, then the string stored in `value` will be interpreted as the xpath to a node instead.
 
-* `rangeMin = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then minimum value being operated on will use these values instead. See examples.
+* `rangeMin = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then minimum value will use these values instead. See examples.
 
-* `rangeMax = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then maximum value being operated on will use these values instead. See examples.
+* `rangeMax = null`: Identical to above, but applies to the maximum value of the range.
 
 ### Possible operations:
 * `negate`: the node the xpath points to becomes true if it was false, and false it was true.
