@@ -2,6 +2,7 @@
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
     <xpath></xpath>
     <safetyDepth>default = -1</safetyDepth>
+    <compare>default = Name</compare>
     <checkAttributes>default = false</checkAttributes>
     <value>
         <!--XmlNodes here-->
@@ -11,10 +12,14 @@
 Warning: Due to the nature of this operation, it will be harder to test if there is an error.
 
 # Description
-`XmlExtensions.PatchOperationSafeAddOrReplace` is a patch operation that does the same thing as `PatchOperationAddOrReplace`, but if any of the nodes in `value` already exist in the node that the xpath is pointing to, then that node is skipped. It will keep applying the safety check until the depth limit is reached, and then will apply PatchOperationAddOrReplace on the resulting nodes.
+`XmlExtensions.PatchOperationSafeAddOrReplace` is a patch operation that does the same thing as `PatchOperationAddOrReplace`, but also has the same safety checks from `PatchOperationSafeAdd`. It will keep applying the safety check until the depth limit is reached, and then will apply PatchOperationAddOrReplace on the resulting nodes.
  
 # Parameters
 * `string xpath`: The xpath of the nodes you want to add or replace the nodes in `value` to.
+
+* `compare = Name`: Defines how the patch operation determines when two nodes are equal. Can be set to `Name`, `InnerText`, or `Both`. If set to `Name`, then only the name of the nodes are compared. If set to `InnerText`, then only the inner text contained in the nodes must be equal (can be useful when used on a list, since every node has the name `li`). When set to `Both`, then both the name and the inner text of the nodes must be the same.
+
+* `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
 * `XmlContainer value`: The nodes that will be added to the nodes satisfying `xpath`. If there is more than one node in here, then it will apply the patch operation separately to each one.
 
