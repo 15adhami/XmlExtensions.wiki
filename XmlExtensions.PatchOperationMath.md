@@ -4,6 +4,12 @@
     <value></value>
     <operation></operation>
     <fromXml>default = false</fromXml>
+    <rangeMin>
+        default = null
+    <rangeMin>
+    <rangeMax>
+        default = null
+    <rangeMax>
 </Operation>
 ```
 # Description
@@ -17,6 +23,10 @@ This patch operation computes a binary operation between the value in the xpath 
 * `string operation`: Determines the mathematical operation that will be applied. If doing a unary operation, `value` will be ignored. Operations listed below.
 
 * `bool fromXml = false`: If `true`, then the string stored in `value` will be interpreted as the xpath to a node instead.
+
+* `rangeMin = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then minimum value being operated on will use these values instead. See examples.
+
+* `rangeMax = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then maximum value being operated on will use these values instead. See examples.
 
 ### Possible operations:
 * `negate`: the node the xpath points to becomes true if it was false, and false it was true.
@@ -56,11 +66,23 @@ This patch operation computes a binary operation between the value in the xpath 
 * `concat2`: `{xpath} = value | {xpath}`
 
 # Example
-Here is an example of halving the hunger rate of every herbivorous animal in the game:
+1. Here is an example of halving the hunger rate of every herbivorous animal in the game:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationMath">
     <xpath>Defs/ThingDef/race[foodType="VegetarianRoughAnimal"]/baseHungerRate</xpath>
     <value>2</value>
     <operation>/</operation>
+</Operation>
+```
+
+2. An example of operating on a range. Assume that we want to add 2 to the lower value, but add 4 to the upper value. Then we could use following patch:
+```xml
+<Operation Class="XmlExtensions.PatchOperationMath">
+    <xpath>Defs/SomeDef/SomeRange</xpath>
+    <value>2</value> <!--Default to adding 2-->
+    <operation>+</operation>
+    <rangeMax>
+        <value>4</value> <!--For the upper value add 4 instead-->
+    </rangeMax>
 </Operation>
 ```
