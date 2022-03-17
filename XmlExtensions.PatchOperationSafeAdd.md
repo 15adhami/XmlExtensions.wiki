@@ -9,7 +9,6 @@
     </value>
 </Operation>
 ```
-Warning: Due to the nature of this operation, it will be harder to test if there is an error.
 
 # Description
 `XmlExtensions.PatchOperationSafeAdd` is a patch operation that does the same thing as `PatchOperationAdd`, but if any of the nodes in `value` already exist in the node that the xpath is pointing to, then that node is skipped being added. Much more compatible compared to `PatchOperationAdd`.
@@ -19,13 +18,13 @@ This operation is useful if, for example, you want to add a comp to a ThingDef t
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
 
-* `compare = Name`: Defines how the patch operation determines when two nodes are equal. Can be set to `Name`, `InnerText`, or `Both`. If set to `Name`, then only the name of the nodes are compared. If set to `InnerText`, then only the inner text contained in the nodes must be equal (can be useful when used on a list, since every node has the name `li`). When set to `Both`, then both the name and the inner text of the nodes must be the same.
+* `compare = Name`: Defines how the patch operation determines when two nodes are equal. Can be set to `Name`, `InnerText`, or `Both`. Nodes with children only have their names compared. If set to `Name`, then only the name of the nodes are compared. If set to `InnerText`, then only the inner text contained in the nodes must be equal (can be useful when used on a list, since every node has the name `li`). When set to `Both`, then both the name and the inner text of the nodes must be the same.
 
 * `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
 * `XmlContainer value`: The nodes that will be added to the nodes satisfying `xpath`. If there is more than one node given in here, then it will apply the patch operation separately to each one.
 
-* `int safetyDepth = -1`: How deep the safety checks go. If this is negative, then it will apply the safety check to all sub-children of the nodes given in `value`.
+* `int safetyDepth = -1`: The recursive depth of the safety checks. If this is negative, then it will apply the safety check to all sub-children.
 
 # Example
 
