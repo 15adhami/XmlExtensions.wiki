@@ -11,7 +11,7 @@
 ```
 
 # Description
-`XmlExtensions.PatchOperationSafeAddOrReplace` is a patch operation that does the same thing as `PatchOperationAddOrReplace`, but also has the same safety checks from `PatchOperationSafeAdd`. It will keep applying the safety check until the depth limit is reached, and then will apply PatchOperationAddOrReplace on the resulting nodes.
+`XmlExtensions.PatchOperationSafeAddOrReplace` is a patch operation that does the same thing as `PatchOperationAddOrReplace`, but also has the same safety checks from `PatchOperationSafeAdd`. It can be used as a way to "merge" the nodes from `value` into the nodes pointed to by the xpath (see example).
  
 # Parameters
 * `string xpath`: The xpath of the nodes you want to add or replace the nodes in `value` to.
@@ -25,15 +25,19 @@
 * `XmlContainer value`: The nodes that will be added to the nodes satisfying `xpath`. If there is more than one node in here, then it will apply the patch operation separately to each one.
 
 # Example
-The following patch operation adds the `<ingestible>` tag to beer if it doesn't already exist. Since safetyDepth is 1, the safety checks stop there, and PatchOperationAddOrReplace is applied on the `<joy>` node; if it exists it will be replaced with 0.2, if not, it will be added with 0.2.
+When `safetyDepth` is -1, this operation can be used to recursively "merge" nodes from `value` into nodes from the xpath. An example of this is editing the `<statBases>` of a ThingDef. The following patch will add the `<statBases>` node if it doesn't already exist, and will then perform `PatchOperationAddOrReplace` on all of the children of the provided `<statBases>`:
+
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
-    <xpath>Defs/ThingDef[defName="Beer"]</xpath>
-    <safetyDepth>1</safetyDepth>
+    <xpath>/Defs/ThingDef[defName="VWE_SawedOffShotgun"]/statBases</xpath>
     <value>
-        <ingestible>
-            <joy>0.20</joy>
-        </ingestible>
+        <statBases>
+            <AccuracyTouch>0.56</AccuracyTouch>
+            <AccuracyShort>0.54</AccuracyShort>
+            <AccuracyMedium>0.30</AccuracyMedium>
+            <AccuracyLong>0.08</AccuracyLong>
+            <RangedWeapon_Cooldown>3.50</RangedWeapon_Cooldown>
+        </statBases>
     </value>
 </Operation>
 ```
