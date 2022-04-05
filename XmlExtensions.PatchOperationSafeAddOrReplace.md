@@ -29,7 +29,7 @@ When `safetyDepth` is -1, this operation can be used to recursively "merge" node
 
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSafeAddOrReplace">
-    <xpath>/Defs/ThingDef[defName="SomeDef"]/statBases</xpath>
+    <xpath>/Defs/ThingDef[defName="SomeDef"]</xpath>
     <value>
         <statBases>
             <AccuracyTouch>0.56</AccuracyTouch>
