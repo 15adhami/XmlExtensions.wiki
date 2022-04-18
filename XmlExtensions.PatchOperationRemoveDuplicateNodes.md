@@ -34,7 +34,7 @@ This operation can be useful if a Def has multiple `<comps>` nodes defined; this
 2. If we have a list of integers, but there may be duplicate entries of the number "5", we can remove them like so:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationRemoveDuplicateNodes">
-    <xpath>Defs/ThingDef[defName="exampleDef"]/someList/li[text()=5]</xpath>
+    <xpath>Defs/ThingDef[defName="exampleDef"]/someList/li[text()="5"]</xpath>
     <compare>InnerText</compare>
 </Operation>
 ```
