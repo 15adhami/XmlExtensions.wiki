@@ -43,6 +43,7 @@ C#:<br>
 [PatchOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationInsert)<br>
 [PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
 [PatchOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationRemove)<br>
+[PatchOperationRemoveDuplicateNodes](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationRemoveDuplicateNodes)<br>
 [PatchOperationReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationReplace)<br>
 [PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd)<br>
 [PatchOperationSafeAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAddOrReplace)<br>
