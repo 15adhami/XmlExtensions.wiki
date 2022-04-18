@@ -19,7 +19,7 @@ This operation can be useful if a Def has multiple `<comps>` nodes defined; this
 
 * `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
-* `operation = Remove`: Determines what the patch operation will do to the duplicates that it finds. If set to `Remove`, it will simply delete all duplicates. If set to `Add`, it will add all children of the duplicate node to the node pointed to by the xpath, then delete the node.
+* `operation = Remove`: Determines what the patch operation will do to the duplicates that it finds. If set to `Remove`, it will simply delete all duplicates and keep the first occurrence found. If set to `Merge`, it will merge all children from the duplicate nodes, then delete the duplicate nodes.
 
 # Example
 
