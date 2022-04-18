@@ -23,7 +23,7 @@ This operation can be useful if a Def may have multiple `<comps>` nodes defined,
 
 # Example
 
-1. In this example, the given Def has multiple `<comps>` nodes, all with their own comps defined within them. We want to delete the extra `<comps>` nodes while still keeping all of the actual comps, this can be with the following patch:
+1. In this example, the given Def has multiple `<comps>` nodes, all with their own comps defined within them. We want to delete the extra `<comps>` nodes while still keeping all of the actual comps; this can be with the following patch:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationRemoveDuplicateNodes">
     <xpath>Defs/ThingDef[defName="exampleDef"]/comps</xpath>
