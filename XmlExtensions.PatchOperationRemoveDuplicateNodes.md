@@ -10,7 +10,7 @@
 # Description
 `XmlExtensions.PatchOperationRemoveDuplicateNodes` is a patch operation that removes any copies of the node pointed to by the xpath. It deletes all duplicate siblings of a given node.
 
-This operation can be useful if a Def may have multiple `<comps>` nodes defined, this operation can delete the extra nodes and combine the children into one node (see example).
+This operation can be useful if a Def has multiple `<comps>` nodes defined; this operation can delete the extra nodes and combine the children into one node (see example).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to delete duplicates of.
