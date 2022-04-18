@@ -25,7 +25,7 @@ The variable defined by `storeIn` is iterated starting from the lower bound and 
 
 * `int to`: The ending value of the iterator variable. The variable does not end up equaling this value, but stops one value earlier instead.
 
-* `int increment = 1`: This value gets added to the iterator at the end of every iteration. If this value is negative, then the iterator starts from `from - 1` and goes down to `to`. 
+* `int increment = 1`: This value gets added to the iterator at the end of every iteration.
 # Example:
 Here is a generic example of how to use this operation:
 ```xml
