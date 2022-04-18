@@ -27,7 +27,7 @@ This operation can be useful if a Def has multiple `<comps>` nodes defined; this
 ```xml
 <Operation Class="XmlExtensions.PatchOperationRemoveDuplicateNodes">
     <xpath>Defs/ThingDef[defName="exampleDef"]/comps</xpath>
-    <operation>Add</operation>
+    <operation>Merge</operation>
 </Operation>
 ```
 
