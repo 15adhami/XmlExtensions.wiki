@@ -11,7 +11,7 @@
 `XmlExtensions.GetName` is a patch operation that finds the name of the node pointed to by an xpath, and stores it into a variable. Useful for the "dictionary" node types (see example).
 
 # Parameters
-* `string xpath`: The xpath of the node you want to get the attribute of. Must point to a single node.
+* `string xpath`: The xpath of the node you want to get the name of. Must point to a single node.
 
 * `string storeIn`: This is name of the variable that the attribute will be stored in.
 
