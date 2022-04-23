@@ -19,7 +19,7 @@ The patch operation helps XML mods circumvent the problem that patches can't be 
 
 * `string xpathLocal`: The local xpath of the node you want to search for within the Def. Must point to a single node.
 
-* `string storeIn`: This is name of the variable that the attribute will be stored in.
+* `string storeIn`: This is name of the variable that the found value will be stored in.
 
 * `string defaultValue = null`: If provided, then this value will be used for the variable if no matching node is found in the Def or any of its ancestors.
 
