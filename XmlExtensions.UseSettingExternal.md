@@ -23,7 +23,7 @@ This is intended for modders who want to use mod settings in their patches, but 
 Here is an example of logging the value of a setting:
 ```xml
 <Operation Class="XmlExtensions.UseSettingExternal">
-    <ModSettingsClass>yourNamespace.yourSettingsClass</ModSettingsClass>
+    <ModClass>yourNamespace.yourModClass</ModClass>
     <field>someField</field>
     <apply>
         <Operation Class="XmlExtensions.Log">
