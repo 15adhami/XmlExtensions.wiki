@@ -124,6 +124,7 @@ C#:<br>
 
 [OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch)<br>
 [OptionalPatchExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatchExternal)<br>
+[SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetSetting)<br>
 [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting)<br>
 [UseSettingExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingExternal)<br>
