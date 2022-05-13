@@ -14,14 +14,14 @@ Note: The XML document that RimWorld uses to load Defs is only used during the i
 * `XmlContainer apply`: The patches in this container will be applied.
 
 # Example
-In this example, we will run patch operations as soon as your menu is opened by the user. Add this to your SettingsMenuDef:
+In this example, we will print some text to the Log as soon as your menu is opened by the user. Add this to your SettingsMenuDef:
 ```xml
 <preOpenActions>
     <li Class="XmlExtensions.Action.ApplyOperations">
         <apply>
-            <Operation Class="SomePatchOperation">
+            <Operation Class="XmlExtensions.Log">
+                <text>Text here</text>
             </Operation>
-            <!--Patch operations here-->
         </apply>
     </li>
 </preOpenActions>
