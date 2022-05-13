@@ -167,7 +167,8 @@ C#:<br>
 <details close>
 <summary>Action</summary>
 
-[Action.ApplyOperations](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ApplyOperations)
+[Action.ApplyOperations](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ApplyOperations)<br>
+[Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting)
 </details>
 <details close>
 <summary>C# Reference</summary>
