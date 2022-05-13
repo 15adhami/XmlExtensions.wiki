@@ -47,7 +47,7 @@
 
 `concat`: `var = value | value2 where | represents concatenation`
 
-#Example
+# Example
 Updating the value of the setting `keyA` to be the sum of two other keys on every frame that the settings menu is open:
 ```xml
 <XmlExtensions.SettingsMenuDef>
