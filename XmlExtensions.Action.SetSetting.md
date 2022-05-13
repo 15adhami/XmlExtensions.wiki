@@ -24,7 +24,7 @@
 
 * `string operation = null`: The operation you want to apply between `value` and `value2`, leave blank if you do not want to apply a mathematical operation.
 
-## Possible operations:
+### Possible operations:
 `+`: `var = value + value2`
 
 `-`: `var = value - value2`
