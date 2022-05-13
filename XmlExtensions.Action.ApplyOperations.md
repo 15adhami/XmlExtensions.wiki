@@ -17,6 +17,8 @@ In this example, we will run patch operations as soon as your menu is opened by 
 <preOpenActions>
     <li Class="XmlExtensions.Action.ApplyOperations">
         <apply>
+            <Operation Class"SomePatchaOperation">
+            </Operation>
             <!--Patch operations here-->
         </apply>
     </Operation>
