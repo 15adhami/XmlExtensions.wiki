@@ -46,3 +46,26 @@
 `average`: `var = (value + value2) / 2`
 
 `concat`: `var = value | value2 where | represents concatenation`
+
+#Example
+Updating the value of the setting `keyA` to be the sum of two other keys on every frame that the settings menu is open:
+```xml
+<XmlExtensions.SettingsMenuDef>
+    <defName>ExampleMenu</defName>
+    <modId>exampleMod</modId>
+    <label>Example Mod</label>
+    <settings>
+        <!-- Settings here -->
+    </settings>
+    <onFrameActions>
+        <li Class="XmlExetnsions.Action.SetSetting">
+            <key>keyA</key>
+            <value>keyB</value>
+            <value2>keyC</value2>
+            <isKey>true</isKey>
+            <isKey2>true</isKey2>
+            <operation>+</operation>
+        </li>
+    </onFrameActions>
+</XmlExtensions.SettingsMenuDef>
+```
