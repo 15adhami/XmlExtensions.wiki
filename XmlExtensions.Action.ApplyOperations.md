@@ -21,6 +21,6 @@ In this example, we will run patch operations as soon as your menu is opened by 
             </Operation>
             <!--Patch operations here-->
         </apply>
-    </Operation>
+    </li>
 </preOpenActions>
 ```
