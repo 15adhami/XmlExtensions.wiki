@@ -58,7 +58,7 @@ Updating the value of the setting `keyA` to be the sum of two other keys on ever
         <!-- Settings here -->
     </settings>
     <onFrameActions>
-        <li Class="XmlExetnsions.Action.SetSetting">
+        <li Class="XmlExtensions.Action.SetSetting">
             <key>keyA</key>
             <value>keyB</value>
             <value2>keyC</value2>
