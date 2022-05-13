@@ -1,8 +1,8 @@
 ```xml
 <Operation Class="XmlExtensions.Action.SetSetting">
     <key></key>
-    <value>
-    <value2></value2>
+    <value></value>
+    <value2>default = null</value2>
     <isKey>default = false</isKey>
     <isKey2>default = false</isKey2>
     <operation>default = null</operation>
