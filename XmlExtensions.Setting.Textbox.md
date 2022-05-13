@@ -2,8 +2,8 @@
 <li Class="XmlExtensions.Setting.Textbox">
     <key></key>
     <label></label>
-    <defaultValue>default = null</defaultValue>
     <anchor>default = Left</anchor>
+    <defaultValue>default = null</defaultValue>
 </li>
 ```
 # Description
