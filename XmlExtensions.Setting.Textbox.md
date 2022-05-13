@@ -3,6 +3,7 @@
     <key></key>
     <label></label>
     <defaultValue>default = null</defaultValue>
+    <anchor>default = Left</anchor>
 </li>
 ```
 # Description
@@ -14,6 +15,8 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `string key`: This is the key of the string you want to assign to this textbox.
 
 * `string label`: This string is printed next to the textbox.
+
+* `string anchor = Left`: The alignment of the label. Can be Left, Middle, or Right.
 
 * `string defaultValue = null`: the default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
