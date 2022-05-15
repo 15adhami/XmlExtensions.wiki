@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Checkbox` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a checkbox in the mod settings window, to edit the boolean associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
+`XmlExtensions.Setting.Checkbox` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a checkbox in the mod settings window that assigns a boolean to the value associated with the given key.
 
 The default height of this setting, not including any extra spacing, is 22px.
 
