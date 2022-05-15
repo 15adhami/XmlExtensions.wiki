@@ -7,7 +7,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.DrawImage` is a setting that is meant to only be used in SettingsMenuDefs. It simply draws the image that the texPath is pointing to. You may optionally scale it, give it a fixed size in pixels, or position it. The image will automatically be adjusted to fit in the settings window if it too large.
+`XmlExtensions.Setting.DrawImage` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It simply draws the image that the texPath is pointing to. You may optionally scale it, give it a fixed size in pixels, or position it. The image will automatically be adjusted to fit in the settings window if it too large.
 
 # Parameters
 * `string texPath`: The path to the image file.
