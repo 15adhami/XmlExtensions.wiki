@@ -9,12 +9,12 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.RadioButton` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It is similar to `Setting.RadioButtons`, but only creates one button. It allows for more flexibility in how you use radio buttons, since you can place other settings in between these radio buttons.
+`XmlExtensions.Setting.RadioButton` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It is similar to `Setting.RadioButtons`, but only creates one button. It allows for more flexibility in how you use radio buttons, since you can place other settings in-between these radio buttons.
 
 The default height of each button, not including any extra spacing, is 28px.
 
 # Parameters
-* `string key`: This is the key of the setting that will be associated with the radio buttons.
+* `string key`: This is the key of the setting that will be associated with the radio button.
 
 * `string defaultValue = null`: The default value of this setting. You only need to define this tag for one of the radio buttons associated with the key.
 
