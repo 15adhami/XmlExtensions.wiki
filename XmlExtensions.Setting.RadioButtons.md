@@ -26,7 +26,7 @@ The default height of each button, not including any extra spacing, is 28px.
 
 * `string defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
 
-* `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in the [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef).
+* `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in the SettingsMenuDef.
 
 * `List<RadioButton> buttons`: The list of radio buttons.
 
