@@ -22,7 +22,3 @@ This is a special case of `XmlExtensions.Setting.SwitchSettings`.
 * `List<SettingContainer> caseTrue`: The list of settings that will be displayed if the setting associated with `key` is true.
 
 * `List<SettingContainer> caseFalse`: The list of settings that will be displayed if the setting associated with `key` is false.
-
-# Example
-
-Read "How to Create Mod Settings"
