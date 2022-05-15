@@ -8,7 +8,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.ApplyPatch` is a patch operation that allows you to call any PatchDef, using the arguments listed.
+`XmlExtensions.ApplyPatch` is a patch operation that allows you to call any [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef), using the arguments listed.
  
 # Parameters
 * `string patchName`: The `Name` attribute of the PatchDef you want to call.
