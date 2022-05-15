@@ -26,7 +26,7 @@ The default height of this setting, not including any extra spacing, is 30px.
 
 * `string menu = null`: The defName of the menu you want to display within the window. Either supply a defName here, or directly provide a list of settings within `<settings>`.
 
-* `bool doCloseX = true`: Whether or not an small "x" button should appear in the top right corner. (You can still close the window by pressing escape or enter on your keyboard).
+* `bool doCloseX = true`: Whether or not a small "x" button should appear in the top right corner. (You can still close the window by pressing escape or enter on your keyboard).
 
 * `bool doCloseButton = false`: Whether or not a button with the text "Close" should appear at the bottom of the window.
 
