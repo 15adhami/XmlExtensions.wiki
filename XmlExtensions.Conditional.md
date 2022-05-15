@@ -14,7 +14,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.Conditional` is an operation that is identical to `PatchOperationConditional`, but has improved error reporting and uses XML Extension's syntax of `<caseTrue>` instead of `<match>`.
+`XmlExtensions.Conditional` is an operation that is identical to `PatchOperationConditional`, but has improved error reporting and uses XML Extension's syntax of `<caseTrue>/<caseFalse>` instead of `<match>/<nomatch>`.
 
 # Parameters
 * `string xpath`: The xpath whose existence you want to check.
