@@ -61,4 +61,4 @@ Assume our menu has a `Setting.RadioButtons` that assigns the values `option1`, 
     </apply>   
 </Operation>
 ```
-Read [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)
+Read [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values) for another example.
