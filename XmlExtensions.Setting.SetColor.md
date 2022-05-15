@@ -10,5 +10,13 @@
 * `Color color = (255,255,255)`: The color that the settings will be. 
 
 # Example
-
-See [here](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#another-example).
+1. In this example, we will set the color of settings to red, then set the color bat to white for the rest of the settings:
+```xml
+<li Class="XmlExtensions.Setting.SetColor">
+    <color>(255,0,0)</color>
+</li>
+<!-- Settings here -->
+<li Class="XmlExtensions.Setting.SetColor"/>
+<!--More settings here-->
+```
+2. See [here](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings#another-example) for an example with a picture.
