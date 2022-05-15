@@ -5,7 +5,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.GapLine` is a setting that is meant to only be used in SettingsMenuDefs. It simply creates a gap, and places a horizontal line through the middle of it.
+`XmlExtensions.Setting.GapLine` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It simply creates a gap, and places a horizontal line through the middle of it.
 
 The default spacing from your SettingsMenuDef won't be applied after this setting.
 
