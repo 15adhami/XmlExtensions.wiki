@@ -56,7 +56,7 @@ It is important that you take advantage of custom XML documents properly. If use
 # General Tips
 Here are some general tips to improve speed:
 * In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
-* If you are dynamically adding many settings, you might want to temporarily move your entire menu into a separate document.
+* If you are editing your menu with patch operations oftenly, you might want to temporarily move your entire menu into a separate document.
 * All the operations that consider inheritance, such as `ForEachInherited` and `FindNodeInherited`, are slower than their standard counterparts.
 
 # More Examples
