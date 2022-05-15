@@ -17,7 +17,7 @@ The default height of this setting, not including any extra spacing, is 24px.
 
 * `int defaultValue = null`: The default value of this setting.
 
-* `int multiplier = 1`: Multiplies the button values. The default values allow the user to increment or decrement the value by either 1 or 10.
+* `int multiplier = 1`: Multiplies the button values. The default value allows the user to increment or decrement the value by either 1 or 10.
 
 * `int min = null`: If provided, this will be the minimum value for the IntEntry.
 
