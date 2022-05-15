@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.HorizontalScrollView` is a setting that is meant to only be used in SettingsMenuDefs. It will create a horizontal scrollbar, with the given width.
+`XmlExtensions.Setting.HorizontalScrollView` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will create a horizontal scrollbar, with the given width.
 
 # Parameters
 * `int innerWidth = 1000`: The height of the ScrollView in pixels.
