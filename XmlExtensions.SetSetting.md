@@ -10,7 +10,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.SetSetting` is a patch operation that allows you to change the value of a key to a given, or computed, value.
+`XmlExtensions.SetSetting` is a patch operation that allows you to manually change the value of a key to a given, or computed, value.
  
 # Parameters
 * `string modId`: The modId of your mod.
