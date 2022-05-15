@@ -28,7 +28,7 @@ This operation is useful when used alongside `Setting.RadioButton`. You can use 
 * `List<Case> cases`: The list of cases. Each case contains a value that will be compared to, and an `<apply>` node that contains all the operations that will be run if matched.
 
 # Example
-Assume out menu has a `Setting.RadioButtons` that assigns the values `option1`, `option2`, or `option3` to the key `radioKey`. If you want to apply different patches depending on what the user selected in the radio buttons, use this patch:
+Assume our menu has a `Setting.RadioButtons` that assigns the values `option1`, `option2`, or `option3` to the key `radioKey`. If you want to apply different patches depending on what the user selected in the radio buttons, use this patch:
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
     <modId>exampleMod</modId>
