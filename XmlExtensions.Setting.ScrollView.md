@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ScrollView` is a setting that is meant to only be used in SettingsMenuDefs. It will create a scrolling view with the given height, and draw all the given settings within that view. You may place any settings within a ScrollView, including other ScrollViews.
+`XmlExtensions.Setting.ScrollView` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will create a scrolling view with the given height, and draw all the given settings within that view. You may place any settings within a ScrollView, including other ScrollViews.
 
 # Parameters
 * `int height = 72`: The height of the ScrollView in pixels.
