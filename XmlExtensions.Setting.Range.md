@@ -9,7 +9,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Range` is a setting that is meant to only be used in SettingsMenuDefs. It creates a float range selector in the mod settings window, to edit the value associated with `key`.
+`XmlExtensions.Setting.Range` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a float range selector in the mod settings window, to edit the value associated with `key`.
 
 The default height of this setting, not including any extra spacing, is 28px.
 
