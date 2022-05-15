@@ -10,7 +10,7 @@
 * `Color color = (255,255,255)`: The color that the settings will be. 
 
 # Example
-1. In this example, we will set the color of settings to red, then set the color bat to white for the rest of the settings:
+1. In this example, we will set the color of settings to red, then set the color back to white for the rest of the settings:
 ```xml
 <li Class="XmlExtensions.Setting.SetColor">
     <color>(255,0,0)</color>
