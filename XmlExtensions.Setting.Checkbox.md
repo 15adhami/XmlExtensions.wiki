@@ -24,7 +24,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it.
 
 # Example
-Creating two checkboxes, one that is true, the other false:
+1. Creating two checkboxes, one that is true, the other false:
 ```xml
 <li Class="XmlExtensions.Setting.Checkbox">
     <label>Checkbox 1 label</label>
