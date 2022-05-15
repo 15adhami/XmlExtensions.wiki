@@ -19,7 +19,7 @@
 * `string anchor = Middle`: Can be `Left`, `Right`, or `Middle`. Defines where the image will be drawn.
 
 # Example
-This example simply draws the peace talks quest icon to the settings window.
+1. This example draws the peace talks quest icon to the settings window.
 ```xml
 <li Class="XmlExtensions.Setting.DrawImage">
     <texPath>World/WorldObjects/Expanding/PeaceTalks</texPath>
