@@ -9,7 +9,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.MiddleColumn` is a setting that is meant to only be used in SettingsMenuDefs. It creates a column in the middle of the current rectangle.
+`XmlExtensions.Setting.MiddleColumn` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a column in the middle of the current rectangle.
 
 Useful if you are trying to create a simple settings menu, and don't need all the extra space.
 
