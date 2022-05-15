@@ -4,7 +4,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Gap` is a setting that is meant to only be used in SettingsMenuDefs. It simply creates a vertical empty gap, counted in number of pixels.
+`XmlExtensions.Setting.Gap` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It simply creates a vertical empty gap, counted in number of pixels.
 
 The default spacing from your SettingsMenuDef won't be applied after this setting.
 
