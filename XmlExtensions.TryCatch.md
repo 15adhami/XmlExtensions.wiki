@@ -24,6 +24,7 @@ Here's a basic example of catching an xpath error:
         <Operation Class="PatchOperationTest">
             <xpath>This/Path/Is/Incorrect</xpath>
         </Operation>
+        <!--The rest of these operations won't run-->
     </tryApply>
     <catchApply>
         <Operation Class="XmlExtensions.Log">
