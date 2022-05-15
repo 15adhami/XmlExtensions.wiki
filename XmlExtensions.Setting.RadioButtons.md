@@ -15,7 +15,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.RadioButtons` is a setting that is meant to only be used in SettingsMenuDefs. It creates a set of radio buttons in the settings menu. Each option has a label that is printed to the user, and a value that gets assigned to the setting associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
+`XmlExtensions.Setting.RadioButtons` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a set of radio buttons in the settings menu. Each option has a label that is printed to the user, and a value that gets assigned to the setting associated with `key`. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
 
 If you want to apply a different patch depending on the button that is selected, `XmlExtensions.PatchByCase` will be useful as well.
 
