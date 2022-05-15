@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Group` is a setting that is meant to only be used in SettingsMenuDefs. It does nothing by itself, but allows you to more easily group together settings to reference via xpath.
+`XmlExtensions.Setting.Group` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It does nothing by itself, but allows you to more easily group together settings to reference via xpath.
 
 Every setting (including this one) also has an additional node called `<tag>` which stores a string to help you reference with xpath as well.
 
