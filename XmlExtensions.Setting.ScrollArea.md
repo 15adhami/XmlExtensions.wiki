@@ -9,7 +9,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ScrollArea` is a setting that is meant to only be used in SettingsMenuDefs. It will create a horizontal scrollbar, with the given width, and a vertical scroll bar, with the given height. All the settings given will fit in resulting rectangle.
+`XmlExtensions.Setting.ScrollArea` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will create a horizontal scrollbar, with the given width, and a vertical scroll bar, with the given height. All the settings given will fit in resulting rectangle.
 
 # Parameters
 * `float height = 144`: The height of the ScrollArea, in pixels.
