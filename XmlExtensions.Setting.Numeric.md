@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Numeric` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a textbox that only allows numeric entry, and saves it into the value associated with `key`. It will create a new float setting for your mod with key value `key` if it doesn't already exist. `defaultValue` is only required if you didn't use `key` in any `XmlExtensions.UseSetting` operation, otherwise it may be left blank.
+`XmlExtensions.Setting.Numeric` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a textbox that only allows numeric entry, and saves it into the value associated with `key`.
 
 The default height of this setting, not including any extra spacing, is 22px.
 
@@ -17,7 +17,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `string label`: This string is printed next to the textbox.
 
-* `float defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` operation. This is generally only used if the setting will only be accessed with C# code.
+* `float defaultValue = null`: The default value of this setting.
 
 * `float min`: The minimum value the value can be.
 
