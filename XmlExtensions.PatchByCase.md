@@ -16,7 +16,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.PatchByCase` is a patch operation that essentially behaves as a switch-case block. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds a match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the case whose `<value>` is the same as `<defaultCase>`.
+[XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) is a patch operation that essentially behaves as a switch-case block. The parameter `<value>` is compared to the value in every case in `<cases>`, if it finds a match, it runs the operations in `<apply>`. If it doesn't find any matches at all, it will run the case whose `<value>` is the same as `<defaultCase>`.
 
 This operation is useful when used alongside [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons). You can use [XmlExtensions.UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting) along with this operation to apply different patches depending on which radio button is selected (see example). 
 
