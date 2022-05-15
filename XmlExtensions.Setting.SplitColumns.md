@@ -17,7 +17,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.SplitColumns` is a setting that is meant to only be used in SettingsMenuDefs. It allows you to create an arbitrary number of columns. The list `<splits>` is a list of floats that represent how large each column is. The final column will take up the remaining space. Read below for a better understanding of its usage.
+`XmlExtensions.Setting.SplitColumns` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It allows you to create an arbitrary number of columns. The list `<splits>` is a list of floats that represent how large each column is. The final column will take up the remaining space. Read below for a better understanding of its usage.
 
 # Parameters
 * `int gapSize = 6`: The size of the gap in between the columns, in pixels.
