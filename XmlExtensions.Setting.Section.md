@@ -9,7 +9,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Section` is a setting that is meant to only be used in SettingsMenuDefs. It creates a grey-backgrounded box around the settings in the list.
+`XmlExtensions.Setting.Section` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a grey-backgrounded box around the settings in the list.
 
 # Parameters
 * `int height = -1`: If provided, this is the height of the section. If this is negative, then the box will automatically fit to the size of the list of settings.
