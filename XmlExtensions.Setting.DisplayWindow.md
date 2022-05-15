@@ -15,7 +15,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.DisplayWindow` is a setting that is meant to only be used in SettingsMenuDefs. It creates a button that displays a popup window when pressed. The popup window will have the properties given. You may either directly give it a list of settings to display within the window, or you may give it a `SettingsMenuDef` to display within it instead.
+`XmlExtensions.Setting.DisplayWindow` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that displays a popup window when pressed. The popup window will have the properties given. You may either directly give it a list of settings to display within the window, or you may give it a `SettingsMenuDef` to display within it instead.
 
 The default height of this setting, not including any extra spacing, is 30px.
 
