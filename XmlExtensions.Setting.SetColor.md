@@ -4,7 +4,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.SetColor` is a setting that is meant to only be used in SettingsMenuDefs. It sets the GUI color of every setting following this one to the specified color.
+`XmlExtensions.Setting.SetColor` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It sets the GUI color of every setting following this one to the specified color.
 
 # Parameters
 * `Color color = (255,255,255)`: The color that the settings will be. 
