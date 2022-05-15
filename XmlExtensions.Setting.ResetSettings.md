@@ -25,13 +25,13 @@ The default height of this setting, not including any extra spacing, is 30px.
 
 # Example
 
-The quickest way to reset every setting with one button. Because the list of keys defaults to null, it will reset every setting.
+1. The quickest way to reset every setting with one button. Because the list of keys defaults to null, it will reset every setting.
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings"/>
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132070254-f15c50fc-a125-411f-a6e9-61f2220c1062.png)
 
-Resetting a specific setting with no confirmation:
+2. Resetting a specific setting with no confirmation:
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
     <label>Reset someKey</label>
