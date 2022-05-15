@@ -24,7 +24,7 @@ The default height of this setting, not including any extra spacing, is 30px.
 
 * `Vector2 size = (500,500)`: The size of the window. This is the actual size of the `UnityEngine.Rect` that your settings will be displayed in, not the full size of the window.
 
-* `string menu = null`: The defName of the menu you want to display within the window. Either supply a defName here, or directly provide a list of settings.
+* `string menu = null`: The defName of the menu you want to display within the window. Either supply a defName here, or directly provide a list of settings within `<settings>`.
 
 * `bool doCloseX = true`: Whether or not an small "x" button should appear in the top right corner. (You can still close the window by pressing escape or enter on your keyboard).
 
