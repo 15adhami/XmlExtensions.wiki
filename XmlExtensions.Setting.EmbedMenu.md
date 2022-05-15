@@ -14,7 +14,9 @@ For example, assume your menu has 4 tabs, and each have a lot of settings. Then 
 # Example
 There are many uses for this, but one possible use is to have an in-game changelog. You can use a `Setting.ScrollView` (or organize it however else you want), and display a changelog that is stored in it's own SettingsMenuDef, as a submenu. This makes it very easy to maintain your changelog, as you may define this SettingsMenuDef in it's own .xml file.
 ```xml
-<li Class="XmlExtensions.Setting.EmbedMenu">
-    <menu>ExampleMod_ChangeLog</menu> <!--Define the changelog in a separate xml file-->
+<li Class="XmlExtensions.Setting.ScrollView">
+    <li Class="XmlExtensions.Setting.EmbedMenu">
+        <menu>ExampleMod_ChangeLog</menu> <!--Define the changelog in a separate xml file-->
+    </li>
 </li>
 ```
