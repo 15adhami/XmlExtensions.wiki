@@ -14,7 +14,7 @@
 # Description
 `XmlExtensions.IfStatement` is a patch operation that is meant to imitate the if statement that is standard in most programming languages. It takes a `XmlExtensions.Boolean` as input, and depending what it evaluates to, runs the patches in `caseTrue` or `caseFalse`.
 
-If you want to perform different patches based on the value of a variable/setting/xml node, then [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) might be more useful.
+If you want to perform different patch operations based on the value of a variable/setting/xml node, then [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) might be more useful.
 
 # Parameters
 * `XmlExtensions.Boolean condition`: The condition for the if statement. Will only accept one of the patch operations listed under `XmlExtensions.Boolean`. If the condition evaluates `true`, apply the patch operations under `caseTrue`, otherwise apply the operations under `caseFalse`.
