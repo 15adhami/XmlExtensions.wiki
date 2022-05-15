@@ -16,7 +16,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.SplitColumn` is a setting that is meant to only be used in SettingsMenuDefs. It splits the settings menu into two columns, and puts settings on either side. The height of the columns will automatically fit to the settings listed.
+`XmlExtensions.Setting.SplitColumn` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It splits the settings menu into two columns, and puts settings on either side. The height of the columns will automatically fit to the settings listed.
 
 # Parameters
 * `float split = 0.5`: The fraction of the total width that the left column will occupy.
