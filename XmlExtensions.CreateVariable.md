@@ -64,6 +64,8 @@ The string that is stored in `value` will be placed into the variable defined by
 
 * `rounddown`: Rounds down `value` to the nearest integer. If `value2` is given, rounds down `value` to the nearest multiple of `value2`
 
+* `roundnearest`: Rounds `value` to the nearest integer. If `value2` is given, rounds `value` to the nearest multiple of `value2`
+
 * `concat`: `var = value | value2` where `|` represents concatenation
 
 # Example
