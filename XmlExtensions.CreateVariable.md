@@ -60,6 +60,10 @@ The string that is stored in `value` will be placed into the variable defined by
 
 * `average`: `var = (value + value2) / 2`
 
+* `roundup`: Rounds up `value` to the nearest integer. If `value2` is given, rounds up `value` to the nearest multiple of `value2`
+
+* `rounddown`: Rounds down `value` to the nearest integer. If `value2` is given, rounds down `value` to the nearest multiple of `value2`
+
 * `concat`: `var = value | value2` where `|` represents concatenation
 
 # Example
