@@ -16,3 +16,14 @@
 * `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`. (Can be used to Replace a Def with an existing Def in the products of a RecipeDef, for example)
 
 * `XmlContainer value`: The XmlContainer that contains the objects (in XML format) you want to replace with. Either provide this or `objPath2`.
+
+# Examples
+Changign the joy value of beer:
+```xml
+<Operation Class="XmlExtensions.DefDatabaseOperationReplace">
+    <objPath>ThingDef/[defName="Beer"]/ingestible/joy</objPath>
+    <value>
+        <joy>0.25</joy>
+    </value>
+</Operation>
+```
