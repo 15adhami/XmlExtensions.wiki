@@ -18,7 +18,7 @@
 * `XmlContainer value`: The XmlContainer that contains the objects (in XML format) you want to replace with. Either provide this or `objPath2`.
 
 # Examples
-Changign the joy value of beer:
+Changing the joy value of beer:
 ```xml
 <Operation Class="XmlExtensions.DefDatabaseOperationReplace">
     <objPath>ThingDef/[defName="Beer"]/ingestible/joy</objPath>
