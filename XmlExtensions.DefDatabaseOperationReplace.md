@@ -13,7 +13,7 @@
 # Parameters
 * `string objPath`: The `objPath` pointing to the objects you want to replace.
 
-* `string objPath2`: The `objPatch` pointing to the objects you want to Add. Either provide this or `value`. (Can be used to Replace a Def with an existing Def in the products of a RecipeDef, for example)
+* `string objPath2`: The `objPath` pointing to the objects you want to Add. Either provide this or `value`. (Can be used to Replace a Def with an existing Def in the products of a RecipeDef, for example)
 
 * `XmlContainer value`: The XmlContainer that contains the objects (in XML format) you want to replace with. Either provide this or `objPath2`.
 
