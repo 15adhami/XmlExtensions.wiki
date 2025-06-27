@@ -121,7 +121,7 @@ C#:<br>
 [Boolean.Xor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Boolean.Xor)
 </details>
 <details close>
-<summary>Mod Settings</summary>
+<summary>Mod Settings Patch Operations</summary>
 
 [OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch)<br>
 [OptionalPatchExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatchExternal)<br>
@@ -133,7 +133,7 @@ C#:<br>
 [UseSettingsExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingsExternal)
 </details>
 <details close>
-<summary>Setting</summary>
+<summary>Settings Menu Components</summary>
 
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
