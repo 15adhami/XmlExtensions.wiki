@@ -1,4 +1,4 @@
-Welcome to the XML Extensions wiki! Use the sidebar to navigate the wiki. This framework supports RimWorld version 1.3. Version 1.2 also exists, but is no longer supported. You may still use it, but expect the UI to look different and expect a few missing features.
+Welcome to the XML Extensions wiki! Use the sidebar to navigate the wiki. This framework supports RimWorld version 1.2, 1.3, 1.4, 1.5, and 1.6.
 
 NuGet link: https://www.nuget.org/packages/15adhami.XmlExtensions/
 
