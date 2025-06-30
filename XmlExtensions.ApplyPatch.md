@@ -18,7 +18,7 @@
 # Example
 Read "Custom Patches Using PatchDefs"
 
-A mod that makes good use of `XmlExtensions.ApplyPatch` and PatchDefs, is "Mood Matters" by Imranfish. In this mod, various stats are scaled to the mood of colonists (by default work speed is 90% at min mood and 110% at max mood, for example). There are also settings which allow the user to disable the effect for each stat, and to adjust the strength of the effect for each one.
+A mod that makes good use of `XmlExtensions.ApplyPatch` and PatchDefs, is "Mood Matters". In this mod, various stats are scaled to the mood of colonists (by default work speed is 90% at min mood and 110% at max mood, for example). There are also settings which allow the user to disable the effect for each stat, and to adjust the strength of the effect for each one.
 
 The mod makes use of PatchDefs to make it very easy to extend and affect more stats. For example, in order to make global work speed scale off mood, all you need to do is add the following patch:
 ```xml
