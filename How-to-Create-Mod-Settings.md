@@ -134,7 +134,7 @@ There is also another setting called [Setting.Group](https://github.com/15adhami
 [PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList) is useful for sorting settings after they have been dynamically added.
 
 # Another Example
-Here is an image of an example mod settings window and the xml code required to produce it:
+Here is an image of a mod settings window and the xml code required to produce it:
 
 ![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
 ```xml
