@@ -7,7 +7,7 @@ The patch operation [XmlExtensions.Log](https://github.com/15adhami/XmlExtension
 
 You may use [XmlExtensions.StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart) and [XmlExtensions.StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop) to time how long your patches take to run.
 
-The black screen errors that commonly occur when XML isn't formatted correctly will boot to the main menu and throw an error instead as long as XML Extensions is active. The error message will contain "FATAL ERROR" and a stack trace, but that trace is usually something you don't need to worry about. You must read all the other errors and warnings to find the start of the chain of errors that eventually leads to the fatal error.
+The black screen errors that commonly occur when XML isn't formatted correctly will boot to the main menu and throw an error instead, as long as XML Extensions is active. The error message will contain "FATAL ERROR" and a stack trace, but that trace is usually something you don't need to worry about. You must read all the other errors and warnings to find the start of the chain of errors that eventually leads to the fatal error.
 
 ![image](https://user-images.githubusercontent.com/35755361/133527135-7568edd4-d6a7-4c11-9c74-5c594e95c2a2.png)
 
