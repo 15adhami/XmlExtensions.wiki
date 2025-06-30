@@ -1,9 +1,9 @@
 Note: Avoid using `<success>Always</success>`, it will hide errors and if something breaks, you will never know. The new operations XML Extensions includes makes this tag redundant anyway.
 
 ## General Info
-While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you in detail which part of the operation failed. It is important to note that currently only patch operation failure errors will be detected and given a stack trace for. If the error is, for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
+While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you in detail which part of the operation failed. It is important to note that only patch operation failure errors will be detected and given a stack trace for. If the error is, for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
 
-Don't forget that [XmlExtensions.Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log) exists as well, so you may print to the log to help debug.
+The patch operation [XmlExtensions.Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log) exists so you may print to the log to help debug.
 
 You may use [XmlExtensions.StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart) and [XmlExtensions.StopwatchStop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStop) to time how long your patches take to run.
 
