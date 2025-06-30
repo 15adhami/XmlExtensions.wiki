@@ -76,6 +76,7 @@ All possible menu components are located under "Setting" in the reference.
 # Toggleable Patch
 Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
+<!--Add to Patches folder-->
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>exampleMod</modId>
     <key>toggle</key>
@@ -88,6 +89,7 @@ Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wi
     </caseTrue>
 </Operation>
 
+<!--Add to Defs folder-->
 <XmlExtensions.SettingsMenuDef>
     <defName>exampleMod</defName>
     <modId>exampleMod</modId>
