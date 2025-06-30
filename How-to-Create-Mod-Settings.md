@@ -71,7 +71,7 @@ XML Extensions has many settings for you to use in your menu. It is possible to 
 7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
 8. [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn): Useful if you are making a simple menu and don't need a full-sized menu.
 
-All possible components can be located under "Settings Menu Components" in the reference.
+All possible menu components are be located under "Settings Menu Components" in the reference.
 
 # Toggleable Patch
 Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
