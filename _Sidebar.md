@@ -170,6 +170,7 @@ C#:<br>
 <summary>Action</summary>
 
 [Action.ApplyOperations](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ApplyOperations)<br>
+[Action.RestartGame](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.RestartGame)<br>
 [Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting)
 </details>
 <details close>
