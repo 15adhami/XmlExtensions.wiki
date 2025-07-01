@@ -1,5 +1,5 @@
 ```xml
-<li Class="XmlExtensions.Action.RestartGame"/>
+<Operation Class="XmlExtensions.Action.RestartGame"/>
 ```
 # Description
 `XmlExtensions.Action.RestartGame` is an Action that restarts the game.
