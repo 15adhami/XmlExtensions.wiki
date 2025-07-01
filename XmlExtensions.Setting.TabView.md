@@ -1,6 +1,7 @@
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
     <rows>default = 1</rows>
+    <maxTabWidth>default = 200</maxTabWidth>
     <tabs>
         <li>
             <label>Tab label here</label>
@@ -21,6 +22,8 @@ The total height is 31 times the number of rows.
 
 # Parameters
 * `int rows = 1`: The number of rows of tabs.
+
+* `float maxTabWidth = 200`: The max width of each tab.
 
 * `List<Tab> tabs`: The list of tabs that will be displayed.
 
