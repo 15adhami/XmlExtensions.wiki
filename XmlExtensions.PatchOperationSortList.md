@@ -69,7 +69,7 @@ It will now be:
 This can be done by using this patch:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSortList">
-    <xpath>list</xpath> <!--xpath to list here-->
+    <xpath>Defs/ThingDef[defName="someDef"]/list</xpath> <!--xpath to list here-->
     <xpathLocal>nodeA/value</xpathLocal> <!--Within each <li>, use the <value> node for comparison-->
 </Operation>
 ```
