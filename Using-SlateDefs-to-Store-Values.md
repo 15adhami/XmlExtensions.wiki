@@ -2,7 +2,7 @@ By creating a SlateDef, you can essentially have a "chalkboard" to work with in 
 
 (If your mod is using SlateDefs heavily, consider putting them into their own XML document to speedup lookups. See [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches).)
 
-Let's look at an example to see why this can be useful:
+Let's look at an example to see why SlateDefs can be useful:
 
 Assume we want to make a settings menu that lists out the label of every AbilityDef. We can do this by the following patch:
 ```xml
