@@ -1,6 +1,6 @@
 Welcome to the XML Extensions wiki! Use the sidebar to navigate the wiki. This framework supports RimWorld version 1.2, 1.3, 1.4, 1.5, and 1.6.
 
-NuGet link: https://www.nuget.org/packages/15adhami.XmlExtensions/
+NuGet link (outdated): https://www.nuget.org/packages/15adhami.XmlExtensions/
 
 Join the discord! https://discord.gg/mrrEhHnSQy
 
