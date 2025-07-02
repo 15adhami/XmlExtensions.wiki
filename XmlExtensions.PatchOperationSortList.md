@@ -70,6 +70,6 @@ This can be done by using this patch:
 ```xml
 <Operation Class="XmlExtensions.PatchOperationSortList">
     <xpath>Defs/ThingDef[defName="someDef"]/list</xpath> <!--xpath to list here-->
-    <xpathLocal>nodeA/value</xpathLocal> <!--Within each <li>, use the <value> node for comparison-->
+    <xpathLocal>nodeA/value</xpathLocal> <!--Within each <li>, use the <value> node in <nodeA> for comparison-->
 </Operation>
 ```
