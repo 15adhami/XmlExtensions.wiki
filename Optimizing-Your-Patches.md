@@ -61,7 +61,7 @@ Here are some general tips to improve speed:
 
 # More Examples
 
-There is a lot versality in how you use custom XML documents. For example, you can quickly load data from many different places within an `XmlExtensions.AggregateValues`:
+There is a lot versality in how you use custom XML documents. For example, you can quickly load data from many different documents within an `XmlExtensions.AggregateValues`:
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
     <valueOperations>
