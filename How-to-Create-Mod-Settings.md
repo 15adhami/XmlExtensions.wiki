@@ -139,7 +139,6 @@ Here is an image of a mod settings window and the xml code required to produce i
 ![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>exampleMod</defName>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
