@@ -48,6 +48,15 @@
 `concat`: `var = value | value2 where | represents concatenation`
 
 # Example
+Setting a setting to a specific value:
+```xml
+<li Class="XmlExtensions.Action.SetSetting">
+    <key>keyA</key>
+    <value>2</value>
+</li>
+```
+
+
 Updating the value of the setting `keyA` to be the sum of two other keys on every frame that the settings menu is open:
 ```xml
 <XmlExtensions.SettingsMenuDef>
