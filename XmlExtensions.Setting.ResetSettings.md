@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that resets the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear. If you want to set settings to a specific value, use `XmlExtensions.Setting.ApplyActions` along with `XmlExtensions.Action.SetSetting`.
+`XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that resets the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear. If you want to set settings to a specific value, use [XmlExtensions.Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions) along with [XmlExtensions.Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting).
 
 The default height of this setting, not including any extra spacing, is 30px.
 
