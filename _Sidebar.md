@@ -176,6 +176,7 @@ C#:<br>
 <summary>C# Reference</summary>
 
 [Action.ActionContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ActionContainer)<br>
+[KeyedSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.KeyedSettingContainer)<br>
 [SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager)<br>
 [SettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SettingContainer)
 </details>
