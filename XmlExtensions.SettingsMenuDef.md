@@ -13,15 +13,9 @@
     <preOpenActions>
         <!--List of ActionContainers here-->
     </preOpenActions>
-    <onFrameActions>
-        <!--List of ActionContainers here-->
-    </onFrameActions>
     <postCloseActions>
         <!--List of ActionContainers here-->
     </postCloseActions>
-    <keyedActions>
-        <!--List of KeyedActions here-->
-    </keyedActions>
 </XmlExtensions.SettingsMenuDef>
 ```
 # Description
@@ -42,11 +36,7 @@ This only creates the settings listed and defines the settings window for your m
 
 * `List<ActionContainer> preOpenActions = null`: List of ActionContainers that will be applied when this menu is opened. Can be used to run any patch operations or custom C# code.
 
-* `List<ActionContainer> onFramesActions = null`: List of ActionContainers that will be applied every frame that the menu is opened. Can be used to run any patch operations or custom C# code.
-
 * `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any patch operations or custom C# code.
-
-* `List<KeyedAction> keyedActions = null`: List of KeyedActions that will be applied when the associated keys are saved. This is used only to allow you to add C# code to your menu, otherwise you may skip this.
 
 # Example
 Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings).
