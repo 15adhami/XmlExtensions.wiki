@@ -19,7 +19,6 @@ Mod Settings:<br>
 [Applying Patches in Real-Time](https://github.com/15adhami/XmlExtensions/wiki/Applying-Patches-in-Real-Time)<br>
 
 C#:<br>
-[Using C# Values in XML Patches](https://github.com/15adhami/XmlExtensions/wiki/Using-C%23-Values-in-XML-Patches)<br>
 [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus)
 
 ## Examples
@@ -176,9 +175,7 @@ C#:<br>
 <details close>
 <summary>C# Reference</summary>
 
-[Action.KeyedAction](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.KeyedAction)<br>
 [Action.ActionContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ActionContainer)<br>
 [SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager)<br>
-[KeyedSettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.KeyedSettingContainer)<br>
 [SettingContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SettingContainer)
 </details>
