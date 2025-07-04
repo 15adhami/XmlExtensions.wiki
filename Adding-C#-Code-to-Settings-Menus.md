@@ -46,30 +46,6 @@ Now in order to add this setting to your menu, simply add this node to the Setti
 </li>
 ```
 
-# Keyed Settings
-You may access and edit the keyed values that XML Extensions creates as well. To do this, inherit from `KeyedSettingContainer` instead. Your class will automatically inherit the XML nodes `<label>`, `<key>`, and `<defaultValue>`. In addition, initializing the default setting and saving the value with Scribe is done for you automatically; you just need to implement the same methods as before. Use methods from `SettingsManager` to access the settings that XML Extensions manages. Here is an example of creating a checkbox setting:
-
-```cs
-using XmlExtensions;
-using XmlExtensions.Setting;
-
-public class ExampleCheckbox : KeyedSettingContainer
-{
-    public override float CalculateHeight(float width, string selectedMod)
-    {
-        // The height of a checkbox is 22px
-        return 22 + GetDefaultSpacing();
-    }
-
-    public override void DrawSettingContents(Rect rect, string selectedMod)
-    {
-        bool b = bool.Parse(SettingsManager.GetSetting(selectedMod, key));
-        Widgets.CheckboxLabeled(rect, label, ref b);
-        SettingsManager.SetSetting(selectedMod, key, b.ToString());
-    }        
-}
-```
-
 # Settings That Contain Other Settings
 Many settings, such as `Setting.SplitColumn` and `Setting.ToggleableSettings`, have the ability to hold and display other settings. You may implement this ability yourself. The process for doing this is a little more work, as you need to make sure you override the `Init()` method as well.  However, your class will inherit many useful methods that will automate most of the process for you. This is the implementation of `Setting.ToggleableSettings`:
 ```cs
