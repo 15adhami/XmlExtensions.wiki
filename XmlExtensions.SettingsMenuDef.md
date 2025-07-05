@@ -10,18 +10,12 @@
             <!-- Setting code here-->
         </li>        
     </settings>
-    <preOpenActions>
-        <!--List of ActionContainers here-->
-    </preOpenActions>
-    <postCloseActions>
-        <!--List of ActionContainers here-->
-    </postCloseActions>
 </XmlExtensions.SettingsMenuDef>
 ```
 # Description
 `XmlExtensions.SettingsMenuDef` Is a type of Def that allows you to create a mod settings window for your mod. The mod settings window will appear under "More Mod Settings" under the normal "Mod Settings" button. You must provide the `modId` for your mod. The name of your mod in the settings window will appear as whatever you enter in `label`.
 
-This only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using `XmlExtensions.SettingsManager.GetSetting(string modId, string key)`, which will return the value as a string.
+This only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using `XmlExtensions.SettingsManager.GetSetting(string modId, string key)`, which will return the value as a string (you must parse the string as the data type you want).
 
 # Parameters
 * `string defName`: the defName of the Def. It can be anything unique, as long as it has no periods in it. You may choose to use your modId but with all periods replaced by underscores.
@@ -33,10 +27,6 @@ This only creates the settings listed and defines the settings window for your m
 * `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
-
-* `List<ActionContainer> preOpenActions = null`: List of ActionContainers that will be applied when this menu is opened. Can be used to run any patch operations or custom C# code.
-
-* `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any patch operations or custom C# code.
 
 # Example
 Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings).
