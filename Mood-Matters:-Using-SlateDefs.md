@@ -132,7 +132,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
     </apply>
 </XmlExtensions.PatchDef>
 ```
-We now have a menu that looks like the one from the workshop:
+We now have a menu that looks like the one from the workshop (image is slightly outdated):
 ![image](https://user-images.githubusercontent.com/35755361/141257583-bcfcfe7c-4b4c-4a86-b74c-081282b74d20.png)
 
 And this is the full mod Mood Matters! This tutorial covered many of the main features of XML Extensions, however there are still more that this mod doesn't use. For example, it is possible to write auto-patchers by using XmlExtensions.ForEach and other related operations. You can also speedup patches by creating custom XML documents. If you want to add settings to your menu that XML Extensions doesn't support natively, you may embed your own C# code and write custom Settings. Read through the reference to see everything that this framework offers.
