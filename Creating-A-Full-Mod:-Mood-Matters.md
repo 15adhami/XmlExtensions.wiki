@@ -11,7 +11,7 @@ The main topics that will be covered:
 
 * Using SlateDefs
 
-The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath. Having a basic understanding of Object-Oriented Programming (OOP) principles might be needed to use DefDatabase operations.
+The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath.
 
 The tutorial is designed so that the most fundamental features of XML Extensions are taught in the first few sections. The section about SlateDefs is optional. This tutorial does not cover all the features offered by XML Extensions, but covers many of the most important features.
 
