@@ -1,0 +1,1 @@
+You may access your mod's settings in your C# code by using the `SettingsManager` class in the mod's .dll file. Read the reference page for details and examples.
