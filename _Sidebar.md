@@ -5,12 +5,12 @@
 
 ## Tutorials
 [Creating A Full Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-A-Full-Mod:-Mood-Matters)<br>
-[Writing an Autopatcher](https://github.com/15adhami/XmlExtensions/wiki/Writing-an-Autopatcher)
 
 Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)<br>
 [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
+[Writing an Autopatcher](https://github.com/15adhami/XmlExtensions/wiki/Writing-an-Autopatcher)
 
 Mod Settings:<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
