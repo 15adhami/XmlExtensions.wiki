@@ -11,12 +11,10 @@ Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)<br>
 [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
-[Using DefDatabase Operations](https://github.com/15adhami/XmlExtensions/wiki/Using-DefDatabase-Operations)<br>
 
 Mod Settings:<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
 [Adding Translations](https://github.com/15adhami/XmlExtensions/wiki/Adding-Translations)<br>
-[Applying Patches in Real-Time](https://github.com/15adhami/XmlExtensions/wiki/Applying-Patches-in-Real-Time)<br>
 
 C#:<br>
 [Accessing Settings in Your C# Code](https://github.com/15adhami/XmlExtensions/wiki/Accessing-Settings-in-Your-C%23-Code)<br>
@@ -52,20 +50,6 @@ C#:<br>
 [PatchOperationSafeReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeReplace)<br>
 [PatchOperationSetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSetName)<br>
 [PatchOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSortList)
-</details>
-<details close>
-<summary>DefDatabase Operations</summary>
-
-[DefDatabaseConditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseConditional)<br>
-[DefDatabaseCreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseCreateVariable)<br>
-[DefDatabaseForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseForEach)<br>
-[DefDatabaseLog](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseLog)<br>
-[DefDatabaseOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAdd)<br>
-[DefDatabaseOperationAddDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationAddDef)<br>
-[DefDatabaseOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationInsert)<br>
-[DefDatabaseOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationRemove)<br>
-[DefDatabaseOperationReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationReplace)<br>
-[DefDatabaseOperationSortList](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.DefDatabaseOperationSortList)
 </details>
 <details close>
 <summary>Data Operations</summary>
@@ -169,7 +153,6 @@ C#:<br>
 <details close>
 <summary>Action</summary>
 
-[Action.ApplyOperations](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ApplyOperations)<br>
 [Action.RestartGame](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.RestartGame)<br>
 [Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting)
 </details>
