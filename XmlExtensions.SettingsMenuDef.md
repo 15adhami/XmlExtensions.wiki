@@ -1,7 +1,7 @@
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName></defName>
     <modId></modId>
+    <defName>default = null</defName>
     <label>default = null</label>
     <defaultSpacing>default = 2</defaultSpacing>
     <settings>
@@ -18,9 +18,9 @@
 This only creates the settings listed and defines the settings window for your mod. You must use the settings either in the patch operation `XmlExtensions.UseSetting` or in your C# code using `XmlExtensions.SettingsManager.GetSetting(string modId, string key)`, which will return the value as a string (you must parse the string as the data type you want).
 
 # Parameters
-* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank.
-
 * `string modId`: A string which uniquely identifies your mod. Using your PackageID is standard.
+
+* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank.
 
 * `string label = null`: The name of your mod. If this node is skipped, then this menu will become a submenu and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
