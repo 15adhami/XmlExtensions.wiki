@@ -19,6 +19,7 @@ Mod Settings:<br>
 [Applying Patches in Real-Time](https://github.com/15adhami/XmlExtensions/wiki/Applying-Patches-in-Real-Time)<br>
 
 C#:<br>
+[Accessing Settings in Your C# Code](https://github.com/15adhami/XmlExtensions/wiki/Accessing-Settings-in-Your-C%23-Code)<br>
 [Adding C# Code to Settings Menus](https://github.com/15adhami/XmlExtensions/wiki/Adding-C%23-Code-to-Settings-Menus)
 
 ## Examples
