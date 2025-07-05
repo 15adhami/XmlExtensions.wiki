@@ -6,7 +6,7 @@ In essence, a SlateDef is just an abstract Def where you can safely do any patch
     <column>left</column>
 </XmlExtensions.SlateDef>
 ```
-This SlateDef only stores information about which column should be injected to next. Basically, what we will be doing is that every time the PatchDef which injects the settings is called, it will first check this SlateDef to see which column it should inject to, and inject to that one. It will then change the value in the `<column>` node to the opposite value (from left to right, or from right to left). For now, we need to prepare our SettingsMenuDef, replace it with this new one:
+This SlateDef only stores information about which column should be injected to next. Basically, what we will be doing is that every time our PatchDef is called, it will first check this SlateDef to see which column it should inject to, and inject to that one. It will then change the value in the `<column>` node to the opposite value (from left to right, or from right to left). For now, we need to prepare our SettingsMenuDef, replace it with this new one:
 ```xml
 <XmlExtensions.SettingsMenuDef>
     <defName>MoodMattersExampleMenu</defName>
