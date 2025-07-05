@@ -57,24 +57,14 @@ Setting a setting to a specific value:
 ```
 
 
-Updating the value of the setting `keyA` to be the sum of two other keys on every frame that the settings menu is open:
+Updating the value of the setting `keyA` to be the sum of two other keys:
 ```xml
-<XmlExtensions.SettingsMenuDef>
-    <defName>ExampleMenu</defName>
-    <modId>exampleMod</modId>
-    <label>Example Mod</label>
-    <settings>
-        <!-- Settings here -->
-    </settings>
-    <onFrameActions>
-        <li Class="XmlExtensions.Action.SetSetting">
-            <key>keyA</key>
-            <value>keyB</value>
-            <value2>keyC</value2>
-            <isKey>true</isKey>
-            <isKey2>true</isKey2>
-            <operation>+</operation>
-        </li>
-    </onFrameActions>
-</XmlExtensions.SettingsMenuDef>
+<li Class="XmlExtensions.Action.SetSetting">
+        <key>keyA</key>
+        <value>keyB</value>
+        <value2>keyC</value2>
+        <isKey>true</isKey>
+        <isKey2>true</isKey2>
+        <operation>+</operation>
+</li>
 ```
