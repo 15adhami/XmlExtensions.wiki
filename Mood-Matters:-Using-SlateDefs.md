@@ -1,4 +1,4 @@
-[SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef) are used to give your mod temporary "memory" to work with. In the example of trying to inject settings alternating between two different columns, the PatchDef needs to remember which column that it injected to previously. If it injected to the left column last time, it needs to inject to the right next time, etc.
+[SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef) are used to give your mod temporary "memory" to work with. In this example of trying to inject settings alternating between two different columns, the PatchDef needs to remember which column that it injected to previously. If it injected to the left column last time, it needs to inject to the right next time, etc.
 
 In essence, a SlateDef is just an abstract Def where you can safely do any patches on. Add this Def to your mod:
 ```xml
