@@ -110,7 +110,6 @@ C#:<br>
 [OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch)<br>
 [OptionalPatchExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatchExternal)<br>
 [SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetSetting)<br>
-[SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting)<br>
 [UseSettingExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingExternal)<br>
 [UseSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettings)<br>
@@ -119,6 +118,7 @@ C#:<br>
 <details close>
 <summary>Setting (Menu Components)</summary>
 
+[SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
 [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
