@@ -27,7 +27,6 @@ In this patch operation, `<modId>` is used so XML Extensions can identify which 
 However, we need to give the user a way to actually edit the setting. We will now create a [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef), which will create a settings menu for us. For now, this menu only contain the title of the mod, and a checkbox to set the key `movespeedtoggle` to true/false. Add this Def to the Defs folder of your mod:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>MoodMattersExampleMenu</defName>
     <modId>steamname.moodmattersexample</modId>
     <label>Mood Matters Example</label>
     <settings>
@@ -143,7 +142,6 @@ You can see that we called XmlExtensions.UseSetting two times, once for each set
 We are almost done with creating settings. There is one more minor detail which is optional to fix. If you boot into your menu, you will see that the Range setting allows you to pick a decimal value between 0 and 2. It is slightly more user-friendly to tell the user to pick a percentage from 0% to 200%, and then do the conversion yourself rather than making the user do it. One more thing we can do is surround the checkbox and the range setting with a [Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section) to make it look nicer. This is how the final SettingsMenuDef should look like:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>MoodMattersExampleMenu</defName>
     <modId>steamname.moodmattersexample</modId>
     <label>Mood Matters Example</label>
     <settings>
