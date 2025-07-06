@@ -2,6 +2,7 @@
 public abstract class KeyedAction
 {
     public string key;
+    // Add any other fields that you would like    
 
     protected virtual bool ApplyKeyedAction(string oldValue, string newValue);
 }
@@ -31,7 +32,6 @@ public class ExampleAction : KeyedAction
 Now in our SettingsMenuDef, it should look like this:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>ExampleMenu</defName>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
