@@ -6,7 +6,7 @@ Join the discord! https://discord.gg/mrrEhHnSQy
 
 Steam link: https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
-Have a suggestion or found a bug? Contact me through Discord or Steam.
+Have a suggestion or found a bug? Contact me through Discord or the Steam Workshop page.
 
 # Overview
 XML Extensions includes many new patch operations for you to use in your mod. One of the main use-cases is to write auto-patchers for your mod for easy compatibility. For a quick summary of what is available, read [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations).
