@@ -127,7 +127,6 @@ Compare this PatchDef to the patch that we had earlier. All we did was abstract 
 Next, we will write a PatchDef that injects the settings into our settings menu using patch operations. This means we won't have to manually copy/paste them in our menu. But first, we should prepare our SettingsMenuDef to be ready to have settings injected into it. This is totally optional, but it makes it easier to target your xpath. Replace the SettingsMenuDef with this new one:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>MoodMattersExampleMenu</defName>
     <modId>steamname.moodmattersexample</modId>
     <label>Mood Matters Example</label>
     <settings>
@@ -160,7 +159,7 @@ Now we will write the PatchDef that will inject the settings. Add this PatchDef 
     </parameters>
     <apply>
         <Operation Class="PatchOperationAdd">
-            <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="MoodMattersExampleMenu"]/settings/li[tag="injectHere"]/settings</xpath>
+            <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="steamname.moodmattersexample"]/settings/li[tag="injectHere"]/settings</xpath>
             <value>
                 <li Class="XmlExtensions.Setting.Section">
                     <settings>
