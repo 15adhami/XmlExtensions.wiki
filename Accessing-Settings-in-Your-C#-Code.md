@@ -1,1 +1,3 @@
 You may access your mod's settings in your C# code by using the [SettingsManager](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsManager) class in the mod's .dll file. Read the reference page for details and examples.
+
+You may also write a custom [ActionContainer](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ActionContainer) to apply any custom code when your settings menu is opened/closed.
