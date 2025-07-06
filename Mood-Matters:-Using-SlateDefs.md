@@ -9,7 +9,6 @@ In essence, a SlateDef is just an abstract Def where you can safely do any patch
 This SlateDef only stores information about which column should be injected to next. Basically, what we will be doing is that every time our PatchDef is called, it will first check this SlateDef to see which column it should inject to, and inject to that one. It will then change the value in the `<column>` node to the opposite value (from left to right, or from right to left). For now, we need to prepare our SettingsMenuDef, replace it with this new one:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <defName>MoodMattersExampleMenu</defName>
     <modId>steamname.moodmattersexample</modId>
     <label>Mood Matters Example</label>
     <settings>
@@ -93,7 +92,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                             <value>right</value>
                             <apply>
                                 <Operation Class="PatchOperationAdd">
-                                    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="MoodMattersExampleMenu"]/settings/li[tag="injectHere"]/rightCol</xpath>
+                                    <xpath>Defs/XmlExtensions.SettingsMenuDef[modId="steamname.moodmattersexample"]/settings/li[tag="injectHere"]/rightCol</xpath>
                                     <value>
                                         <li Class="XmlExtensions.Setting.Section">
                                             <settings>
