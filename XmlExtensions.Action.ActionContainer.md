@@ -1,6 +1,8 @@
 ```cs
 public abstract class ActionContainer
 {
+    // Add any fields that you would like    
+
     protected virtual bool ApplyAction();
 }
 ```
