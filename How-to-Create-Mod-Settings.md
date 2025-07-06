@@ -90,7 +90,6 @@ Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wi
 
 <!--Add to Defs folder-->
 <XmlExtensions.SettingsMenuDef>
-    <defName>exampleMod</defName>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
