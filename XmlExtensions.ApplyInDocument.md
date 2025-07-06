@@ -7,7 +7,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.ApplyInDocument` is a patch operation that allows you to run any patches within `<apply>` in any XML document. All operations added by XML Extensions have an `<xmlDoc>` node, making this redundant. This is mostly useful if you are trying to run patch operations added by other mods. XML Extensions includes a copy of every vanilla patch operation, so you may use those versions instead.
+`XmlExtensions.ApplyInDocument` is a patch operation that allows you to run any patches within `<apply>` in any XML document. All operations added by XML Extensions have an `<xmlDoc>` node, allowing you to select which document each operation is run. `ApplyInDocument` is mostly useful if you are trying to run patch operations added by other mods, or have many patches you want run in the same document. All operations in `<apply>` without a specified `<xmlDoc>` node will be run in the document provided in `<docName>`.
 
 # Parameters
 * `string docName`: The name of the XML document that will be used.
