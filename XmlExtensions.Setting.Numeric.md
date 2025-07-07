@@ -8,7 +8,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.Numeric` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a textbox that only allows numeric entry, and saves it into the value associated with `key`.
+`XmlExtensions.Setting.Numeric` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a textbox that only allows integer input, and saves it into the value associated with `key`.
 
 The default height of this setting, not including any extra spacing, is 22px.
 
@@ -17,11 +17,11 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `string label`: This string is printed next to the textbox.
 
-* `float defaultValue = null`: The default value of this setting.
+* `int defaultValue = null`: The default value of this setting.
 
-* `float min`: The minimum value the value can be.
+* `int min`: The minimum value the value can be.
 
-* `float max`: The maximum value the value can be.
+* `int max`: The maximum value the value can be.
 
 # Example
 ```xml
