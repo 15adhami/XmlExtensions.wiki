@@ -1,5 +1,3 @@
-Important Note: DefDatabase Operations will be retired in 1.7 version of this mod, so all references to them have been removed from the wiki.
-
 Here is a summary of what each category of patch operations do:
 
 * Patch Operations - These are just standard operations that you would expect. They each edit the XML document in a unique way. Many of these operations, such as `PatchOperationSafeAdd`, are just shorthand for `PatchOperationConditional` combined with another operation. But there are other operations such as `PatchOperationMath` and `PatchOperationSortList` which add new functionality.
