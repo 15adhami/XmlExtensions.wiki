@@ -18,7 +18,7 @@ The default height of this setting, not including any extra spacing, is 44px. If
 
 * `string label = null`: If provided, This string will be printed right above the setting. All occurrences of `{key}` will be replaced with the actual value in real-time. Example: assume the key is `exampleKey`, then we can print the value of the key by typing `<label>This is the value you selected: {exampleKey}</label>`. If left blank, no label will be printed.
 
-* `bool defaultValue = null`: The default value of this setting. This may be skipped if you already used `key` in any `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` operation. This is generally only used if the setting will only be accessed with C# code.
+* `bool defaultValue = null`: The default value of this setting.
 
 * `float min`: The minimum value of the slider.
 
