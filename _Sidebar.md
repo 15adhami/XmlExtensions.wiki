@@ -29,6 +29,7 @@ C#:<br>
 Defs:
 <details close>
 <summary>Defs</summary>
+
 [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
 [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
