@@ -29,7 +29,7 @@ This only creates the settings listed and defines the settings window for your m
 # Parameters
 * `string modId`: A string which uniquely identifies your mod. Using your PackageID is standard.
 
-* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank. Could be useful if you have multiple submenus and want to reference them with xpath.
+* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank. Useful to make submenus for `Setting.EmbedMenu` or `Setting.DisplayWindow`, or to target via xpath.
 
 * `string label = null`: The name of your mod. If this node is skipped, then this menu will become a submenu and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
