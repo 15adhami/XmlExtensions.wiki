@@ -26,8 +26,6 @@ C#:<br>
 
 ## Reference
 
-Defs:
-
 <details close>
 <summary>Defs</summary>
 
@@ -35,44 +33,6 @@ Defs:
 [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
 </details>
-
-<details close>
-<summary>Setting (Menu Components)</summary>
-
-[Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
-[Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
-[Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
-[Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
-[Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
-[Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
-[Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
-[Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
-[Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
-[Setting.HeightTool](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HeightTool)<br>
-[Setting.HorizontalScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HorizontalScrollView)<br>
-[Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
-[Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
-[Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
-[Setting.RadioButton](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButton)<br>
-[Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons)<br>
-[Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range)<br>
-[Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings)<br>
-[Setting.ScrollArea](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollArea)<br>
-[Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
-[Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
-[Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
-[Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
-[Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
-[Setting.SplitColumns](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumns)<br>
-[Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
-[Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
-[Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
-[Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
-[Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
-</details>
-
-
-Patch Operations:
 
 <details close>
 <summary>Patch Operations</summary>
@@ -162,6 +122,41 @@ Patch Operations:
 [UseSettingExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingExternal)<br>
 [UseSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettings)<br>
 [UseSettingsExternal](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSettingsExternal)
+</details>
+
+<details close>
+<summary>Setting (Menu Components)</summary>
+
+[Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
+[Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
+[Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
+[Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
+[Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
+[Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
+[Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
+[Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine)<br>
+[Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
+[Setting.HeightTool](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HeightTool)<br>
+[Setting.HorizontalScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HorizontalScrollView)<br>
+[Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
+[Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
+[Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
+[Setting.RadioButton](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButton)<br>
+[Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons)<br>
+[Setting.Range](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Range)<br>
+[Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings)<br>
+[Setting.ScrollArea](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollArea)<br>
+[Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
+[Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
+[Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
+[Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
+[Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
+[Setting.SplitColumns](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumns)<br>
+[Setting.SwitchSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SwitchSettings)<br>
+[Setting.TabView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.TabView)<br>
+[Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text)<br>
+[Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
+[Setting.ToggleableSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ToggleableSettings)
 </details>
 
 <details close>
