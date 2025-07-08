@@ -27,6 +27,7 @@ C#:<br>
 ## Reference
 
 Defs:
+
 <details close>
 <summary>Defs</summary>
 
@@ -34,6 +35,7 @@ Defs:
 [SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
 </details>
+
 <details close>
 <summary>Setting (Menu Components)</summary>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
@@ -70,6 +72,7 @@ Defs:
 
 
 Patch Operations:
+
 <details close>
 <summary>Patch Operations</summary>
 
