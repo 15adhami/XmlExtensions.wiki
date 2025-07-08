@@ -26,7 +26,7 @@ C#:<br>
 
 ## Reference
 
-# Defs:
+### Defs:
 <details close>
 <summary>Defs</summary>
 
@@ -68,8 +68,9 @@ C#:<br>
 </details>
 
 
-# Patch Operations:
+### Patch Operations:
 
+<details close>
 <summary>Patch Operations</summary>
 
 [ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch)<br>
