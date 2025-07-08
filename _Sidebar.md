@@ -29,12 +29,12 @@ C#:<br>
 Defs:
 <details close>
 <summary>Defs</summary>
-
+[PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
+[SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
+[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)
 </details>
 <details close>
 <summary>Setting (Menu Components)</summary>
-
-[SettingsMenuDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef)<br>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
 [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
@@ -73,7 +73,6 @@ Patch Operations:
 <summary>Patch Operations</summary>
 
 [ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch)<br>
-[PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef)<br>
 [PatchOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAdd)<br>
 [PatchOperationAddModExtension](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddModExtension)<br>
 [PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
@@ -105,7 +104,6 @@ Patch Operations:
 [FindNodeInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindNodeInherited)<br>
 [GetAttribute](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetAttribute)<br>
 [GetName](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.GetName)<br>
-[SlateDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SlateDef)<br>
 </details>
 <details close>
 <summary>Control Operations</summary>
