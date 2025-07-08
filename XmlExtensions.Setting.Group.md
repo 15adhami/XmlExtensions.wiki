@@ -1,5 +1,6 @@
 ```xml
 <li Class="XmlExtensions.Setting.Group">
+    <tag>default = null</tag>
     <settings>
         <li Class="XmlExtensions.Setting.Something">
         </li>
