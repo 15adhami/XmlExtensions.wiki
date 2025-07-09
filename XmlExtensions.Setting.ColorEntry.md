@@ -2,8 +2,8 @@
 <li Class="XmlExtensions.Setting.ColorEntry">
     <key></key>
     <defaultValue>default = null</defaultValue>
-    <spacing>2</spacing>
-    <textGap>12</textGap>
+    <spacing>default = 2</spacing>
+    <textGap>default = 12</textGap>
     <colorLabels>default = false</colorLabels>
 </li>
 ```
