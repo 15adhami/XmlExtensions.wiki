@@ -32,7 +32,7 @@
 * `List<List<Colors>>`: The grid of colors to display. Each row can have a different number of color.
 
 # Example
-Creating a color selection panel, the ColorEntry is the collection of three textboxes in the left column:
+Creating a color selection panel, the ColorPalette is the collection of colors in the right column:
 ![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
 
 The code:
