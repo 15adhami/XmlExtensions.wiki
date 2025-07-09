@@ -31,7 +31,7 @@ The height of this setting is equal to the maximum of the heights of both column
 
 * `bool drawLine = false`: If this is true, then a vertical line will be drawn in between the two columns.
 
-* `Anchor anchor = Top`: How to position the content of the shorter column, relative to the taller one. Can be `Top`, `Middle`, or `Bottom`. (See [Setting.SplitColumns](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumns#example) for an example.)
+* `Anchor anchor = Top`: How to position the content of the shorter column, relative to the taller one. Can be `Top`, `Middle`, or `Bottom`. (See [Setting.SplitColumns](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumns#example) for an example)
 
 * `List<SettingContainer> leftCol`: The list of settings that will appear in the left column. 
 
