@@ -44,11 +44,11 @@ The code:
         <li>75</li>
         <li>160</li>
     </widths>
-    <positions>
+    <anchors>
         <li>Middle</li>
         <li>Middle</li>
         <li>Middle</li>
-    </positions>
+    </anchors>
     <settings>
         <li>
             <li Class="XmlExtensions.Setting.ColorEntry">
