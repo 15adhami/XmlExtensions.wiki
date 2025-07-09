@@ -41,7 +41,7 @@
 * `List<List<SettingContainer>> settings`: This is a list of lists of settings. Each list of setting is for its corresponding column. Therefore the first list is for the first column, the second list is for the second column, etc. So the total number of lists of settings you need to provide is the number of columns, which is the number of splits + 1.
 
 # Example
-Creating a color selection panel, the SplitColumns is used to position all of the UI elements:
+Creating a color selection panel; the SplitColumns is used to position all of the UI elements:
 ![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
 
 The code:
