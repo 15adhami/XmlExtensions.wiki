@@ -27,7 +27,7 @@
 
 * `float spacing = 2`: The number of pixels between each color.
 
-* `bool anchor = Middle`: The position to anchor the colors. Can be `Left`, `Middle`, or `Right`.
+* `Anchor anchor = Middle`: The position to anchor the colors. Can be `Left`, `Middle`, or `Right`.
 
 * `List<List<Colors>>`: The grid of colors to display. Each row can have a different number of color.
 
