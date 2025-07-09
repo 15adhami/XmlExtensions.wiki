@@ -129,6 +129,9 @@ C#:<br>
 
 **Keyed Settings:**<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
+[Setting.ColorEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorEntry)<br>
+[Setting.ColorPalette](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorPalette)<br>
+[Setting.ColorWheel](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorWheel)<br>
 [Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
 [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
 [Setting.RadioButton](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButton)<br>
@@ -142,6 +145,7 @@ C#:<br>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
 [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
 [Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
+[Setting.DrawColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawColor)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
 [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
 [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap)<br>
