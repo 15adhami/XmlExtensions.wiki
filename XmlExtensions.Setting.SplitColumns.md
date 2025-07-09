@@ -6,6 +6,14 @@
         <li>default = 0.5</li>
         <!--As many splits as you want-->
     </splits>
+    <widths>
+        default = null
+        <!--As many widths as you want-->
+    </widths>
+    <positions>
+        <li>default = Top</li>
+        <!--Same number as number of columns-->
+    </positions>
     <settings>
         <li>
             <li Class="XmlExtesions.Setting.SomeSetting">
@@ -17,34 +25,85 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.SplitColumns` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It allows you to create an arbitrary number of columns. The list `<splits>` is a list of floats that represent how large each column is. The final column will take up the remaining space. Read below for a better understanding of its usage.
+`XmlExtensions.Setting.SplitColumns` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It allows you to create an arbitrary number of columns. The lists `<splits>` or `<widths>` are used to determine how large each column is. The final column will take up any remaining space. Read below for a better understanding of its usage.
 
 # Parameters
 * `int gapSize = 6`: The size of the gap in between the columns, in pixels.
 
 * `bool drawLine = false`: If true, a vertical line will be drawn in between every column.
 
-* `List<float> splits = { 0.5 }`: The list of splits. The way it is interpreted is that the first element is the proportion of the first column's width compared to the entire width. The next element is the proportion of the next column, and so on. Finally, any remaining space is given to the final column. Therefore, the default list is just the number 0.5, so it will create two columns of equal size.
+* `List<float> splits = { 0.5 }`: The list of splits. The way it is interpreted is that the first element is how much space the first column takes up. The next element is the size of the next column, and so on. Finally, any remaining space is given to the final column. The default is a list that only contains the number 0.5, so it will create two columns of equal size.
+
+* `List<float> widths = null`: Same as above, but it is defined in terms of number of pixels rather than ratios.
+
+* `List<Position> positions = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, or `Bottom`. 
 
 * `List<List<SettingContainer>> settings`: This is a list of lists of settings. Each list of setting is for its corresponding column. Therefore the first list is for the first column, the second list is for the second column, etc. So the total number of lists of settings you need to provide is the number of columns, which is the number of splits + 1.
 
 # Example
-Creating three columns of equal size:
+Creating a color selection panel, the SplitColumns is used to position all of the UI elements:
+![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
+
+The code:
 ```xml
 <li Class="XmlExtensions.Setting.SplitColumns">
-    <splits>
-        <li>0.3333</li>
-        <li>0.3333</li>
-    </splits>
+    <gapSize>24</gapSize>
+    <drawLine>true</drawLine>
+    <widths>
+        <li>75</li>
+        <li>160</li>
+    </widths>
+    <positions>
+        <li>Middle</li>
+        <li>Middle</li>
+        <li>Middle</li>
+    </positions>
     <settings>
         <li>
-            <!--Settings for column 1 here-->
+            <li Class="XmlExtensions.Setting.ColorEntry">
+                <key>colorKey</key>
+                <defaultValue>(255,255,255)</defaultValue>
+            </li>
+            <li Class="XmlExtensions.Setting.Gap">
+                <spacing>8</spacing>
+            </li>
+            <li Class="XmlExtensions.Setting.DrawColor">
+                <key>colorKey</key>
+                <tooltip>Selected Color</tooltip>
+            </li>
         </li>
         <li>
-            <!--Settings for column 2 here-->
+            <li Class="XmlExtensions.Setting.ColorWheel">
+                <key>colorKey</key>
+                <defaultValue>(255,255,255)</defaultValue>
+            </li>
         </li>
         <li>
-            <!--Settings for column 3 here-->
+            <li Class="XmlExtensions.Setting.ColorPalette">
+                <key>colorKey</key>
+                <anchor>Left</anchor>
+                <defaultValue>(255,255,255)</defaultValue>
+                <colors>
+                    <li>
+                        <li>(255, 255, 255)</li>
+                        <li>(0, 0, 0)</li>
+                        <li>(128, 128, 128)</li>
+                        <li>(255, 0, 0)</li>
+                    </li>
+                    <li>
+                        <li>(0, 255, 0)</li>
+                        <li>(0, 0, 255)</li>
+                        <li>(255, 255, 0)</li>
+                        <li>(255, 165, 0)</li>
+                    </li>
+                    <li>
+                        <li>(128, 0, 128)</li>
+                        <li>(0, 255, 255)</li>
+                        <li>(255, 192, 203)</li>
+                        <li>(139, 69, 19)</li>
+                    </li>
+                </colors>
+            </li>
         </li>
     </settings>
 </li>
