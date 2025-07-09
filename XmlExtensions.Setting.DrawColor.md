@@ -9,7 +9,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.DrawColor` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It draws of a square of the given color.
+`XmlExtensions.Setting.DrawColor` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It draws a square of the given color.
 
 # Parameters
 * `Color color = (255, 255, 255)`: The color of the square.
