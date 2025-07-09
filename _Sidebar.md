@@ -127,7 +127,7 @@ C#:<br>
 <details close>
 <summary>Setting (Menu Components)</summary>
 
-<ins>Keyed Settings:</ins><br>
+**Keyed Settings:**<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
 [Setting.IntEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IntEntry)<br>
 [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric)<br>
@@ -138,7 +138,7 @@ C#:<br>
 [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider)<br>
 [Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
 
-<ins>UI:</ins><br>
+**UI:**<br>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
 [Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
 [Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
