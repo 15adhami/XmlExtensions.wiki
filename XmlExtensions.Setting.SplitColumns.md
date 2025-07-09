@@ -10,10 +10,10 @@
         default = null
         <!--As many widths as you want-->
     </widths>
-    <positions>
+    <anchors>
         <li>default = Top</li>
         <!--Same number as number of columns-->
-    </positions>
+    </anchors>
     <settings>
         <li>
             <li Class="XmlExtesions.Setting.SomeSetting">
@@ -36,7 +36,7 @@
 
 * `List<float> widths = null`: Same as above, but it is defined in terms of number of pixels rather than ratios.
 
-* `List<Position> positions = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, or `Bottom`. 
+* `List<Anchor> anchors = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, or `Bottom`. 
 
 * `List<List<SettingContainer>> settings`: This is a list of lists of settings. Each list of setting is for its corresponding column. Therefore the first list is for the first column, the second list is for the second column, etc. So the total number of lists of settings you need to provide is the number of columns, which is the number of splits + 1.
 
@@ -53,11 +53,11 @@ The code:
         <li>75</li>
         <li>160</li>
     </widths>
-    <positions>
+    <anchors>
         <li>Middle</li>
         <li>Middle</li>
         <li>Middle</li>
-    </positions>
+    </anchors>
     <settings>
         <li>
             <li Class="XmlExtensions.Setting.ColorEntry">
