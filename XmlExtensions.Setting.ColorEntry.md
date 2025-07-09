@@ -8,21 +8,21 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ColorEntry` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates three textboxes which are used to edit the value of a color. The `key` must be associated with a color value.
+`XmlExtensions.Setting.ColorEntry` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates three stacked textboxes which are used to edit the value of a color. The `key` must be associated with a color value.
 
 # Parameters
 * `string key`: This is the key of the setting you want to assign. Must be a color value.
 
 * `bool defaultValue = null`: The default value of this setting.
 
-* `float spacing = 2`: The number of pixels between each text field.
+* `float spacing = 2`: The number of pixels between each textbox.
 
-* `float textGap = 12`: The number of pixels between the labels and the text fields.
+* `float textGap = 12`: The number of pixels between the labels and the textboxes.
 
 * `bool colorLabels = false`: If `true`, then the labels will be their respective color. ("R:" will be colored red, for example)
 
 # Example
-Creating a color selection panel, the ColorEntry are the three text fields in the left column:
+Creating a color selection panel, the ColorEntry is the collection of three textboxes in the left column:
 ![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
 
 The code:
