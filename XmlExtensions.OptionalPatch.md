@@ -64,8 +64,8 @@
         <li>true</li>
         <li>false</li>
     </defaultValues>
-    <!--Default logic is to apply And, so both must be true-->
     <caseTrue>
+        <!--Default logic is to apply And, so both must be true-->
         <Operation Class="XmlExtensions.Log">
             <text>both are true</text>
         </Operation>
