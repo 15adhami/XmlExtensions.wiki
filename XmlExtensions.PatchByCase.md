@@ -61,4 +61,4 @@ Assume our menu has a [Setting.RadioButtons](https://github.com/15adhami/XmlExte
     </apply>   
 </Operation>
 ```
-Read [Using SlateDefs as Memory](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-as-Memory](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-as-Memory) for another example.
+Read [Using SlateDefs as Memory](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-as-Memory) for another example.
