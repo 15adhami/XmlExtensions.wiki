@@ -129,8 +129,6 @@ C#:<br>
 <details close>
 <summary>Setting (Menu Components)</summary>
 
-
-
 [Parameters Common Among All Settings](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Among-All-Settings)<br>
 
 **Keyed Settings:**<br>
