@@ -10,7 +10,7 @@
 
 Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
-[Using SlateDefs to Store Values](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-to-Store-Values)<br>
+[Using SlateDefs as Memory](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-as-Memory)<br>
 [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
 [Writing an Autopatcher](https://github.com/15adhami/XmlExtensions/wiki/Writing-an-Autopatcher)
 
