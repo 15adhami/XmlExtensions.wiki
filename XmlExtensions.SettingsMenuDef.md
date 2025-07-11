@@ -3,10 +3,10 @@
     <modId></modId>
     <defName>default = null</defName>
     <label>default = null</label>
-    <defaultSpacing>default = 2</defaultSpacing>
+    <defaultSpacing>default = 0</defaultSpacing>
     <settings>
         <!--List of settings here-->
-        <li Class="XmlExtensions.Setting.Something">
+        <li Class="XmlExtensions.Setting.*">
             <!-- Setting code here-->
         </li>        
     </settings>
@@ -29,11 +29,11 @@ This only creates the settings listed and defines the settings window for your m
 # Parameters
 * `string modId`: A string which uniquely identifies your mod. Using your PackageID is standard.
 
-* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank. Useful to make submenus for `Setting.EmbedMenu` or `Setting.DisplayWindow`, or to target via xpath.
+* `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank. It is useful to provide a defName to make submenus for `Setting.EmbedMenu` or `Setting.DisplayWindow`, or to target via xpath.
 
 * `string label = null`: The name of your mod. If this node is skipped, then this menu will become a submenu and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
-* `int defaultSpacing = 2`: The default spacing in pixels between settings in your mod setting window.
+* `int defaultSpacing = 0`: The default spacing in pixels between settings in your mod setting window.
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
@@ -41,7 +41,7 @@ This only creates the settings listed and defines the settings window for your m
 
 * `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any patch operations or custom C# code.
 
-* `List<KeyedAction> keyedActions = null`: List of KeyedActions that will be applied when the associated keys are saved. This is used only to allow you to add C# code to your menu, otherwise you may skip this.
+* `List<KeyedAction> keyedActions = null`: List of KeyedActions that will be applied when the associated keys are saved. This is used only to allow you to add C# code to your menu.
 
 # Example
 Read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings).
