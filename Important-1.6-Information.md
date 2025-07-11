@@ -18,7 +18,7 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 
 * Added new parameters to `SplitColumn` and `SplitColumns` that greatly ease aligning settings between columns.
 
-* Added paddings parameters to all settings: All settings can now be easily individually padded and moved around. [Read more here](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Amongst-All-Settings).
+* Added paddings parameters to all settings: All settings can now be easily individually padded and moved around. [Read more here](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Among-All-Settings).
 
 * `OptionalPatch` can now take as input a list of keys, so you can more easily perform operations that depend on multiple settings.
 
