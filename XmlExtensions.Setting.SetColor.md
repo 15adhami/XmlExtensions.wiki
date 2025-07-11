@@ -1,6 +1,7 @@
 ```xml
 <li Class="XmlExtensions.Setting.SetColor">
     <color>default = (255,255,255)</color>
+    <key>default = null</key>
 </li>
 ```
 # Description
@@ -8,6 +9,8 @@
 
 # Parameters
 * `Color color = (255,255,255)`: The color that the settings will be. 
+
+* `string key = null`: If provided, then the color will be taken from the key's value, and updates in real-time. The key must store a color.
 
 # Example
 1. In this example, we will set the color of settings to red, then set the color back to white for the rest of the settings:
