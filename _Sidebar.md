@@ -1,6 +1,8 @@
 [Home](https://github.com/15adhami/XmlExtensions/wiki)<br>
 [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations)<br>
-[Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)
+[Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)<br>
+
+[Important 1.6 Information](https://github.com/15adhami/XmlExtensions/wiki/Important-1.6-Information)
 
 
 ## Tutorials
@@ -127,6 +129,8 @@ C#:<br>
 <details close>
 <summary>Setting (Menu Components)</summary>
 
+[Common Parameters for All Settings](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Amongst-All-Settings)<br>
+
 **Keyed Settings:**<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
 [Setting.ColorEntry](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorEntry)<br>
@@ -153,6 +157,7 @@ C#:<br>
 [Setting.Group](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Group)<br>
 [Setting.HeightTool](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HeightTool)<br>
 [Setting.HorizontalScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.HorizontalScrollView)<br>
+[Setting.IfStatement](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IfStatement)<br>
 [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
 [Setting.ScrollArea](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollArea)<br>
 [Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
