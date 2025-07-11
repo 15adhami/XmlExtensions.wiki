@@ -21,7 +21,7 @@ Let's say that in your mod you are editing the cost of the recurve bow research 
 If you wanted to instead make the value a mod setting which the user can edit, you first need to tell the patch operation that you want to use a setting. You do this by changing the operation to this:
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
-    <modId>exampleMod</modId> <!--String that XML Extensions can identify your mod with (use your PackageID)-->
+    <modId>your.modId</modId> <!--String that XML Extensions can identify your mod with (use your PackageID)-->
     <key>cost</key> <!--Key to identify the setting (only used internally, invisible to user)-->
     <defaultValue>500</defaultValue> <!--What you want the default value of the setting to be-->
     <apply>
@@ -37,7 +37,7 @@ If you wanted to instead make the value a mod setting which the user can edit, y
 Next, you need to give the user a way to edit the setting via a settings menu. Add the following SettingsMenuDef to the `/Defs` folder of your mod:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <modId>exampleMod</modId> <!--Mod identifier, PackageID is standard-->    
+    <modId>your.modId</modId> <!--Mod identifier, PackageID is standard-->    
     <label>Example Mod</label> <!-- This is what displays as your mod's name-->    
     <settings> <!--This is where you define what settings are in the settings menu-->
         <li Class="XmlExtensions.Setting.Numeric"> <!--Can use any class from XmlExtensions.Setting-->
@@ -73,7 +73,7 @@ Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wi
 ```xml
 <!--Add to Patches folder-->
 <Operation Class="XmlExtensions.OptionalPatch">
-    <modId>exampleMod</modId>
+    <modId>your.modId</modId>
     <key>toggle</key>
     <!--By default, apply the patch-->
     <defaultValue>true</defaultValue>
@@ -133,7 +133,7 @@ Here is an image of a mod settings window and the xml code required to produce i
 ![image](https://user-images.githubusercontent.com/35755361/129745636-5bc251ad-6b3d-47e5-ad07-394490b270a4.png)
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <modId>exampleMod</modId>
+    <modId>your.modId</modId>
     <label>Example Mod</label>
     <settings>
 	<li Class="XmlExtensions.Setting.Text">
