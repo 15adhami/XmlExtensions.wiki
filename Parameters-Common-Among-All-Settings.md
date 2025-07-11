@@ -58,3 +58,27 @@ A basic example of using padding to easily resize and position a button to our l
 
 
 ![image](https://github.com/user-attachments/assets/68993939-a49d-4313-91af-b263fcab5a91)
+
+For comparison, this is what it looks like with the padding removed:
+```xml
+<li Class="XmlExtensions.Setting.ResetSettings"/>
+<li Class="XmlExtensions.Setting.Section">
+    <settings>
+        <li Class="XmlExtensions.Setting.Slider">
+            <key>someKey1</key>
+            <defaultValue>1.5</defaultValue>
+            <label>You have chosen: {someKey1}</label>
+            <min>0</min>
+            <max>3</max>
+        </li>
+        <li Class="XmlExtensions.Setting.Slider">
+            <key>someKey2</key>
+            <defaultValue>1.0</defaultValue>
+            <label>You have chosen: {someKey2}</label>
+            <min>0</min>
+            <max>3</max>
+        </li>
+    </settings>
+</li>
+```
+![image](https://github.com/user-attachments/assets/277449f0-fcfe-4d6f-badc-549bf3507a8e)
