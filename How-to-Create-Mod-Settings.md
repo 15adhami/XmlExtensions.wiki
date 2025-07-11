@@ -48,11 +48,11 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
-And that's it! Your patch operation is now using a mod setting that the user can edit. The `defName` parameter is required of every Def, so you may pick it to be anything you want. Usually your modId but with no periods is enough. To add more settings to your mod, just use `XmlExtensions.UseSetting` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string.
+And that's it! Your patch operation is now using a mod setting that the user can edit. You do not need to provide a `defName` unless you are defining multiple SettingsMenuDefs for your mod (you can use [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu) to define large menus in multiple files). To add more settings to your mod, just use `XmlExtensions.UseSetting` or `XmlExtensions.OptionalPatch` whenever you want to use a setting in a patch operation, then create a way for the user to edit it by adding another setting to the `<settings>` list of your SettingsMenuDef. If you want to use a setting in your C# code rather than in a patch operation, just simply call the function `XmlExtensions.SettingsManager.GetSetting(string ModId, string key)`, it will return the value to you as a string which you may parse.
 
 In addition, it is highly recommend that after finishing writing your settings menu that you add translation support to it; it is very quick and even if you don't plan on adding translations yourself, other people can make translation patches for you.
 
-Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is you PackageID.
+Lastly, make sure that your modId is unique from all other mod's. Usually the best choice is your PackageID.
 
 ### Basic Settings
 XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
@@ -64,7 +64,7 @@ XML Extensions has many settings for you to use in your menu. It is possible to 
 5. [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap) and [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine): These simply create a gap, or create a gap with a line through it.
 6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
 7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
-8. [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn): Useful if you are making a simple menu and don't need a full-sized menu.
+8. [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu): If your menu is getting large, this allows you to define your menu across several XML files. 
 
 All possible menu components are located under "Setting" in the reference.
 
