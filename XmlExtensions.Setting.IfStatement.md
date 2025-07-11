@@ -1,6 +1,6 @@
 ```xml
 <li Class="XmlExtensions.Setting.IfStatement">
-    <condition Class="XmlExtensions.Boolean.Something">
+    <condition Class="XmlExtensions.Boolean.*">
         <!--XmlExtensions.Boolean here-->
     </condition>
     <evalFrequency>default = Realtime</evalFrequency>
