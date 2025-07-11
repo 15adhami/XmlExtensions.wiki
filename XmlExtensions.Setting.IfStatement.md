@@ -42,7 +42,7 @@ In this example, we display different text depending on what the value of a key 
     </caseTrue>
     <caseFalse>
         <li Class="XmlExtensions.Setting.Text">
-            <text>The setting is smaller than 2</text>
+            <text>The setting is less than 2</text>
         </li>
     </caseFalse>
 </li>
