@@ -20,7 +20,7 @@ Normally you do not need to give a `defName` to your SettingsMenuDef because XML
             <label>Tab 1</label>
             <settings>
                 <li Class="XmlExtensions.Setting.EmbedMenu">
-                    <menu>menu_defName1</menu>
+                    <menu>my_modId_tab1_def</menu> <!--Make sure this menu does not have a label-->
                 </li>
             </settings>
         </li>
@@ -28,7 +28,7 @@ Normally you do not need to give a `defName` to your SettingsMenuDef because XML
             <label>Tab 2</label>
             <settings>
                 <li Class="XmlExtensions.Setting.EmbedMenu">
-                    <menu>menu_defName2</menu>
+                    <menu>my_modId_tab2_def</menu> <!--Make sure this menu does not have a label-->
                 </li>
             </settings>
         </li>
