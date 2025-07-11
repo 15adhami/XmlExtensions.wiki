@@ -129,7 +129,7 @@ C#:<br>
 <details close>
 <summary>Setting (Menu Components)</summary>
 
-[Common Parameters for All Settings](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Amongst-All-Settings)<br>
+[Parameters Common Amongst All Settings](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Amongst-All-Settings)<br>
 
 **Keyed Settings:**<br>
 [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox)<br>
