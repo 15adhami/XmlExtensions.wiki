@@ -58,15 +58,15 @@ Lastly, make sure that your modId is unique from all other mod's. Usually the be
 XML Extensions has many settings for you to use in your menu. It is possible to create very complex-looking menus by using all the settings. But in order to just quickly make a simple settings menu, these are the main ones that will be the most useful to you:
 
 1. [Setting.Checkbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Checkbox): Makes a checkbox that gives a boolean `true` or `false` value to the key.
-2. [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider) and [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric): Used for numeric input. Can be set to a float or an integer value.
+2. [Setting.Slider](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Slider) and [Setting.Numeric](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Numeric): Used for numeric input (float or integer).
 3. [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons): Display a list of radio buttons to allow the user to pick one out of several options.
 4. [Setting.Text](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Text): Display text to the menu.
-5. [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap) and [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine): These simply create a gap, or create a gap with a line through it.
-6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): Creates a button that when pressed, resets all settings to default. Put at the bottom of your menu usually.
-7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings adjacent to each other. This alone is enough to allow you to place any setting anywhere you want (you can nest settings).
-8. [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu): If your menu is getting large, this allows you to define your menu across several XML files. 
+5. [Setting.Gap](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Gap) and [Setting.GapLine](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.GapLine): Adds spacing (with or without a line).
+6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): A button to reset all values to default. Usually placed at the bottom of the menu.
+7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings side-by-side. 
+8. [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu): If your `SettingsMenuDef` is getting large and hard to manage, this allows you to define your menu across several XML files. 
 
-All possible menu components are located under "Setting" in the reference.
+You can find all available menu components under “Setting” in the reference section.
 
 # Toggleable Patch
 Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
