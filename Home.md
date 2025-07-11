@@ -8,6 +8,9 @@ Steam link: https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
 Have a suggestion or found a bug? Contact me through Discord or the Steam Workshop page.
 
+### 1.6 Information
+Read [here](https://github.com/15adhami/XmlExtensions/wiki/Important-1.6-Information) for important 1.6 information.
+
 # Overview
 XML Extensions includes many new patch operations for you to use in your mod. One of the main use-cases is to write auto-patchers for your mod for easy compatibility. For a quick summary of what is available, read [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations).
 
