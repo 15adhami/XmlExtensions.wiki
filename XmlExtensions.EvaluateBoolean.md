@@ -31,7 +31,7 @@ Here is an example of printing whether or not the RecurveBow research project ha
     <storeIn>eval</storeIn>
     <apply>
         <Operation Class="XmlExtensions.Log">
-            <text>{eval}</text>
+            <text>{eval}</text> <!--Will print "true" if baseCost of RecurveBow research is at least 300-->
         </Operation>
     </apply>
 </Operation>
