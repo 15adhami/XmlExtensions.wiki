@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.IfStatement">
-    <condition Class="XmlExtensions.Boolean.Something">
+    <condition Class="XmlExtensions.Boolean.*">
         <!--XmlExtensions.Boolean patch here-->
     </condition>
     <caseTrue> 
