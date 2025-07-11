@@ -1,5 +1,7 @@
 In order to prepare for the 1.6 update, I have rewrote many parts of the code and added many new features. There are many new changes and features, and it may be hard to know all the changes. This page will summarize the most important changes that I have added for the 1.6 version, so you may quickly learn what is new, but there have been many more changes.
 
+Please get in touch with me if you find a bug or have a suggestion, even if it is minor.
+
 # Refactoring
 
 * Major code refactor: I refactored almost the entire mod. I removed 40% of the codebase and re-wrote a large portion of the remainder. This mod previously patched the XML loader of RimWorld, which lead to compatibility issues with mods such as HAR, and would sometimes lead to errors. I removed all Harmony patches that affect the loader, so the mod is now just patch operations and UI code. It is very lightweight now and there should no longer be compatibility or stability issues.
