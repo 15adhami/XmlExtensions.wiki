@@ -39,16 +39,16 @@ A basic example of using padding to easily resize and position a button to our l
 <li Class="XmlExtensions.Setting.Section">
     <settings>
         <li Class="XmlExtensions.Setting.Slider">
-            <key>someKey10</key>
+            <key>someKey1</key>
             <defaultValue>1.5</defaultValue>
-            <label>You have chosen: {someKey10}</label>
+            <label>You have chosen: {someKey1}</label>
             <min>0</min>
             <max>3</max>
         </li>
         <li Class="XmlExtensions.Setting.Slider">
-            <key>someKey12</key>
+            <key>someKey2</key>
             <defaultValue>1.0</defaultValue>
-            <label>You have chosen: {someKey12}</label>
+            <label>You have chosen: {someKey2}</label>
             <min>0</min>
             <max>3</max>
         </li>
