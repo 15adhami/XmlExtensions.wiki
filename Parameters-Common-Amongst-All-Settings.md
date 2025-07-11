@@ -12,8 +12,6 @@
 # Description
 There are several parameters which can be used in any setting available in XML Extensions. In order to reduce clutter and redundancy on the Wiki, all the shared parameters are shown here. These parameters are very useful and can greatly increase the ease of creating and customizing your settings menu.
 
-Padding allows you to accurately move and position specific settings. Vertical padding simply adds additional empty pixels to the setting's height, while the horizontal padding decreases the width of the `Rect` which the setting is drawn in. This can be used to easily resize and/or position settings very accurately.
-
 All of these parameters can be applied to any setting, even ones such as `Setting.SpitColumn` which contain other settings.
 
 # Parameters
