@@ -30,10 +30,11 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 * `string tag = null`: This parameter does nothing. It's main use is that you can put anything you want in here, which allows you to make it easier to target specific settings via xpath for patching.
 
 # Example
-A basic example of using padding to easily resize a button to our liking:
+A basic example of using padding to easily resize and position a button to our liking:
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
     <padRight>700</padRight>
+    <padBelow>6</padBelow>
 </li>
 <li Class="XmlExtensions.Setting.Section">
     <settings>
@@ -56,4 +57,4 @@ A basic example of using padding to easily resize a button to our liking:
 ```
 
 
-![image](https://github.com/user-attachments/assets/564548bc-c0d3-4cfa-856e-42fb9bc38023)
+![image](https://github.com/user-attachments/assets/68993939-a49d-4313-91af-b263fcab5a91)
