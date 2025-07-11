@@ -135,6 +135,7 @@ Here is an image of a mod settings window and the xml code required to produce i
 <XmlExtensions.SettingsMenuDef>
     <modId>your.modId</modId>
     <label>Example Mod</label>
+    <defaultSpacing>2</defaultSpacing>
     <settings>
 	<li Class="XmlExtensions.Setting.Text">
 	    <text>Example Mod</text>
