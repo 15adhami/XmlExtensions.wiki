@@ -12,13 +12,26 @@ Normally you do not need to give a `defName` to your SettingsMenuDef because XML
 * `string menu`: The defName of the SettingsMenuDef you want to display the settings of.
 
 # Example
-1. There are many uses for this, but one possible use is to have an in-game changelog. You can use a `Setting.ScrollView` (or organize it however else you want), and display a changelog that is stored in it's own SettingsMenuDef, as a submenu. This makes it very easy to maintain your changelog, as you may define this SettingsMenuDef in it's own .xml file. To make a menu a submenu, don't define the `<label>` node within it's SettingsMenuDef.
+1. There are many uses for this, but one main use is define your settings menu across multiple XML files. In this example, we make it so we can define each tab in our `TabView` across multiple XML files:
 ```xml
-<li Class="XmlExtensions.Setting.ScrollView">
-    <settings>
-        <li Class="XmlExtensions.Setting.EmbedMenu">
-            <menu>ExampleMod_ChangeLog</menu> <!--Define the changelog in a separate xml file-->
+<li Class="XmlExtensions.Setting.TabView">
+    <tabs>
+        <li>
+            <label>Tab 1</label>
+            <settings>
+                <li Class="XmlExtensions.Setting.EmbedMenu">
+                    <menu>menu_defName1</menu>
+                </li>
+            </settings>
         </li>
-    </settings>
+        <li>
+            <label>Tab 2</label>
+            <settings>
+                <li Class="XmlExtensions.Setting.EmbedMenu">
+                    <menu>menu_defName2</menu>
+                </li>
+            </settings>
+        </li>
+    </tabs>
 </li>
 ```
