@@ -14,9 +14,13 @@
         <li>default = Top</li>
         <!--Same number as number of columns-->
     </anchors>
+    <padColumns>
+        <li>default = 0</li>
+        <!--Same number as number of columns-->
+    </padColumns>
     <settings>
         <li>
-            <li Class="XmlExtesions.Setting.SomeSetting">
+            <li Class="XmlExtensions.Setting.*">
             </li>
             <!--As many settings as you want-->
         </li>
@@ -36,7 +40,9 @@
 
 * `List<float> widths = null`: Same as above, but it is defined in terms of number of pixels rather than ratios.
 
-* `List<Anchor> anchors = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, or `Bottom`. 
+* `List<Anchor> anchors = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, `Bottom`, or `Aligned`. (See `Setting.SplitColumn` for another example)
+
+* `List<float> padColumns = [0]`: If provided, then padding will be added to the top of all columns. Takes place after positioning via Anchor. The first value corresponds to the padding of the first column, the second value is the padding for the second column, etc. If skipped, then no padding will be applied. (See `Setting.SplitColumn` for an example)
 
 * `List<List<SettingContainer>> settings`: This is a list of lists of settings. Each list of setting is for its corresponding column. Therefore the first list is for the first column, the second list is for the second column, etc. So the total number of lists of settings you need to provide is the number of columns, which is the number of splits + 1.
 
