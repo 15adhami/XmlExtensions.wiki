@@ -21,11 +21,11 @@
 This operation is useful when used alongside [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons). You can use [XmlExtensions.UseSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.UseSetting) along with this operation to apply different patches depending on which radio button is selected (see example). 
 
 # Parameters
-* `value`: The value that you are testing.
+* `value`: The value that you are comparing.
 
 * `string defaultCase = null`: If this is provided, then if there is no matching case, the case whose `value` node is the same as this node will be run. Otherwise if this is not provided, then none of the cases will be run when there is no match.
 
-* `List<Case> cases`: The list of cases. Each case contains a value that will be compared to, and an `<apply>` node that contains all the operations that will be run if matched.
+* `List<Case> cases`: The list of cases. Each case contains a value that will be compared to, and an `<apply>` node that contains all the operations that will be run if matched. In other words, whatever you place into `<value>` in `PatchByCase` will be compared to each of the `<value>` nodes in each `<li>` node in `<cases>`. The `<li>` node with a matching `<value>` node will have its patches run.
 
 # Example
 Assume our menu has a [Setting.RadioButtons](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.RadioButtons) that assigns the values `option1`, `option2`, or `option3` to the key `radioKey`. If you want to apply different patches depending on what the user selected in the radio buttons, use this patch:
