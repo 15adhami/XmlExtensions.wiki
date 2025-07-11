@@ -39,7 +39,20 @@
 * `XmlContainer caseFalse = null`: The patches in this container will be run if the setting is false. Can be skipped if no patches are needed to be run.
 
 # Example
-In this example, we will Log some text only if two specific keys are both `true`:
+1. A basic toggleable patch:
+```xml
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>exampleMod</modId>
+    <key>toggle</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+        <Operation Class="SomePatchOperation">
+        </Operation>
+    </caseTrue>
+</Operation>
+```
+
+2. In this example, we will Log some text only if two specific keys are both `true`:
 ```xml
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>your.modId</modId>
