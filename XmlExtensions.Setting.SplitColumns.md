@@ -36,7 +36,7 @@
 
 * `bool drawLine = false`: If true, a vertical line will be drawn in between every column.
 
-* `List<float> splits = { 0.5 }`: The list of splits given as ratios. The way it is interpreted is that the first element is how much space the first column takes up. The next element is the size of the next column, and so on. Finally, any remaining space is given to the final column. The default is a list that only contains the number 0.5, so it will create two columns of equal size.
+* `List<float> splits = { 0.5 }`: The list of splits given as ratios. The way it is interpreted is that the first element is how much space the first column takes up. The next element is the size of the next column, and so on. Finally, any remaining space is given to the final column. The default is a list that only contains the number 0.5, so it will create two columns of equal size. (Example: {0.3, 0.3} will create three columns where the third one takes 0.4 of the total width)
 
 * `List<float> widths = null`: Same as above, but it is defined in terms of number of pixels rather than ratios.
 
