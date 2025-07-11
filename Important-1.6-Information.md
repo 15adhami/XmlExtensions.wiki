@@ -12,6 +12,8 @@ In order to prepare for the 1.6 update, I have rewrote many parts of the code an
 
 * Added Color settings: Added `Setting.ColorEntry`, `Setting.ColorPanel`, `Setting.ColorWheel`, and `Setting.DrawColor`. They are used to get a color value from the user.
 
+* Added `Setting.IfStatement`: Easily dynamically edit your settings menu by showing different settings based on given conditions. 
+
 * Added new parameters to `SplitColumn` and `SplitColumns` that greatly ease aligning settings between columns.
 
 * Added paddings parameters to all settings: All settings can now be easily individually padded and moved around. [Read more here](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Amongst-All-Settings).
