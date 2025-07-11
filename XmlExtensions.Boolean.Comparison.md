@@ -5,6 +5,9 @@
     <relation>default = eq</relation>
     <fromXml1>default = false</fromXml1>
     <fromXml2>default = false</fromXml2>
+    <isKey1>default = false</isKey1>
+    <isKey2>default = false</isKey2>
+    <modId>default = null</modId>
     <nonNumeric>default = false</nonNumeric>    
     <logic>default = "and"</logic>
 </Operation>
@@ -22,6 +25,12 @@
 * `bool fromXml1 = false`: If this is `true`, then `value1` will be interpreted as an xpath to an `XmlNode` instead.
 
 * `bool fromXml2 = false`: If this is `true`, then `value2` will be interpreted as an xpath to an `XmlNode` instead.
+
+* `bool isKey1 = false`: If this is `true`, then `value1` will be interpreted as a key to a setting instead.
+
+* `bool isKey2 = false`: If this is `true`, then `value2` will be interpreted as a key to a setting instead.
+
+* `bool modId = null`: If either `isKey1` or `isKey2` are `true`, then this must be provided.
 
 * `bool nonNumeric = false`: If this is `true`, then the values will be interpreted as strings, and the comparisons will be based on dictionary order.
 
@@ -42,4 +51,6 @@
 
 # Example
 Look [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement#example).
+
+Another example [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.IfStatement#example)
 
