@@ -50,20 +50,24 @@ The height of this setting is equal to the maximum of the heights of both column
     <leftCol>
 	<li Class="XmlExtensions.Setting.Checkbox">
 	    <key>someKey1</key>
+            <label>someLabel1</label>
 	    <defaultValue>true</defaultValue>
 	</li>
 	<li Class="XmlExtensions.Setting.Checkbox">
 	    <key>someKey2</key>
+            <label>someLabel2</label>
 	    <defaultValue>false</defaultValue>
 	</li>
     </leftCol>
     <rightCol>
 	<li Class="XmlExtensions.Setting.Checkbox">
 	    <key>someKey3</key>
+            <label>someLabel1=3</label>
 	    <defaultValue>false</defaultValue>
 	</li>
 	<li Class="XmlExtensions.Setting.Checkbox">
 	    <key>someKey4</key>
+            <label>someLabel4</label>
 	    <defaultValue>false</defaultValue>
 	</li>
     </rightCol>
