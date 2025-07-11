@@ -65,6 +65,7 @@ XML Extensions has many settings for you to use in your menu. It is possible to 
 6. [Setting.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ResetSettings): A button to reset all values to default. Usually placed at the bottom of the menu.
 7. [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn): Allows you to place settings side-by-side. 
 8. [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu): If your `SettingsMenuDef` is getting large and hard to manage, this allows you to define your menu across several XML files. 
+9. [Padding](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Among-All-Setting): in order to easily position and resize settings, you may use the parameters such as `<padLeft>` to individually manipulate settings.
 
 You can find all available menu components under “Setting” in the reference section.
 
