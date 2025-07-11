@@ -28,10 +28,10 @@ Here is an example of printing whether or not the RecurveBow research project ha
         <value2>300</value>
         <relation>geq</relation>
     </condition>
-    <storeIn>eval</storeIn>
+    <storeIn>eval</storeIn> <!--Will store "true" if baseCost of RecurveBow research is at least 300-->
     <apply>
         <Operation Class="XmlExtensions.Log">
-            <text>{eval}</text> <!--Will print "true" if baseCost of RecurveBow research is at least 300-->
+            <text>{eval}</text> 
         </Operation>
     </apply>
 </Operation>
