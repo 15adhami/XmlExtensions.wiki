@@ -14,7 +14,7 @@
 # Parameters
 * `XmlExtensions.Boolean condition`: The boolean operation that will be evaluated.
 
-* `string storeIn`: This is name of the variable that the final value will be stored in.
+* `string storeIn`: This is name of the variable that the evaluated boolean will be stored in.
 
 * `XmlContainer apply`: All occurrences of the variable will be replaced by the value this operation returned. Then every operation defined in this container is applied.
 
