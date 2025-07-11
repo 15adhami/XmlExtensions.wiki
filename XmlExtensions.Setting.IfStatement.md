@@ -1,5 +1,5 @@
 ```xml
-<liClass="XmlExtensions.Setting.IfStatement">
+<li Class="XmlExtensions.Setting.IfStatement">
     <condition Class="XmlExtensions.Boolean.Something">
         <!--XmlExtensions.Boolean here-->
     </condition>
