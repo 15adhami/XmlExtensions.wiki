@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.EvaluateBoolean">
-    <condition Class="XmlExtensions.Boolean.SomeBooleanOperation">
+    <condition Class="XmlExtensions.Boolean.*">
     </condition>
     <storeIn></storeIn>
     <apply> 
