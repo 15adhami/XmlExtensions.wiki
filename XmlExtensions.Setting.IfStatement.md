@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.IfStatement">
+<liClass="XmlExtensions.Setting.IfStatement">
     <condition Class="XmlExtensions.Boolean.Something">
         <!--XmlExtensions.Boolean here-->
     </condition>
@@ -10,7 +10,7 @@
     <caseFalse> 
         <!--Settings here-->
     </caseFalse>
-</Operation>
+</li>
 ```
 # Description
 `XmlExtensions.Setting.IfStatement` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will check to see whether a given condition is true or false, and display different settings depending on that value. This setting allows your menu to be much more dynamic and react to what the user is doing in real-time. Or it can be used to configure your menu depending on any condition during boot.
