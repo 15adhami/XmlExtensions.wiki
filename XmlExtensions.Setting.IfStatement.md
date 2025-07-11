@@ -1,7 +1,7 @@
 ```xml
 <Operation Class="XmlExtensions.Setting.IfStatement">
     <condition Class="XmlExtensions.Boolean.Something">
-        <!--XmlExtensions.Boolean patch here-->
+        <!--XmlExtensions.Boolean here-->
     </condition>
     <evalFrequency>default = Realtime</evalFrequency>
     <caseTrue> 
