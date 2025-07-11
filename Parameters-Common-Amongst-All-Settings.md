@@ -1,5 +1,5 @@
 ```xml
-<Operation Class="XmlExtensions.Setting.*">
+<li Class="XmlExtensions.Setting.*">
     <padAbove>default = 0</padAbove>
     <padBelow>default = 0</padBelow>
     <padLeft>default = 0</padLeft>
@@ -7,7 +7,7 @@
     <addDefaultSpacing>default = true</addDefaultSpacing>
     <showDimensions>default = false</showDimensions>
     <tag>default = null</tag>
-</Operation>
+</li>
 ```
 # Description
 There are several parameters which can be used in any setting available in XML Extensions. In order to reduce clutter and redundancy on the Wiki, all the shared parameters are shown here. These parameters are very useful and can greatly increase the ease of creating and customizing your settings menu.
