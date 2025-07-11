@@ -4,11 +4,11 @@
     <drawLine>default = false</drawLine>
     <splits>
         <li>default = 0.5</li>
-        <!--As many splits as you want-->
+        <!--As many splits as you want (incompatible with widths)-->
     </splits>
     <widths>
         default = null
-        <!--As many widths as you want-->
+        <!--As many widths as you want (incompatible with splits)-->
     </widths>
     <anchors>
         <li>default = Top</li>
