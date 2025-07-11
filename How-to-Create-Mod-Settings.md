@@ -40,7 +40,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
     <modId>exampleMod</modId> <!--Mod identifier, PackageID is standard-->    
     <label>Example Mod</label> <!-- This is what displays as your mod's name-->    
     <settings> <!--This is where you define what settings are in the settings menu-->
-        <li Class="XmlExtensions.Setting.Textbox"> <!--Can use any class from XmlExtensions.Setting-->
+        <li Class="XmlExtensions.Setting.Numeric"> <!--Can use any class from XmlExtensions.Setting-->
             <key>cost</key>
             <label>Recurve bow research cost</label>
             <defaultValue>500</defaultValue> <!--Can generally skip, but good to include again to avoid possible bugs-->
