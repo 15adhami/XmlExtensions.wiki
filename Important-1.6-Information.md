@@ -12,7 +12,7 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 
 # Additions
 
-* Added Color settings: Added `Setting.ColorEntry`, `Setting.ColorPanel`, `Setting.ColorWheel`, and `Setting.DrawColor`. They are used to get a color value from the user.
+* Added Color settings: Added `Setting.ColorEntry`, `Setting.ColorPanel`, `Setting.ColorWheel`, and `Setting.DrawColor`. They are used to get a color value from the user. `Setting.SetColor` can now accept keys to dynamically change colors.
 
 * Added `Setting.IfStatement`: Easily dynamically edit your settings menu by showing different settings based on given conditions. 
 
