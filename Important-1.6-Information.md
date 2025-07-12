@@ -23,3 +23,5 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 * `OptionalPatch` can now take as input a list of keys, so you can more easily perform operations that depend on multiple settings.
 
 * Added `<decimals>` parameter to `Setting.Numeric`. You can now choose whether to use integers or floats. Important: If you previously used this setting to input floats, you must go back and edit your menu to add this node. It defaults to 0, meaning it will only accept integers by default.
+
+With all these new additions, older settings such as `Setting.Group` also have much more use now.
