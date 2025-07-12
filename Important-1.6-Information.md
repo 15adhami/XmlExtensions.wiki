@@ -6,7 +6,7 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 
 * Major code refactor: I refactored almost the entire mod. I removed 40% of the codebase and re-wrote a large portion of the remainder. This mod previously patched the XML loader of RimWorld, which lead to compatibility issues with mods such as HAR, and would sometimes lead to errors. I removed all Harmony patches that affect the loader, so the mod is now just patch operations and UI code. It is very lightweight now and there should no longer be compatibility or stability issues.
 
-* Vanilla Mod Settings: Mod settings are now in the vanilla mod settings menu. The legacy menu is still available in the XML Extensions settings. The way this works is that XML Extensions will emit a Mod class for your mod during runtime, so that RimWorld will think your mod is a C# mod. This is highly compatible and will even work with mods that create custom mod options menus.
+* Vanilla Mod Settings: Mod settings are now in the vanilla mod settings menu. The legacy menu is still available in the XML Extensions settings. The way this works is that XML Extensions will emit a Mod class for your mod during runtime, so that RimWorld will treat your mod as a C# mod. This is highly compatible and will even work with mods that create custom mod options menus.
 
 * Removed advanced debugging and patch analyzer: Because XML Extensions no longer patches the loader, I removed the advanced debugging mode and the patch analyzer. I am not sure if anyone used these either way, but removing them greatly helps with maintenance. 
 
