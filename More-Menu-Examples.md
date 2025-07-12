@@ -1,3 +1,5 @@
+You can find as many examples as you want by going on the Workshop and searching for "XML Extensions" (keep the quotation marks in the search query).
+
 Here are some more examples:
 
 * [EPOE-Forked](https://github.com/15adhami/XmlExtensions/wiki/More-Menu-Examples#epoe-forked)
