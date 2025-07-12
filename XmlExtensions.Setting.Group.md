@@ -13,7 +13,7 @@
 
 It can also be used alongside `<padLeft>` and `<padRight>` to quickly make a column of a specific size. (See [here](https://github.com/15adhami/XmlExtensions/wiki/Parameters-Common-Among-All-Settings)).
 
-Another use for it is to help organize and group settigns in `SplitColumn` with the `Aligned` anchor. It will group together multiple settings, and the `SplitColumn` will treat the whole group as a single setting when computing the alignment.
+Another use for it is to help organize and group settings in `SplitColumn` with the `Aligned` anchor. It will group together multiple settings, and the `SplitColumn` will treat the whole group as a single setting when computing the alignment.
 
 
 # Parameters
