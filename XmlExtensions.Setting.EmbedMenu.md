@@ -8,7 +8,7 @@
 
 Normally you do not need to give a `defName` to your SettingsMenuDef because XML Extensions automatically will assign one to it. But if you plan to use `Setting.EmbedMenu`, you should manually give each menu a different `defName`.
 
-Make sure only one of your `SettingsMenuDefs` has a `label`, otherwise they will all appear under the Mod settings menu as well.
+Make sure only one of your `SettingsMenuDefs` has a `label`, otherwise they will all appear under the Mod settings menu.
 
 # Parameters
 * `string menu`: The defName of the SettingsMenuDef you want to display the settings of.
