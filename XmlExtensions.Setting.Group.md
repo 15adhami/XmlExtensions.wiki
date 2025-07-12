@@ -2,7 +2,7 @@
 <li Class="XmlExtensions.Setting.Group">
     <tag>default = null</tag>
     <settings>
-        <li Class="XmlExtensions.Setting.Something">
+        <li Class="XmlExtensions.Setting.*">
         </li>
         <!--As many settings as you want-->
     </settings>
