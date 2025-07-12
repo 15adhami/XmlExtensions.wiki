@@ -15,7 +15,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.SwitchSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). You may give a key, and depending on the value of that key, it will display a different set of settings.
+`XmlExtensions.Setting.SwitchSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It is similar to a switch-case block in programming. You give a key, and depending on the value of that key, it will display a different set of settings with a matching value.
 
 This is a generalization of `XmlExtensions.Setting.ToggleableSettings`.
 
