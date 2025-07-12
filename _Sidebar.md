@@ -2,6 +2,7 @@
 [Patch Operations](https://github.com/15adhami/XmlExtensions/wiki/Patch-Operations)<br>
 [Debugging Tools](https://github.com/15adhami/XmlExtensions/wiki/Debugging-Tools)<br>
 
+1.6 Update:
 [Important 1.6 Information](https://github.com/15adhami/XmlExtensions/wiki/Important-1.6-Information)
 
 
