@@ -149,7 +149,6 @@ C#:<br>
 
 **UI:**<br>
 [Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
-[Setting.DisplayMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayMenu)<br>
 [Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
 [Setting.DrawColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawColor)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
