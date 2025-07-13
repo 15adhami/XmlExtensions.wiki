@@ -43,8 +43,6 @@ These are the operations that you may place into `<valueOperations>`:
 
 * `XmlExtensions.UseSettingsExternal`
 
-* `XmlExtensions.DefDatabaseCreateVariable` (Only works when applied in-game)
-
 * `XmlExtensions.ApplyAction` (Only if the action has an output)
 
 # Example
