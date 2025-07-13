@@ -18,16 +18,11 @@ It is especially useful in scenarios where the presence of certain parent nodes 
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
 
-* `compare = Name`: Determines how to compare existing nodes against those in `<value>`. Accepts:
-
-Name — compares only the node names.
-
-InnerText — compares only inner text (useful for lists like `<li>` elements).
-
-Both — compares both name and inner text.
-
-
-Nodes with child elements are always compared by name.
+* `compare = Name`: Determines how to compare existing nodes against those in `<value>`. Accepts:<br>
+Name — compares only the node names.<br>
+InnerText — compares only inner text (useful for lists like `<li>` elements).<br>
+Both — compares both name and inner text.<br>
+Nodes with child elements are always compared by name.<br>
 
 * `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
