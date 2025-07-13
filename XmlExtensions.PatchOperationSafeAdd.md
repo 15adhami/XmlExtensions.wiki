@@ -26,12 +26,9 @@ Nodes with child elements are always compared by name.<br>
 
 * `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
-* `int safetyDepth = -1`: The maximum depth (relative to the target node) at which to check for existing duplicates.
-
-If negative, checks all descendants.
-
-If 0, only the direct children of the target node are checked.
-
+* `int safetyDepth = -1`: The maximum depth (relative to the target node) at which to check for existing duplicates.<br>
+If negative, checks all descendants.<br>
+If 0, only the direct children of the target node are checked.<br>
 If positive, checks up to that many levels deep.
 
 * `XmlContainer value`: The XML content to add to the target node(s). Each child node inside `<value>` is processed independently.
