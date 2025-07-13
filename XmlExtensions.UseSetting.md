@@ -23,7 +23,7 @@ If you want the value of the setting to be editable by the user, you must create
 
 * `string defaultValue`: The default value of the mod setting. You MUST supply a value here, even if you already did in `XmlExtensions.CreateSettings`.
 
-* `string brackets = {}`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable.
+* `string brackets = {}`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable. Primarily used when you want to use the value within the name of an XML node itself (example: <(yourKey)></(yourKey)>)
 
 * `XmlContainer apply`: The patch operations in this container will be run, after replacing all occurrences of the variable with the value stored in the mod setting.
 
