@@ -13,9 +13,13 @@
 This operation can be useful if a Def has multiple `<comps>` nodes defined; this operation can delete the extra nodes and combine the children into one node (see example).
  
 # Parameters
-* `string xpath`: The xpath of the node you want to delete duplicates of.
+* `string xpath`: The xpath of the node you want to add the nodes in `value` to.
 
-* `compare = Name`: Defines how the patch operation determines when two nodes are duplicates of each other. Can be set to `Name`, `InnerText`, or `Both`. Nodes with children only have can only have their names compared. If set to `Name`, then only the name of the nodes are compared. If set to `InnerText`, then only the inner text contained in the nodes must be equal (can be useful when used on a list, since every node has the name `li`). When set to `Both`, then both the name and the inner text of the nodes must be the same.
+* `compare = Name`: Determines how to compare existing nodes against those in `<value>`. Accepts:<br>
+Name — compares only the node names.<br>
+InnerText — compares only inner text (useful for lists like `<li>` elements).<br>
+Both — compares both name and inner text.<br>
+Nodes with child elements are always compared by name.<br>
 
 * `bool checkAttributes = false`: If set to `true`, then the nodes must have matching attributes in addition to satisfying the condition defined by `compare`.
 
