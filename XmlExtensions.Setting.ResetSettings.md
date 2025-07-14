@@ -11,7 +11,7 @@
 # Description
 `XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that resets the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear.
 
-If you want extra control over the size of the button or what other functionality it can does when pressed, then you should instead use `Setting.Button`.
+If you want extra control over the size of the button or what other functionality it does when pressed, then you should instead use `Setting.Button`.
 
 The default height of this setting, not including any extra spacing, is 30px.
 
