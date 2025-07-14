@@ -3,12 +3,13 @@
     <label>default = Reset Settings</label>
     <confirm>default = true</confirm>
     <keys>default = null</keys>
+    <values>default = null</values>
     <message>default = null</message>
     <tKeyMessage>default = null</tKeyMessage>
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that resets the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear. If you want to set settings to a specific value, use [XmlExtensions.Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions) along with [XmlExtensions.Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting).
+`XmlExtensions.Setting.ResetSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a button that resets the settings of your mod back to default. You may choose to reset specific settings, or all of them. You may also choose whether a confirmation message should appear.
 
 The default height of this setting, not including any extra spacing, is 30px.
 
@@ -18,6 +19,8 @@ The default height of this setting, not including any extra spacing, is 30px.
 * `bool confirm = true`: If this is true, a confirmation dialog will appear when the button is pressed.
 
 * `List<string> keys = null`: The list of settings that will be reset to default when this button is pressed. If this is null, then it will reset every setting.
+
+* `List<string> values = null`: If provided, then the provided keys will be set to the provided settings. The number of provided keys must match the number of provided values.
 
 * `string message = null`: This is the message that will be displayed in the confirmation dialogue. If not provided, the default message will be "Are you sure?"
 
@@ -39,5 +42,21 @@ The default height of this setting, not including any extra spacing, is 30px.
     <keys>
         <li>someKey</li>
     </keys>
+</li>
+```
+
+3. Setting keys to specific values:
+```xml
+<li Class="XmlExtensions.Setting.ResetSettings">
+    <label>Apply Preset</label>
+    <confirm>false</confirm>
+    <keys>
+        <li>key1</li>
+        <li>key2</li>
+    </keys>
+    <values>
+        <li>value1</li>
+        <li>value2</li>
+    </values>
 </li>
 ```
