@@ -8,3 +8,6 @@
 
 # Parameters
 * `string url`: The URL of the webpage to navigate to.
+
+# Example
+An example use for this action is to use it along with `Setting.DrawImage` or `Setting.Text` to open your mod's GitHub or Wiki.
