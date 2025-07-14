@@ -4,6 +4,9 @@
     <scale>default = null</scale>
     <dimensions>default = null</dimensions>
     <anchor>default = Middle</anchor>
+    <actions>
+        default = null
+    </actions>
 </li>
 ```
 # Description
@@ -17,6 +20,8 @@
 * `Vector2 dimensions = null`: If provided, will forcibly draw the image with these set dimensions. Cannot be used along with `scale`. For example, setting this to (16,16) will draw the image 16px by 16px.
 
 * `string anchor = Middle`: Can be `Left`, `Right`, or `Middle`. Defines where the image will be drawn.
+
+* `List<ActionContainer> actions = null`: When the image is clicked, the provided actions will be run.
 
 # Example
 1. This example draws the peace talks quest icon to the settings window.
