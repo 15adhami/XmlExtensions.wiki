@@ -6,6 +6,9 @@
     <border>default = 2</border>
     <anchor>default = Middle</anchor>
     <tooltip>default = null</tooltip>
+    <actions>
+        default = null
+    </actions>
 </li>
 ```
 # Description
@@ -23,6 +26,8 @@
 * `Anchor anchor = Middle`: The position to anchor the square. Can be `Left`, `Middle`, or `Right`.
 
 * `string tooltip = null`: The tooltip that will be displayed if the mouse is hovered over the square.
+
+* `List<ActionContainer> actions = null`: When the image is clicked, the provided actions will be run.
 
 # Example
 Creating a color selection panel, the DrawColor is the colored square at the bottom of the left column:
