@@ -15,7 +15,7 @@ An example use for this action is to use it along with `Setting.DrawImage` or `S
 
 ```xml
 <li Class="XmlExtensions.Setting.SetColor">
-	<color>(0, 102, 204)</color>
+    <color>(0, 102, 204)</color>
 </li>
 <li Class="XmlExtensions.Setting.Text">
     <text>Wiki Link</text>
