@@ -33,5 +33,5 @@
 
 * `bool onlyOneOfTypeAllowed = false`: Whether or not the user can open two of the same menu by pressing the button again. If `absorbInputAroundWindow` is true, then this parameter doesn't matter since it would be impossible to press the button twice.
 
-* `List<SettingContainer> settings`: The list of settings to display in the window. If you provided a defName in `menu`, you can skip this.
+* `List<SettingContainer> settings`: The list of settings to display in the window. Ignored if you provided a defName in `menu`.
 
