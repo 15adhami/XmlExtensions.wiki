@@ -43,7 +43,7 @@ Next, you need to give the user a way to edit the setting via a settings menu. A
         <li Class="XmlExtensions.Setting.Numeric"> <!--Can use any class from XmlExtensions.Setting-->
             <key>cost</key>
             <label>Recurve bow research cost</label>
-            <defaultValue>500</defaultValue>
+            <defaultValue>500</defaultValue> <!--You should repeat the defaultValue here to ensure no possible bugs-->
         </li>
     </settings>
 </XmlExtensions.SettingsMenuDef>
