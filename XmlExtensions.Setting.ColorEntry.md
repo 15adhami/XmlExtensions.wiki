@@ -22,7 +22,7 @@
 * `bool colorLabels = false`: If `true`, then the labels will be their respective color. ("R:" will be colored red, for example)
 
 # Example
-Creating a color selection panel, the ColorEntry is the collection of three textboxes in the left column:
+Creating a color selection panel, the ColorEntry is the collection of three textboxes in the left column: (you can also add an Action.DisplayWindow to the DrawColor so it opens a popup window with a color selection panel for that particular color when clicked; this can be copied repeatedly to get an entire custom palette from the user)
 ![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
 
 The code:
