@@ -30,7 +30,7 @@
 * `List<ActionContainer> actions = null`: When the image is clicked, the provided actions will be run.
 
 # Example
-Creating a color selection panel, the DrawColor is the colored square at the bottom of the left column:
+Creating a color selection panel, the DrawColor is the colored square at the bottom of the left column: (you can also add an `Action.DisplayWindow` so clicking the `DrawColor` opens a popup window with a color selection panel for that particular color, this can be copied repeatedly to get an entire custom palette from the user)
 ![image](https://github.com/user-attachments/assets/a0f1a40a-504b-4eff-bf62-c2503a84de0c)
 
 The code:
