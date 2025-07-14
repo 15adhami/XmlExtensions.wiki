@@ -148,8 +148,7 @@ C#:<br>
 [Setting.Textbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Textbox)<br>
 
 **UI:**<br>
-[Setting.ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ApplyActions)<br>
-[Setting.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DisplayWindow)<br>
+[Setting.Button](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Button)<br>
 [Setting.DrawColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawColor)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
 [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
@@ -175,7 +174,12 @@ C#:<br>
 <details close>
 <summary>Action</summary>
 
+[Action.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.DisplayWindow)<br>
+[Action.Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.Log)<br>
+[Action.OpenURL](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.OpenURL)<br>
+[Action.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ResetSettings)<br>
 [Action.RestartGame](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.RestartGame)<br>
+[Action.SetActiveMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetActiveMenu)<br>
 [Action.SetSetting](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.SetSetting)
 </details>
 <details close>
