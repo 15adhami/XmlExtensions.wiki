@@ -8,6 +8,9 @@
     <keys>
         default = null
     </keys>
+    <actions>
+        default = null
+    </actions>
 </li>
 ```
 # Description
@@ -26,7 +29,9 @@ The height of this setting depends on `font` and how many lines the text will be
 
 * `string xpath = null`: If this is provided, then the text that is displayed will be the text contained in the node that this xpath is pointing to.
 
-* `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` are replaced by their values in real-time. 
+* `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` are replaced by their values in real-time.
+
+* `List<ActionContainer> actions = null`: When the text is clicked, the provided actions will be run. 
 
 # Example
 
