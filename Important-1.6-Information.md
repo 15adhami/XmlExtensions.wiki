@@ -14,6 +14,8 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 
 * Added Color settings: Added `Setting.ColorEntry`, `Setting.ColorPanel`, `Setting.ColorWheel`, and `Setting.DrawColor`. They are used to get a color value from the user. `Setting.SetColor` can now accept keys to dynamically change colors.
 
+* Added many more actions: `Action.DisplayWindow`, `Action.OpenURL`, `Action.ResetSettings`, `Action.SetActiveMenu`, and `Action.Log`. Actions can now be applied in many more places, such as `Setting.Text` and `Setting.DrawImage`.
+
 * Added `Setting.IfStatement`: Easily dynamically edit your settings menu by showing different settings based on given conditions. 
 
 * Added new parameters to `SplitColumn` and `SplitColumns` that greatly ease aligning settings between columns.
