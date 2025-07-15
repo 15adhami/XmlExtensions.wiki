@@ -42,7 +42,7 @@ This operation:
 
 * `CheckAttributes`: Whether attributes must match when comparing. Can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
 
-* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. Can be used in the same Operations as `Compare`. (see Example 2).
+* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. Can be used in the same Operations as `Compare`. (see Example 3).
 
 # Example
 
@@ -61,23 +61,7 @@ This operation:
 </Operation>
 ```
 
-2. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular nested `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
-```xml
-<Operation Class="XmlExtensions.HybridPatch">
-    <xpath>path/to/node</xpath>
-    <value>
-        <someList Operation="Safe"> <!--add someList if it does not exist yet-->
-            <li Operation="Safe" Compare="InnerText" XPathLocal="label"> <!--Only add new li node if one does not yet exist with label="someLabel"-->
-                <label Operation="Safe">someLabel</label> <!--Do not do anything to the label-->
-                <value Operation="Replace">4</value> <!--Replace the value-->
-            </li>
-        </someList>
-        <nodeA Operation="AddOrReplace">30</nodeA> <!--Perform AddOrReplace on nodeA-->
-    </value>
-</Operation>
-```
-
-3. Using `HybridPatch` it is easy to update an entire Def however you want, with just a single patch. Just point the `xpath` to the Def itself, then define your desired changes in `value`. It is faster to run a single `HybridPatch` than it is to call many individual patch operations, and requires fewer lines of XML code:
+2. Using `HybridPatch` it is easy to update an entire Def however you want, with just a single patch. Just point the `xpath` to the Def itself, then define your desired changes in `value`. It is faster to run a single `HybridPatch` than it is to call many individual patch operations, and requires fewer lines of XML code:
 
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
@@ -95,6 +79,22 @@ This operation:
         <comps Operation="Safe">
             <li Class="CustomCompClass"/> <!--Defaults to always Add CustomComp-->
         </comps>
+    </value>
+</Operation>
+```
+
+3. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular nested `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
+```xml
+<Operation Class="XmlExtensions.HybridPatch">
+    <xpath>path/to/node</xpath>
+    <value>
+        <someList Operation="Safe"> <!--Add someList if it does not exist yet-->
+            <li Operation="Safe" Compare="InnerText" XPathLocal="label"> <!--Only Add new li node if one does not yet exist with label="someLabel"-->
+                <label Operation="Safe">someLabel</label> <!--Do not do anything to the label-->
+                <value Operation="Replace">4</value> <!--Replace the value-->
+            </li>
+        </someList>
+        <nodeA Operation="AddOrReplace">30</nodeA> <!--Perform AddOrReplace on nodeA-->
     </value>
 </Operation>
 ```
