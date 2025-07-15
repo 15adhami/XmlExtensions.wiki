@@ -46,7 +46,7 @@ This operation:
 
 # Example
 
-1. In this example we perform `PatchOperationSafeAdd`, `PatchOperationSafeReplace`, and `PatchOperationSafeRemove` with a single `HybridPatch` call. 
+1. In this example we perform `PatchOperationAdd`, `PatchOperationSafeAdd`, `PatchOperationSafeReplace`, and `PatchOperationSafeRemove` with a single `HybridPatch` call. 
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
     <xpath>Defs/SomeDef[defName="nameOfDef"]</xpath>
