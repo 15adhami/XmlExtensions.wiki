@@ -16,7 +16,7 @@ This operation:
 
 * Lets you control how each node behaves via inline attributes
 
-* Supports nested structure-aware logic
+* Supports nested logic
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
