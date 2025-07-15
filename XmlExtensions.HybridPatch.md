@@ -77,7 +77,7 @@ This operation:
 </Operation>
 ```
 
-3. Using `HybridPatch`, it is easy to update an entire Def however you want, with just a single patch. Just point the `xpath` to the Def itself, then define your desired changes in `value`. It is faster to run a single `HybridPatch` than to call many individual patch operations, and requires fewer lines of XML code:
+3. Using `HybridPatch`, it is easy to update an entire Def however you want, with just a single patch. Just point the `xpath` to the Def itself, then define your desired changes in `value`. It is faster to run a single `HybridPatch` than it is to call many individual patch operations, and requires fewer lines of XML code:
 
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
