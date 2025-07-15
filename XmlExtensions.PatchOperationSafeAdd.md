@@ -14,6 +14,8 @@
 `XmlExtensions.PatchOperationSafeAdd` functions similarly to `PatchOperationAdd`, but with an added compatibility safeguard: it checks whether the nodes specified in `<value>` already exist in the target node selected by `<xpath>`. If a matching node is found, it is skipped, avoiding duplication. This makes SafeAdd much more compatible when used with other mods
 
 It is especially useful in scenarios where the presence of certain parent nodes (like `<comps>`) isn't guaranteed. SafeAdd will create those parent nodes as needed before adding the desired content.
+
+This operation is included in [HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
