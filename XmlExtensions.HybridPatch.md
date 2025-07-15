@@ -35,14 +35,14 @@ This operation:
 `SafeRemove`: Remove only if already present.<br>
 `Safe`: If no matching node is found, add it and process children. If it exists, skip this node but process its children.<br>
 
-* `Compare`: Used to control how nodes are matched when usig `Replace`, `Remove`, `SafeAdd`, `SafeReplace`, `SafeRemove`, and `Safe`. Can be selected from the following list:<br>
+* `Compare`: Used to control how nodes are matched when using `Replace`, `Remove`, `SafeAdd`, `SafeReplace`, `SafeRemove`, and `Safe`. Can be selected from the following list:<br>
 `Name`: Compare based on node name only (default)<br>
 `InnerText`: Compare based on the value inside the node.<br>
 `Both`: Node name and inner text must both match.<br>
 
 * `CheckAttributes`: Whether attributes must match when comparing. Can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
 
-* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. (see Example 2).
+* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. Can be used in the same Operations as `Compare`. (see Example 2).
 
 # Example
 
