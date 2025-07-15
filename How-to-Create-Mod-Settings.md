@@ -99,7 +99,7 @@ Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wi
 </XmlExtensions.SettingsMenuDef>
 ```
 
-# Dynamically Edit Settings
+# Dynamically Edit Your Menu
 Because the settings menus are stored as normal Defs, you may apply patches to them. Using the patches from XML Extensions, it is possible to create fairly complex settings menus that are also very mod-compatible. You can use [ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach), for example, to automatically add settings for every AbilityDef.
 
 In this example, we will display the text "Royalty active" above the "Reset Settings" button if the DLC is currently active:
