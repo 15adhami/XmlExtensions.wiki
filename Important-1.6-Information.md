@@ -12,6 +12,8 @@ Please get in touch with me if you find a bug or have a suggestion, even if it i
 
 # Additions
 
+* Added [HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch), a very powerful and flexible patch operation that generalizes and supersedes many other operations by allowing you to define mixed behavior for individual nodes. Reduces patch count, is faster, and allows for more complex and nuanced patching.
+
 * Added Color settings: Added `Setting.ColorEntry`, `Setting.ColorPanel`, `Setting.ColorWheel`, and `Setting.DrawColor`. They are used to get a color value from the user. `Setting.SetColor` can now accept keys to dynamically change colors.
 
 * Added many more actions: `Action.DisplayWindow`, `Action.OpenURL`, `Action.ResetSettings`, `Action.SetActiveMenu`, and `Action.Log`. Actions can now be applied in many more places, such as `Setting.Text` and `Setting.DrawImage`.
