@@ -93,7 +93,7 @@ This operation:
             </listA>
         </nodeB>
         <comps Operation="Safe">
-            <li Class="CustomCompClass"/> <!--Always Add CustomComp-->
+            <li Class="CustomCompClass"/> <!--Defaults to always Add CustomComp-->
         </comps>
     </value>
 </Operation>
