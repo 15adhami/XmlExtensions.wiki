@@ -76,3 +76,25 @@ This operation:
     </value>
 </Operation>
 ```
+
+3. Using `HybridPatch`, it is easy to update an entire Def however you want, with just a single patch. Just point the `xpath` to the Def itself, then define your desired changes in `value`:
+
+```xml
+<Operation Class="XmlExtensions.HybridPatch">
+    <xpath>Defs/SomeDef[defName="nameOfDef"]</xpath>
+    <value>
+        <nodeA Operation="SafeAdd">10</nodeA>
+        <nodeB Operation="Safe">
+            <nodeC Operation="Safe">
+                <nodeD Operation="SafeRemove"/>
+            </nodeC>
+            <listA Operation="Safe">
+                <li Operation="SafeAdd" Compare="InnerText">text</li>
+            </listA>
+        </nodeB>
+        <comps Operation="Safe">
+            <li Class="CompClass" Operation="Add"/>
+        </comps>
+    </value>
+</Operation>
+```
