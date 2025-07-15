@@ -8,11 +8,15 @@
 ```
 
 # Description
-`XmlExtensions.HybridPatch` is a powerful patch operation type that generalizes many of the other patch operations by allowing you to mix-and-match different operations.
+`XmlExtensions.HybridPatch` is a very powerful and flexible patch operation that generalizes many other operations by allowing you to define mixed behavior for individual nodes — all in one XML operation.
 
-When using `XmlExtensions.HybridPatch`, you can decide how to individually merge each node and have additional flexibility when compared to the standard counterparts. This is done by adding attributes to each node to describe your intended behavior. This operation is best understood by looking at a few examples.
+This operation:
 
-`XmlExtensions.HybridPatch` allows you to coalesce multiple patches into a single operation, which reduces line count and the amount of time it takes your patches to run.
+* Reduces patch count and improves performance
+
+* Lets you control how each node behaves via inline attributes
+
+* Supports nested structure-aware logic
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
