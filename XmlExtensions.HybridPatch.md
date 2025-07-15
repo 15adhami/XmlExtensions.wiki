@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.HybridPatch">
     <xpath></xpath>
     <value>
-        <!--XmlNodes here-->
+        <!--XmlNodes with Operation attributes-->
     </value>
 </Operation>
 ```
@@ -25,27 +25,24 @@ This operation:
 
 ## Attributes:
 
-* `Operation`: Determines which operation is applied to the node. Can be selected from the following list:<br>
-`Add`: The node will always be added.<br>
-`Replace`: The matching node will be replaced with the one given.<br>
-`Remove`: The matching node is removed.<br>
-`AddOrReplace`: If a matching node is found then it is replaced with the given, otherwise the node is added.<br>
-`SafeAdd`: The node is added if there is no match.<br>
-`SafeReplace`: If a matching node is found, then the node is replaced with the one given.<br>
-`SafeRemove`: If a matching node is found, it is removed.<br>
-`Safe`: Safety check from `Safe` operations. If there is no matching node, then the node is added and the children are considered next. If there is a match, then nothing happens and the children are checked next.<br>
-If no `Operation` is given, it will default to `Add`.
+* `Operation`: Specifies the patch logic to use. Defaults to `Add` if omitted. Can be selected from the following list:<br>
+`Add`: Always add the node.<br>
+`Replace`: Replace the matching node.<br>
+`Remove`: Remove the matching node.<br>
+`AddOrReplace`: Replace if found, otherwise add.<br>
+`SafeAdd`: Add only if not already present.<br>
+`SafeReplace`: Replace only if already present.<br>
+`SafeRemove`: Remove only if already present.<br>
+`Safe`: If no matching node is found, add it and process children. If it exists, skip this node but process its children.<br>
 
-* `Compare`: Determines how nodes are compared in `Replace`, `Remove`, `SafeAdd`, `SafeReplace`, `SafeRemove`, and `Safe`. Can be selected from the following list:<br>
-`Name`: Nodes are compares by their names.<br>
-`InnerText`: Nodes are compared by what value they store (useful for `<li>` nodes)<br>
-`Both`: Nodes are compared by their names and the value they contain.<br>
-If not provided, defaults to `Name`.
+* `Compare`: Used to control how nodes are matched when usig `Replace`, `Remove`, `SafeAdd`, `SafeReplace`, `SafeRemove`, and `Safe`. Can be selected from the following list:<br>
+`Name`: Compare based on node name only (default)<br>
+`InnerText`: Compare based on the value inside the node.<br>
+`Both`: Node name and inner text must both match.<br>
 
-* `CheckAttributes`: Determines whether the nodes need to have additionally have matching attributes. 
-can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
+* `CheckAttributes`: Whether attributes must match when comparing. Can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
 
-* `XPathLocal`: Changes the nodes that are being compared to to one of the children nodes. Can be used in the same Operations as `Compare`. By default, only the immediate node is checked. The input is a local xpath (see examples).
+* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. (see examples).
 
 # Example
 
@@ -64,7 +61,7 @@ can be used in the same Operations as `Compare`. Can be `True` or `False`. By de
 </Operation>
 ```
 
-2. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
+2. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular nested `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
     <xpath>path/to/node</xpath>
