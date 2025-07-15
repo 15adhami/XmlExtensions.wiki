@@ -14,6 +14,8 @@
 `XmlExtensions.PatchOperationSafeAddOrReplace` behaves like `PatchOperationAddOrReplace`, but includes the additional safety checks used in `PatchOperationSafeAdd`. It performs a "safe merge": for each node in `<value>`, if an equivalent node already exists in the target node (based on the configured comparison), it will be replaced. If no such node exists, it will be added.
 
 This operation is especially useful when you want to override or inject data into deeply nested structures—like `<statBases>` or `<comps>`—without blindly overwriting existing content.
+
+This operation is included in [HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
