@@ -83,17 +83,17 @@ This operation:
 <Operation Class="XmlExtensions.HybridPatch">
     <xpath>Defs/SomeDef[defName="nameOfDef"]</xpath>
     <value>
-        <nodeA Operation="SafeAdd">10</nodeA>
+        <nodeA Operation="SafeAdd">10</nodeA> <!--Add nodeA if it does not exist-->
         <nodeB Operation="Safe">
             <nodeC Operation="Safe">
-                <nodeD Operation="SafeRemove"/>
+                <nodeD Operation="SafeRemove"/> <!--Remove nodeD if it exists-->
             </nodeC>
             <listA Operation="Safe">
-                <li Operation="SafeAdd" Compare="InnerText">text</li>
+                <li Operation="SafeAdd" Compare="InnerText">text</li> <!--Add list element "text" if it does not yet exist-->
             </listA>
         </nodeB>
         <comps Operation="Safe">
-            <li Class="CustomCompClass" Operation="Add"/>
+            <li Class="CustomCompClass"/> <!--Always Add CustomComp-->
         </comps>
     </value>
 </Operation>
