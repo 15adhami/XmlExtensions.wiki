@@ -1,6 +1,6 @@
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
-    <xpath></xpath
+    <xpath></xpath>
     <value>
         <!--XmlNodes here-->
     </value>
