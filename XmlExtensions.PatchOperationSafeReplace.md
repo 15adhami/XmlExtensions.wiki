@@ -21,6 +21,8 @@ If no match is found, nothing is changed.
 
 
 This operation is useful when you want to override parts of deeply nested structures only if they already exist, without risking unintended additions.
+
+This operation is included in [HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
