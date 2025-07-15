@@ -68,7 +68,7 @@ This operation:
     <value>
         <someList Operation="Safe"> <!--add someList if it does not exist yet-->
             <li Operation="Safe" Compare="InnerText" XPathLocal="innerNode1"> <!--Only add new li node if one does not yet exist with label="someLabel"-->
-                <label Operation="Safe">someLabel</label> <!--Do not do anything if it exists-->
+                <label Operation="Safe">someLabel</label> <!--Do not do anything to the label-->
                 <value Operation="Replace">4</value> <!--Replace the value-->
             </li>
         </someList>
