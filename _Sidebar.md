@@ -49,6 +49,7 @@ C#:<br>
 [PatchOperationAttributeRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeRemove)<br>
 [PatchOperationAttributeSet](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAttributeSet)<br>
 [PatchOperationCopy](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationCopy)<br>
+[PatchOperationEditString](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationEditString)<br>
 [PatchOperationInsert](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationInsert)<br>
 [PatchOperationMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationMath)<br>
 [PatchOperationRemove](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationRemove)<br>
