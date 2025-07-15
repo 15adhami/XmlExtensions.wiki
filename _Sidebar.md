@@ -41,6 +41,7 @@ C#:<br>
 <summary>Patch Operations</summary>
 
 [ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch)<br>
+[HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch)<br>
 [PatchOperationAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAdd)<br>
 [PatchOperationAddModExtension](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddModExtension)<br>
 [PatchOperationAddOrReplace](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationAddOrReplace)<br>
