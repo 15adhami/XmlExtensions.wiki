@@ -42,7 +42,7 @@ This operation:
 
 * `CheckAttributes`: Whether attributes must match when comparing. Can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
 
-* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. (see examples).
+* `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. (see Example 2).
 
 # Example
 
