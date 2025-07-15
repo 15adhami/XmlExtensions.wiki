@@ -10,6 +10,8 @@
 ```
 # Description
 `XmlExtensions.PatchOperationAddOrReplace` is a patch operation that does the same thing as `PatchOperationAdd`, but if the node in `value` already exists within the node given by the xpath, then it replaces that node instead.
+
+This operation is included in [HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch).
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
