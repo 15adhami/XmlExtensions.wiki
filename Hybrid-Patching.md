@@ -134,14 +134,14 @@ Now, let's look at what happens when try a few possible different Operations:
 <statBases> <!--Because the statBases node was already there, we recurse-->
     <SomeStat>20</SomeStat> <!--This is now 20-->
     <AnotherStat>15</AnotherStat> <!--AnotherStat was added-->
-    <!--Any other stats are still there-->
+    <!--Any other stats are still here-->
 </statBases>
 
 <!--Outcome of SafeAdd-->
 <statBases> <!--Because the statBases node was already there, nothing happens and we do not go deeper-->
     <SomeStat>10</SomeStat> <!--This is still 10-->
     <!--AnotherStat was not added, since no recursion happened-->
-    <!--Any other stats are still there-->
+    <!--Any other stats are still here-->
 </statBases>
 
 <!--Outcome of AddOrReplace-->
