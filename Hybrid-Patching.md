@@ -117,7 +117,6 @@ Let's look at the above example again, but with exchanging "Safe" in `statBases`
 </statBases>
 ...
 ```
-<br>
 Since we are not using "Safe", after applying the "SafeAdd" on the `<statBases>` node, the operation will add all children nodes directly, resulting in:
 ```xml
 <SomeDef>
