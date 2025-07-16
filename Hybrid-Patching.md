@@ -48,7 +48,7 @@ To achieve this patch, we will need to apply a series of operations:
         <category>category2</category>
     </value>
 </Operation>
-```
+
 <!--Replace SomeStat-->
 <Operation Class="PatchOperationReplace">
     <xpath>Defs/SomeDef[defName="someDef"]/statBases/SomeStat</xpath>
@@ -64,7 +64,7 @@ To achieve this patch, we will need to apply a series of operations:
         <AnotherStat>15</AnotherStat>
     </value>
 </Operation>
-
+```
 <!--Add comps if it does not exist yet, then add the CustomComp along with its children-->
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/SomeDef[defName="someDef"]</xpath>
