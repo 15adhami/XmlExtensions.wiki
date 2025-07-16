@@ -105,7 +105,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
 ```
 This operation is shorter and easier to read, and will be faster because there are fewer xpath lookups. 
 
-## "Safe" vs "SafeAdd"/"SafeRemove"
+## Safe vs SafeAdd/SafeRemove
 It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary, if you want to use more operations within a node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply end after performing the operation.<br>
 Let's look at the above example again, but with exchanging "Safe" in `statBases` with different Operations. We already know the outcome of using "Safe", so lets look at what happens if we instead did "SafeAdd":
 ```xml
