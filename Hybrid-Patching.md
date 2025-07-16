@@ -12,7 +12,7 @@ The most basic use of this operation is to combine multiple patch operations whi
     <statBases>
         <SomeStat>10</SomeStat> <!--Want to replace this with 20-->
         <!--Want to add <AnotherStat> with value of 15 if it does not exist-->
-        <!--Other stats may still be here-->
+        <!--Other stats may be here-->
     </statBases>
     <comps> <!--Assume that this may or may not exist-->
         <!--Want to add a CustomComp-->
