@@ -57,7 +57,7 @@ The code:
                 <spacing>8</spacing>
             </li>
             <li Class="XmlExtensions.Setting.DrawColor">
-                <key>colorKey</key>
+                <key>colorKey</key> <!--Draw selected color-->
                 <tooltip>Selected Color</tooltip>
             </li>
         </li>
