@@ -40,6 +40,7 @@ In this case, we want to change the `category`, replace the value of `SomeStat`,
 <br>
 To achieve this patch, we will need to apply a series of operations:
 ```xml
+
 <!--Replace the category-->
 <Operation Class="PatchOperationReplace">
     <xpath>Defs/SomeDef[defName="someDef"]/category</xpath>
