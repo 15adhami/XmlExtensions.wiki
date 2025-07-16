@@ -106,7 +106,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
 This operation is shorter and easier to read, and will be faster because there are fewer xpath lookups. 
 
 ## "Safe" vs "SafeAdd"/"SafeRemove"
-It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary, if you want to use more operations within the node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply end after perforing the operation.<br>
+It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary, if you want to use more operations within a node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply end after performing the operation.<br>
 Let's look at the above example again, but with exchanging "Safe" in `statBases` with different Operations. We already know the outcome of using "Safe", so lets look at what happens if we instead did "SafeAdd":
 ```xml
 ...
@@ -128,22 +128,22 @@ Since we are not using "Safe", after applying the "SafeAdd" on the `<statBases>`
     ...
 </SomeDef>
 ```
-Now, let's look at what happens when try a few possible Operations:
+Now, let's look at what happens when try a few possible different Operations:
 ```xml
 <!--Outcome of Safe-->
 <statBases> <!--Because the statBases node was already there, we recurse-->
     <SomeStat>20</SomeStat> <!--This is now 20-->
-    <AnotherStat>15</AnotherStat><!--AnotherStat was added-->
+    <AnotherStat>15</AnotherStat> <!--AnotherStat was added-->
 </statBases>
 
 <!--Outcome of SafeAdd-->
-<statBases> <!--Because the statBases node was already there, nothing happens-->
+<statBases> <!--Because the statBases node was already there, nothing happens and we do not go deeper-->
     <SomeStat>10</SomeStat> <!--This is still 10-->
     <!--AnotherStat was not added, since no recursion happened-->
 </statBases>
 
 <!--Outcome of AddOrReplace-->
-<statBases> <!--Whether or not the statBases node is there, we add/replace it with node we gave it (the entire thing)-->
+<statBases> <!--Whether or not the statBases node is there, we always add/replace it with node we gave it (the entire thing)-->
     <SomeStat Operation="Replace">20</SomeStat> <!--The entire node (including all attributes) is replaced-->
     <AnotherStat Operation="Replace">15</AnotherStat> <!--The entire node (including all attributes) is replaced-->
     <!--Any other stats that were here originally are gone, since we replace the entire <statBases> node-->
@@ -156,4 +156,4 @@ Now, let's look at what happens when try a few possible Operations:
     <!--Any other stats that were here originally are gone, since we replace the entire <statBases> node-->
 </statBases>
 ```
-So if you want to perform additional Operations on the children nodes, use "Safe". In the case of the `CustomComp`, we used "SafeAdd" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we also did not give those nodes any Operations.
+So if you want to perform additional Operations on the child nodes, use "Safe". In the case of the `CustomComp`, we used "SafeAdd" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we did not give those nodes any Operations.
