@@ -1,5 +1,5 @@
 # Overview of Hybrid Patching
-[XmlExtensions.HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch) is a powerful and general Patch Operation which is faster, and more flexible, than standard Patch Operations. It is recommended to use this one over standard operations if possible, as it reduces your lines or XML code while also reducing the impact your mod has on loading times.
+[XmlExtensions.HybridPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.HybridPatch) is a powerful and general Patch Operation which is faster, and more flexible, than standard Patch Operations. It is recommended to use this one over standard operations if possible, as it reduces your lines of XML code while also reducing the impact your mod has on loading times.
 
 There are many uses for this operation, but this page will cover a few important examples that will teach the main principles of how to use `HybridPatch`.
 
@@ -19,7 +19,7 @@ The most basic use of this operation is to combine multiple patch operations whi
     <nodeC>5</nodeC> <!--Want to remove nodeC if it exists-->
 </SomeDef>
 ```
-In this case, we want to change the `category`, replace the value of `SomeStat`, and add `AnotherStat` if it does not exist. We also want to add a comp called `CustomComp`, and this comp has extra nodes within it; but we do not know if the `comps` node exists in the first place. Finally, we want to remove the node `nodeC`, but it may or may not exist. Lets first look to see what our goal Def is:
+In this case, we want to change the `category`, replace the value of `SomeStat`, and add `AnotherStat` if it does not exist. We also want to add a comp called `CustomComp` with extra nodes within it; but we do not know if the `comps` node exists in the first place. Finally, we want to remove the node `nodeC`, but it may or may not exist. Lets first look to see what our goal Def is:
 ```xml
 <SomeDef>
     <defName>someDef</defName>
@@ -91,7 +91,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
         <category Operation="Replace">category2</category> <!--Replace the category-->
         <statBases Operation="Safe"> <!--Add statBases if it does not exist (it always exists either way in this case though)-->
             <SomeStat Operation="Replace">20</SomeStat> <!--Replace SomeStat-->
-            <AnotherStat Operation="Replace">15</AnotherStat> <!--Add AnotherStat if it does not exist-->
+            <AnotherStat Operation="SafeAdd">15</AnotherStat> <!--Add AnotherStat if it does not exist-->
         </statBases>
         <comps Operation="Safe"> <!--Add comps if it does not exist-->
             <li Class="CustomComp" Operation="Add"> <!--Always add CustomComp and children-->
