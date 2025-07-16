@@ -157,3 +157,5 @@ Now, let's look at what happens when try a few possible different Operations:
 </statBases>
 ```
 So if you want to perform additional Operations on the child nodes, use "Safe". In the case of the `CustomComp`, we used "Add" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we did not give those nodes any Operations.
+
+It is highly recommended to learn to use HybridPatch, since it supersedes most of operations in code efficiency and only performs a single xpath lookup. It is always worth using HybridPatch over regular operations if you are performing at least 2 operations on the same Def. Additionally, you can write more advanced patches that cannot be done with any combination of regular patches (with `XPathLocal` parameter, for example)
