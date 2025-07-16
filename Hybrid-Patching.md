@@ -89,7 +89,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
     <xpath>Defs/SomeDef[defName="someDef"]</xpath> <!--Target the parent node (the Def in this case)-->
     <value>
         <category Operation="Replace">category2</category> <!--Replace the category-->
-        <statBases Operation="Safe"> <!--Add statBases if it does not exist (it always exists either way in this case though)-->
+        <statBases Operation="Safe"> <!--Add statBases if it does not exists, then operate on child nodes-->
             <SomeStat Operation="Replace">20</SomeStat> <!--Replace SomeStat-->
             <AnotherStat Operation="SafeAdd">15</AnotherStat> <!--Add AnotherStat if it does not exist-->
         </statBases>
@@ -156,4 +156,4 @@ Now, let's look at what happens when try a few possible different Operations:
     <!--Any other stats that were here originally are gone, since we replace the entire <statBases> node-->
 </statBases>
 ```
-So if you want to perform additional Operations on the child nodes, use "Safe". In the case of the `CustomComp`, we used "SafeAdd" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we did not give those nodes any Operations.
+So if you want to perform additional Operations on the child nodes, use "Safe". In the case of the `CustomComp`, we used "Add" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we did not give those nodes any Operations.
