@@ -1,7 +1,7 @@
 ```xml
 <li Class="XmlExtensions.Setting.Numeric">
     <key></key>
-    <label></label>
+    <label>default = null</label>
     <defaultValue>default = null</defaultValue>
     <decimals>default = 0</decimals>
     <percent>default = false</percent>
@@ -17,7 +17,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 # Parameters
 * `string key`: This is the key of the float you want to assign to this textbox.
 
-* `string label`: This string is printed next to the textbox.
+* `string label = null`: If provided, this string is printed next to the textbox.
 
 * `float defaultValue = null`: The default value of this setting.
 
