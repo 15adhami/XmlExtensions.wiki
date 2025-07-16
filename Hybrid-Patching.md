@@ -37,9 +37,7 @@ In this case, we want to change the `category`, replace the value of `SomeStat`,
     <!--nodeC is gone-->
 </SomeDef>
 ```
-<br>
 To achieve this patch, we will need to apply a series of operations:
-
 ```xml
 <!--Replace the category-->
 <Operation Class="PatchOperationReplace">
@@ -64,7 +62,7 @@ To achieve this patch, we will need to apply a series of operations:
         <AnotherStat>15</AnotherStat>
     </value>
 </Operation>
-```
+
 <!--Add comps if it does not exist yet, then add the CustomComp along with its children-->
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/SomeDef[defName="someDef"]</xpath>
@@ -78,7 +76,7 @@ To achieve this patch, we will need to apply a series of operations:
         </comps>
     </value>
 </Operation>
-
+```
 <!--Remove nodeC if it exists-->
 <Operation Class="XmlExtensions.PatchOperationSafeRemove">
     <xpath>Defs/SomeDef[defName="someDef"]/nodeC</xpath>
