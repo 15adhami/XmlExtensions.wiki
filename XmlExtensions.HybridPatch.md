@@ -17,6 +17,8 @@ This operation:
 * Lets you control how each node behaves via inline attributes
 
 * Supports nested logic
+
+Read [How to Use Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching) to learn more.
  
 # Parameters
 * `string xpath`: The xpath of the node you want to add the nodes in `value` to.
