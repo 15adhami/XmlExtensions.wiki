@@ -12,6 +12,7 @@ The most basic use of this operation is to combine multiple patch operations whi
     <statBases>
         <SomeStat>10</SomeStat> <!--Want to replace this with 20-->
         <!--Want to add <AnotherStat> with value of 15 if it does not exist-->
+        <!--Other stats may still be here-->
     </statBases>
     <comps> <!--Assume that this may or may not exist-->
         <!--Want to add a CustomComp-->
@@ -27,6 +28,7 @@ In this case, we want to change the `category`, replace the value of `SomeStat`,
     <statBases>
         <SomeStat>20</SomeStat> <!--This is now 20-->
         <AnotherStat>15</AnotherStat> <!--This was added if it not already there-->
+        <!--Other stats are still here-->
     </statBases>
     <comps> <!--Added comps node if it was not here already-->
         <li Class="CustomComp"> <!--CustomComp is added-->
@@ -121,9 +123,10 @@ Since we are not using "Safe", after applying the "SafeAdd" on the `<statBases>`
 ```xml
 <SomeDef>
     ...
-    <statBases> <!--Because the statBases node was already there, nothing happens-->
+    <statBases> <!--Because the statBases node was already there, nothing happens and we do not go deeper-->
         <SomeStat>10</SomeStat> <!--This is still 10-->
         <!--AnotherStat was not added, since no recursion happened-->
+        <!--Any other stats are still here-->
     </statBases>
     ...
 </SomeDef>
