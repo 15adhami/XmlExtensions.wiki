@@ -6,6 +6,7 @@ There are many uses for this operation, but this page will cover a few important
 # Basic Example: Combining Patches
 The most basic use of this operation is to combine multiple patch operations which are operating on the same node(s). For example, let's say we want to modify the following Def:
 ```xml
+<!--Our base Def we want to edit-->
 <SomeDef>
     <defName>someDef</defName>
     <category>category1</category> <!--Want to change to category2-->
@@ -22,6 +23,7 @@ The most basic use of this operation is to combine multiple patch operations whi
 ```
 In this case, we want to change the `category`, replace the value of `SomeStat`, and add `AnotherStat` if it does not exist. We also want to add a comp called `CustomComp` with extra nodes within it; but we do not know if the `comps` node exists in the first place. Finally, we want to remove the node `nodeC`, but it may or may not exist. Lets first look to see what our goal Def is:
 ```xml
+<!--Our target Def we want to end up with-->
 <SomeDef>
     <defName>someDef</defName>
     <category>category2</category> <!--This is now category2-->
