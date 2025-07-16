@@ -13,7 +13,8 @@ Patching:<br>
 [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)<br>
 [Using SlateDefs as Memory](https://github.com/15adhami/XmlExtensions/wiki/Using-SlateDefs-as-Memory)<br>
 [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches)<br>
-[Writing an Autopatcher](https://github.com/15adhami/XmlExtensions/wiki/Writing-an-Autopatcher)
+[Writing an Autopatcher](https://github.com/15adhami/XmlExtensions/wiki/Writing-an-Autopatcher)<br>
+[How to Use Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching)
 
 Mod Settings:<br>
 [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings)<br>
