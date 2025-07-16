@@ -65,7 +65,7 @@ The code:
         <li>Middle</li>
     </anchors>
     <settings>
-        <li>
+        <li> <!--Column one-->
             <li Class="XmlExtensions.Setting.ColorEntry">
                 <key>colorKey</key>
                 <defaultValue>(255,255,255)</defaultValue>
@@ -78,13 +78,15 @@ The code:
                 <tooltip>Selected Color</tooltip>
             </li>
         </li>
-        <li>
+
+        <li> <!--Column two-->
             <li Class="XmlExtensions.Setting.ColorWheel">
                 <key>colorKey</key>
                 <defaultValue>(255,255,255)</defaultValue>
             </li>
         </li>
-        <li>
+
+        <li> <!--Column three-->
             <li Class="XmlExtensions.Setting.ColorPalette">
                 <key>colorKey</key>
                 <anchor>Left</anchor>
