@@ -76,7 +76,7 @@ To achieve this patch, we will need to apply a series of operations:
         </comps>
     </value>
 </Operation>
-```
+
 <!--Remove nodeC if it exists-->
 <Operation Class="XmlExtensions.PatchOperationSafeRemove">
     <xpath>Defs/SomeDef[defName="someDef"]/nodeC</xpath>
