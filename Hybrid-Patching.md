@@ -11,7 +11,7 @@ The most basic use of this operation is to combine multiple patch operations whi
     <category>category1</category> <!--Want to change to category2-->
     <statBases>
         <SomeStat>10</SomeStat> <!--Want to replace this with 20-->
-        <!--Want to add <AnotherStat> if it does not exist-->
+        <!--Want to add <AnotherStat> with value of 15 if it does not exist-->
     </statBases>
     <comps> <!--Assume that this may or may not exist-->
         <!--Want to add a CustomComp-->
@@ -26,7 +26,7 @@ In this case, we want to change the `category`, replace the value of `SomeStat`,
     <category>category2</category> <!--This is now category2-->
     <statBases>
         <SomeStat>20</SomeStat> <!--This is now 20-->
-        <AnotherStat>10</AnotherStat> <!--This was added if it not already there-->
+        <AnotherStat>15</AnotherStat> <!--This was added if it not already there-->
     </statBases>
     <comps> <!--Added comps node if it was not here already-->
         <li Class="CustomComp"> <!--CustomComp is added-->
@@ -60,7 +60,7 @@ To achieve this patch, we will need to apply a series of operations:
 <Operation Class="XmlExtensions.PatchOperationSafeAdd">
     <xpath>Defs/SomeDef[defName="someDef"]/statBases</xpath>
     <value>
-        <AnotherStat>20</AnotherStat>
+        <AnotherStat>15</AnotherStat>
     </value>
 </Operation>
 
@@ -92,7 +92,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
         <category Operation="Replace">category2</category> <!--Replace the category-->
         <statBases Operation="Safe"> <!--Add statBases if it does not exist (it always exists either way in this case though)-->
             <SomeStat Operation="Replace">20</SomeStat> <!--Replace SomeStat-->
-            <AnotherStat Operation="Replace">20</AnotherStat> <!--Add AnotherStat if it does not exist-->
+            <AnotherStat Operation="Replace">15</AnotherStat> <!--Add AnotherStat if it does not exist-->
         </statBases>
         <comps Operation="Safe"> <!--Add comps if it does not exist-->
             <li Class="CustomComp" Operation="Add"> <!--Always add CustomComp and children-->
@@ -107,23 +107,55 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
 This operation is shorter and easier to read, and will be faster because there are fewer xpath lookups. 
 
 ## "Safe" vs "SafeAdd"/"SafeRemove"
-It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary if you want to use more operations within the node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply add all children nodes. Let's look at the above example again, but with exchanging "Safe" in `statBases` with different Operations. We already know the outcome of using "Safe", so lets look at what happens if we instead did "SafeAdd":
+It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary if you want to use more operations within the node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply end after perforing the operation.<br>
+Let's look at the above example again, but with exchanging "Safe" in `statBases` with different Operations. We already know the outcome of using "Safe", so lets look at what happens if we instead did "SafeAdd":
 ```xml
 ...
+<!--Will apply this operation instead now:-->
 <statBases Operation="SafeAdd">
     <SomeStat Operation="Replace">20</SomeStat>
-    <AnotherStat Operation="Replace">20</AnotherStat>
+    <AnotherStat Operation="Replace">15</AnotherStat>
 </statBases>
 ...
-``
+```
+<br>
 Since we are not using "Safe", after applying the "SafeAdd" on the `<statBases>` node, the operation will add all children nodes directly, resulting in:
 ```xml
 <SomeDef>
     ...
-    <statBases>
-        <SomeStat>20</SomeStat> <!--This is now 20-->
-        <AnotherStat>10</AnotherStat> <!--This was added if it not already there-->
+    <statBases> <!--Because the statBases node was already there, nothing happens-->
+        <SomeStat>10</SomeStat> <!--This is still 10-->
+        <!--AnotherStat was not added, since no recursion happened-->
     </statBases>
     ...
 </SomeDef>
 ```
+Now, let's look at what happens when try a few possible Operations:
+```xml
+<!--Outcome of Safe-->
+<statBases> <!--Because the statBases node was already there, we recurse-->
+    <SomeStat>20</SomeStat> <!--This is now 20-->
+    <AnotherStat>15</AnotherStat><!--AnotherStat was added-->
+</statBases>
+
+<!--Outcome of SafeAdd-->
+<statBases> <!--Because the statBases node was already there, nothing happens-->
+    <SomeStat>10</SomeStat> <!--This is still 10-->
+    <!--AnotherStat was not added, since no recursion happened-->
+</statBases>
+
+<!--Outcome of AddOrReplace-->
+<statBases> <!--Whether or not the statBases node is there, we add/replace it with node we gave it (the entire thing)-->
+    <SomeStat Operation="Replace">20</SomeStat> <!--The entire node (including all attributes) is replaced-->
+    <AnotherStat Operation="Replace">15</AnotherStat> <!--The entire node (including all attributes) is replaced-->
+    <!--Any other stats that were here originally are gone, since we replace the entire <statBases> node-->
+</statBases>
+
+<!--Outcome of SafeReplace-->
+<statBases> <!--If the statBases node is there, we replace it with node we gave it (the entire thing)-->
+    <SomeStat Operation="Replace">20</SomeStat> <!--The entire node (including all attributes) is replaced-->
+    <AnotherStat Operation="Replace">15</AnotherStat> <!--The entire node (including all attributes) is replaced-->
+    <!--Any other stats that were here originally are gone, since we replace the entire <statBases> node-->
+</statBases>
+```
+So if you want to perform additional Operations on the children nodes, use "Safe". In the case of the `CustomComp`, we used "SafeAdd" because we did not want to do any additional operations on the children of "CustomComp", we always wanted to add `nodeA` and `nodeB`; and so we also did not give those nodes any Operations.
