@@ -68,7 +68,6 @@ C#:<br>
 <summary>Data Operations</summary>
 
 [AggregateValues](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.AggregateValues)<br>
-[ApplyActions](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyActions)<br>
 [CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable)<br>
 [CumulativeMath](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CumulativeMath)<br>
 [EvaluateBoolean](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.EvaluateBoolean)<br>
