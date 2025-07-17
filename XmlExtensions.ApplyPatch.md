@@ -26,7 +26,7 @@ The mod makes use of PatchDefs to make it very easy to extend and affect more st
     <patchName>MoodMatters_MoodPatch</patchName>
     <arguments>
 	<li>workspeed</li>         <!-- Name of stat (no spaces) -->
-	<li>Global work speed</li> <!-- Label for settings menu -->
+	<li>Global work speed</li> <!-- Label to display -->
 	<li>WorkSpeedGlobal</li>   <!-- defname of the StatDef -->
 	<li>90</li>                <!-- Default min modifier -->
 	<li>110</li>               <!-- Default max modifier -->
