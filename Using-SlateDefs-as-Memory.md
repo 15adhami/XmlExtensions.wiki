@@ -1,10 +1,11 @@
-By creating a SlateDef, you can essentially have a "chalkboard" to work with in your patches. You may temporarily store and use data in here. These can be very powerful if used properly. See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.WhileLoop#example) for a very basic but useless example.
+Normally, XML patching is stateless: each operation runs independently. But with SlateDef, you can store temporary state across patch operations — like writing on a chalkboard while you work.
 
-(If your mod is using SlateDefs heavily, consider putting them into their own XML document to speedup lookups. See [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches).)
+SlateDefs are particularly useful when you're building up dynamic structures across loops or conditionals, and need to track context between steps.
 
-Let's look at an example to see why SlateDefs can be useful:
+Tip: If you're using SlateDefs heavily, consider putting them in a separate XML file. See [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) for details.
 
-Assume we want to make a settings menu that lists out the label of every AbilityDef. We can do this by the following patch:
+## Basic Idea
+Let’s say we want to generate a settings menu that lists the label of every `AbilityDef` — one per setting. Here's a simple version of that:
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/AbilityDef/label</xpath>
@@ -29,27 +30,40 @@ Assume we want to make a settings menu that lists out the label of every Ability
     </apply>
 </Operation>
 ```
-However, let's say that this list is too long for our liking and now we want to place the labels split between two columns. So after adding a label to the left column, the next label will be placed in the right column, after that the left column again, etc. In order to simplify the patch, let's place a placeholder `Setting.SplitColumn` into our menu to begin with, so it is will be easy to add labels to each column:
+This works, but the list could get too long. You could instead place the labels side-by-side, alternating between the left and right columns. This is a situation where the patch needs to maintain memory to remember which column to place into next. So we will use a `SlateDef`. 
+
+### Step 1: Placeholder Settings Menu
+Create a placeholder `SplitColumn` element in your `SettingsMenuDef`:
 ```xml
 <XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
     <settings>
         <li Class="XmlExtensions.Setting.SplitColumn">
-            <tag>columns</tag> <!--Will make it easier to reference in our xpath later-->
-            <leftCol/> <!--Just making an empty list-->
+            <tag>columns</tag> <!-- So we can easily find this later with xpath -->
+            <leftCol/>
             <rightCol/>
         </li>
     </settings>
 </XmlExtensions.SettingsMenuDef>
 ```
+### Step 2: Create a SlateDef
+
 Next, we will create a SlateDef in our `/Defs` folder that will store which column we will add to next:
 ```xml
 <XmlExtensions.SlateDef Name="exampleMod_Slate" Abstract="True">
-    <column>left</column> <!--By default, Add to leftCol first-->
+    <column>left</column> <!-- Start with left column -->
 </XmlExtensions.SlateDef>
 ```
-Finally, we load this value from the SlateDef into a variable, check what column to Add to using `PatchByCase`, and Add to that column:
+### Step 3: Alternate Columns with Patch Logic
+
+Use a `ForEach` to loop over the labels and track state using the `SlateDef`. On each step, we:
+
+1. Read the current value of `column` from the `SlateDef`
+
+2. Add the label to either `leftCol` or `rightCol`
+
+3. Flip the `column` value in the `SlateDef`
 ```xml
 <Operation Class="XmlExtensions.ForEach">
     <xpath>/Defs/AbilityDef/label</xpath>
