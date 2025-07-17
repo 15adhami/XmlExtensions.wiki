@@ -61,6 +61,8 @@ It is important that you take advantage of custom XML documents properly. If use
 
 # General Tips
 Here are some general tips to improve speed:
+
+* Use HybridPatches whenever you are applying more than one patch to the same Def
 * In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
 * If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
 * All the operations that consider inheritance, such as `ForEachInherited` and `FindNodeInherited`, are slower than their standard counterparts.
