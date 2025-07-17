@@ -1,11 +1,17 @@
-With XML Extensions, it is possible to create "helper patches". These are equivalent to methods and functions from other programming languages. This is done by creating a [PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef).
+With XML Extensions, you can create "helper patches" — reusable patch templates that act like functions or methods in a traditional programming language. These are defined using [XmlExtensions.PatchDef](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchDef), and invoked with [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch).
 
-A PatchDef is a type of Def that allows you to write a custom patch operation using any number of parameters. You may then call them using [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch). PatchDefs may call other PatchDefs, and even support recursion!
+PatchDefs can:
+
+* Accept parameters (used as {param} placeholders)
+
+* Call other PatchDefs
+
+* Even use recursion (with some constraints)
 
 # Basic Use Case
-Let's take a look at a basic use of a PatchDef to help you simplify your mod's patches. Assume you are trying to make a mod that rebalances certain psycasts using patches similar to these:
+Imagine you are rebalancing several psycasts in your mod. Without PatchDefs, you'd write something like:
 ```xml
-<!--Rebalancing Stun-->
+<!-- Rebalancing Stun -->
 <Operation Class="PatchOperationReplace">
     <xpath>Defs/AbilityDef[defName="Stun"]/statBases/Ability_EntropyGain</xpath>
     <value>
@@ -25,15 +31,18 @@ Let's take a look at a basic use of a PatchDef to help you simplify your mod's p
     </value>
 </Operation>
 ```
-Assume you have similar patches with different values for many other psycasts. It is tedious to copy/paste all these patches and just edit a few values everytime. In addition, if you need to change something about these patches, you need to edit the patches of every single psycast, meaning it is difficult to maintain as well. Instead, you can create a PatchDef that automates the patches for you. Add the following Def to your mod:
+If you're doing this for multiple psycasts, it quickly becomes tedious and hard to maintain.
+
+### Solution: Using a PatchDef
+Instead, you can create a PatchDef that defines a reusable patch template once. Add the following Def to your mod:
 ```xml
-<!--Must be Abstract-->
+<!-- Must be Abstract -->
 <XmlExtensions.PatchDef Name="ExampleMod_Psycast_Patch" Abstract="True">
     <parameters>
-        <li>def</li> <!--The defName of the psycast we want to edit-->
-        <li>entropygain</li> <!--The new Ability_EntropyGain value-->
-        <li>psyfocus</li> <!--The new Ability_PsyfocusCost value-->
-        <li>duration</li> <!--The new Ability_Duration value-->
+        <li>def</li>         <!-- The defName of the psycast we want to edit -->
+        <li>entropygain</li> <!-- The new Ability_EntropyGain value -->
+        <li>psyfocus</li>    <!-- The new Ability_PsyfocusCost value -->
+        <li>duration</li>    <!-- The new Ability_Duration value -->
     </parameters>
     <apply>
         <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
@@ -59,8 +68,9 @@ Assume you have similar patches with different values for many other psycasts. I
     </apply>
 </XmlExtensions.PatchDef>
 ```
-So now if we run the PatchDef, it will patch the psycast with the values we inputted. The reason we switched to using `XmlExtensions.PatchOperationAddOrReplace` is because we want our PatchDef to be versatile; we don't want to have to check if a particular psycast already has a node or not (it might inherit from a parent psycast).
+So now if we run the `PatchDef`, it will patch the psycast with the values we inputted. The reason we switched to using `PatchOperationAddOrReplace` is because we want our PatchDef to be versatile; we don't want to have to check if a particular psycast already has a node or not (it might inherit from a parent psycast).
 
+### Calling the PatchDef
 Finally, we call the PatchDef like so:
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
@@ -75,22 +85,26 @@ Finally, we call the PatchDef like so:
 ```
 That's all you need to do! Just copy/paste this `ApplyPatch` call as many times as you want for all the psycasts you want to rebalance. In the future if you ever want to change what this mod does, all you need to do is edit one PatchDef, and it will apply to all the psycasts. If you make effective use of PatchDefs, you can make your mod very easy to maintain and extend; it will also greatly cut down on your XML line count.
 
-See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
+See [ApplyPatch example](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for real-world usage.
 
 # Recursion Example
-As stated earlier, recursion is supported. However, only void return types are supported. This means that you need to be creative in how you use the input parameters if you want to emulate return types. This is an example of printing the fibonacci sequence:
+As stated earlier, recursion is supported. While PatchDefs can’t return values (they’re _void-only_), you can emulate complex behavior using creative parameter passing.
+
+Here’s an example that prints the Fibonacci sequence:
 ```xml
 <XmlExtensions.PatchDef Name="FibPatch" Abstract="True">
     <parameters>
-	<li>val1</li> <!--The "previous" number in the sequence-->
-	<li>val2</li> <!--The "current" number in the sequence-->
-	<li>num</li> <!--The number of values we need to compute-->
+	<li>val1</li> <!-- Previous number -->
+	<li>val2</li> <!-- Current number -->
+	<li>num</li>  <!-- Remaining iterations -->
     </parameters>
     <apply>
+        <!-- Print current number -->
 	<Operation Class="XmlExtensions.Log">
-	    <text>{val2}</text> <!--Print the "current" number-->
+	    <text>{val2}</text>
 	</Operation>
-        <!--If num >= 2, we need to call this PatchDef again-->
+
+        <!-- If num >= 2, recurse -->
 	<Operation Class="XmlExtensions.IfStatement">
 	    <condition Class="XmlExtensions.Boolean.Comparision">
 		<value1>{num}</value1>
@@ -98,14 +112,14 @@ As stated earlier, recursion is supported. However, only void return types are s
 		<relation>geq</relation>
 	    </condition>
 	    <caseTrue>
-                <!--Used to reduce nesting-->
+                <!-- Compute next values and call FibPatch again -->
 		<Operation Class="XmlExtensions.AggregateValues">
 		    <valueOperations>
 			<Operation Class="XmlExtensions.CreateVariable">
 			    <value>{val1}</value>
 			    <value2>{val2}</value2>
 			    <operation>+</operation>
-			    <storeIn>sum</storeIn> <!--Compute the sum of the previous two numbers-->
+			    <storeIn>sum</storeIn>    <!--Compute the sum of the previous two numbers-->
 			</Operation>
 			<Operation Class="XmlExtensions.CreateVariable">
 			    <value>{num}</value>
@@ -118,9 +132,9 @@ As stated earlier, recursion is supported. However, only void return types are s
 			<Operation Class="XmlExtensions.ApplyPatch">
 			    <patchName>FibPatch</patchName>
 			    <arguments>
-				<li>{val2}</li> <!--The "current" number is now the "previous" one-->
-				<li>{sum}</li> <!--The sum is now the "current" number-->
-				<li>{newNum}</li> <!--We need to compute one fewer values-->
+				<li>{val2}</li>   <!-- The "current" number is now the "previous" one -->
+				<li>{sum}</li>    <!-- The sum is now the "current" number -->
+				<li>{newNum}</li> <!-- Input new remaining iteration count -->
 			    </arguments>
 			</Operation>
 		    </apply>
@@ -139,9 +153,9 @@ Calling the PatchDef with n=10:
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>FibPatch</patchName>
     <arguments>
-	<li>0</li> <!--The "previous" number is 0-->
-	<li>1</li> <!--The "current" number is the first 1 in the fibonacci sequence-->
-	<li>10</li> <!--Compute 10 values-->
+	<li>0</li>  <!-- Initial val1 -->
+	<li>1</li>  <!-- Initial val2 -->
+	<li>10</li> <!-- Compute 10 numbers -->
     </arguments>
 </Operation>
 ```
