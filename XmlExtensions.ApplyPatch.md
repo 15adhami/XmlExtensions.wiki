@@ -3,7 +3,7 @@
     <patchName></patchName>
     <arguments>
         <li>arg1</li>
-        <!--As many arguments as there are parameters-->
+        <!-- As many arguments as there are parameters -->
     </arguments>
 </Operation>
 ```
@@ -16,7 +16,7 @@
 * `List<string> arguments`: The list of arguments for the parameters in the PatchDef. The sizes of both lists must match for it to work properly.
 
 # Example
-Read "Custom Patches Using PatchDefs"
+Read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)
 
 A mod that makes good use of `XmlExtensions.ApplyPatch` and PatchDefs, is "Mood Matters". In this mod, various stats are scaled to the mood of colonists (by default work speed is 90% at min mood and 110% at max mood, for example). There are also settings which allow the user to disable the effect for each stat, and to adjust the strength of the effect for each one.
 
@@ -25,11 +25,11 @@ The mod makes use of PatchDefs to make it very easy to extend and affect more st
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>MoodMatters_MoodPatch</patchName>
     <arguments>
-	<li>workspeed</li> <!--Name of stat (no spaces)-->
-	<li>Global work speed</li> <!--Label for settings menu-->
-	<li>WorkSpeedGlobal</li> <!--defname of the StatDef-->
-	<li>90</li> <!--Default min modifier-->
-	<li>110</li> <!--Default max modifier-->
+	<li>workspeed</li>         <!-- Name of stat (no spaces) -->
+	<li>Global work speed</li> <!-- Label for settings menu -->
+	<li>WorkSpeedGlobal</li>   <!-- defname of the StatDef -->
+	<li>90</li>                <!-- Default min modifier -->
+	<li>110</li>               <!-- Default max modifier -->
     </arguments>
 </Operation>
 ```
