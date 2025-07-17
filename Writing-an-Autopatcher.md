@@ -1,6 +1,8 @@
-One of the many use cases for XML Extensions is to write autopatchers for your mod. Doing so will allow you to avoid having to manually write many patches.
+One of the most powerful features of XML Extensions is the ability to write autopatchers — patches that automatically generate other patches based on data. This eliminates the need to manually maintain long patch lists, making your mod easier to develop and extend.
 
-For example, let's say that we are making a mod that adds a new scenario that starts off with every Neolithic research project. Normally to make this mod you must hand-write the list of all the vanilla Neolithic research, and conditionally patch others from other mods. With XML Extensions, you may use the patch operation `XmlExtensions.ForEach` (or any of its variations), to write autopatchers.
+
+## Example: Automatically Adding Neolithic Research
+Let's say that we are making a mod that adds a new scenario that starts off with every Neolithic research project. Normally to make this mod you must hand-write the list of all the vanilla Neolithic research, and conditionally patch others from other mods. With XML Extensions, you may use the patch operation `XmlExtensions.ForEach` (or any of its variations), to write autopatchers.
 
 In this case, we need to iterate through every Neolithic ResearchProjectDef and use PatchOperationAdd to add it as a `ScenPart_StartingResearch` to the ScenarioDef. We will use [XmlExtensions.ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach) for this. This operation will iterate through all the Neolithic ResearchProjectDefs, and at each iteration store the xpath of the ResearchProjectDef. We need to extract the defName of the ResearchProjectDef, so we will use [XmlExtensions.CreateVariable](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateVariable) to get the defName and store it in a variable. Finally, we can do the `PatchOperationAdd`:
 ```xml
