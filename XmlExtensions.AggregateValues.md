@@ -43,8 +43,6 @@ These are the operations that you may place into `<valueOperations>`:
 
 * `XmlExtensions.UseSettingsExternal`
 
-* `XmlExtensions.ApplyAction` (Only if the action has an output)
-
 # Example
 1. Here is a simple example of aggregating two variables then printing them:
 ```xml
