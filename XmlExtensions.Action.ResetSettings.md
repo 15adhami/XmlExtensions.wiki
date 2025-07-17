@@ -11,3 +11,33 @@
 * `List<string> keys = null`: The list of settings that will be reset to default when this button is pressed. If this is null, then it will reset every setting.
 
 * `List<string> values = null`: If provided, then the provided keys will be set to the provided settings. The number of provided keys must match the number of provided values.
+
+# Example
+Adding a button which resets all settings when pressed:
+```xml
+<li Class="XmlExtensions.Setting.Button">
+    <label>Restart Game</label>
+    <actions>
+        <li Class="XmlExtensions.Action.ResetSettings"/>
+    </actions>
+</li>
+```
+
+Adding a button which sets a few settings to specific values when pressed:
+```xml
+<li Class="XmlExtensions.Setting.Button">
+    <label>Restart Game</label>
+    <actions>
+        <li Class="XmlExtensions.Action.ResetSettings">
+            <keys>
+                <li>key1</li>
+                <li>key2</li>
+            </keys>
+            <values>
+                <li>value1</li>
+                <li>value1</li>
+            </values>
+        </li>
+    </actions>
+</li>
+```
