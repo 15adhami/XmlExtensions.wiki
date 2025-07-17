@@ -21,7 +21,7 @@ The most basic use of this operation is to combine multiple patch operations whi
     <nodeC>5</nodeC> <!--Want to remove nodeC if it exists-->
 </SomeDef>
 ```
-In this case, we want to change the `category`, replace the value of `SomeStat`, and add `AnotherStat` if it does not exist. We also want to add a comp called `CustomComp` with extra nodes within it; but we do not know if the `comps` node exists in the first place. Finally, we want to remove the node `nodeC`, but it may or may not exist. Lets first look to see what our goal Def is:
+In this case, we want to change the `category`, replace the value of `SomeStat`, and add `AnotherStat` if it does not exist. We also want to add a comp called `CustomComp` with extra nodes within it; but we do not know if the `comps` node exists in the first place. Finally, we want to remove the node `nodeC`, but it may or may not exist. Let’s look at the target result we’re aiming for:
 ```xml
 <!--Our target Def we want to end up with-->
 <SomeDef>
@@ -38,7 +38,7 @@ In this case, we want to change the `category`, replace the value of `SomeStat`,
             <nodeB>3</nodeB>
         </li>
     </comps>
-    <!--nodeC is gone-->
+    <!--nodeC is removed-->
 </SomeDef>
 ```
 To achieve this patch, we will need to apply a series of operations:
@@ -109,7 +109,7 @@ This patch required 5 operations, which means it requires 5 xpath lookups. We ca
 ```
 This operation is shorter and easier to read, and will be faster because there are fewer xpath lookups. 
 
-## Safe vs SafeAdd/AddOrReplace
+## Understanding Safe vs SafeAdd/AddOrReplace Operations
 It is important to understand what exactly "Safe" does, and when to use it versus when to use the other operations. In summary, if you want to use more operations within a node, then we must use "Safe". All the other operations do not recurse deeper into the nesting, and simply end after performing the operation.<br>
 Let's look at the above example again, but with exchanging "Safe" in `statBases` with different Operations. We already know the outcome of using "Safe", so lets look at what happens if we instead did "SafeAdd":
 ```xml
