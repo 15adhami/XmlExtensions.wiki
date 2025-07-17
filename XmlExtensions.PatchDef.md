@@ -28,7 +28,7 @@ Combine with `Safe` patch operations (`SafeAdd`, `AddOrReplace`, etc) to write g
 # Example
 Read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)
 
-You must call your PatchDef using the XmlExtensions.ApplyPatch operation. Here's an example:
+You must call your PatchDef using the `XmlExtensions.ApplyPatch` operation. Here's an example:
 
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
