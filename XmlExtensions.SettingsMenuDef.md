@@ -7,17 +7,17 @@
     <settings>
         <!--List of settings here-->
         <li Class="XmlExtensions.Setting.*">
-            <!-- Setting code here-->
+            <!--Setting code here-->
         </li>        
     </settings>
     <preOpenActions>
-        <!--List of ActionContainers here-->
+        <!--Optional: Actions to run before menu opens-->
     </preOpenActions>
     <postCloseActions>
-        <!--List of ActionContainers here-->
+        <!--Optional: Actions to run after menu closes-->
     </postCloseActions>
     <keyedActions>
-        <!--List of KeyedActions here-->
+        <!--Optional: C# hooks triggered when specific settings are saved-->
     </keyedActions>
 </XmlExtensions.SettingsMenuDef>
 ```
@@ -31,15 +31,15 @@ This only creates the settings listed and defines the settings window for your m
 
 * `string defName`: the defName of the Def. You can usually skip this, as XML Extensions will automatically assign a defName based on your modId if left blank. It is useful to provide a defName to make submenus for `Setting.EmbedMenu` or `Setting.DisplayWindow`, or to target via xpath.
 
-* `string label = null`: The name of your mod. If this node is skipped, then this menu will become a submenu and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
+* `string label = null`: The name of your mod. If this node is skipped, then this menu will become a _submenu_ and must be displayed using `Setting.DisplayMenu`, `Setting.DisplayWindow`, or `Setting.EmbedMenu`.
 
-* `int defaultSpacing = 0`: The default spacing in pixels between settings in your mod setting window.
+* `int defaultSpacing = 0`: Pixel spacing between each setting in the menu.
 
-* `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
+* `List<XmlExtensions.Setting> settings`: A list of settings (e.g. sliders, checkboxes, text inputs). They will be displayed in the order listed.
 
-* `List<ActionContainer> preOpenActions = null`: List of ActionContainers that will be applied when this menu is opened. Can be used to run any Actions or custom C# code.
+* `List<ActionContainer> preOpenActions = null`: List of Actions that are executed each time the menu is opened. Can be used to run any Actions or custom C# code.
 
-* `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any Actions or custom C# code.
+* `List<ActionContainer> postCloseActions = null`: List of Actions that are executed each time the menu is closed. Can be used to run any Actions or custom C# code.
 
 * `List<KeyedAction> keyedActions = null`: List of KeyedActions that will be applied when the associated keys are saved. This is used only to allow you to add C# code to your menu.
 
