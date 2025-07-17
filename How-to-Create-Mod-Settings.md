@@ -21,9 +21,9 @@ Let's say that in your mod you are editing the cost of the recurve bow research 
 If you wanted to instead make the value a mod setting which the user can edit, you first need to tell the patch operation that you want to use a setting. You do this by changing the operation to this:
 ```xml
 <Operation Class="XmlExtensions.UseSetting">
-    <modId>your.modId</modId> <!--String that XML Extensions can identify your mod with (use your PackageID)-->
-    <key>cost</key> <!--Key to identify the setting (only used internally, invisible to user)-->
-    <defaultValue>500</defaultValue> <!--What you want the default value of the setting to be-->
+    <modId>your.modId</modId>        <!-- String that XML Extensions can identify your mod with (use your PackageID) -->
+    <key>cost</key>                  <!-- Key to identify the setting (only used internally, invisible to user) -->
+    <defaultValue>500</defaultValue> <!-- What you want the default value of the setting to be -->
     <apply>
         <Operation Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
@@ -37,13 +37,13 @@ If you wanted to instead make the value a mod setting which the user can edit, y
 Next, you need to give the user a way to edit the setting via a settings menu. Add the following SettingsMenuDef to the `/Defs` folder of your mod:
 ```xml
 <XmlExtensions.SettingsMenuDef>
-    <modId>your.modId</modId> <!--Mod identifier, PackageID is standard-->    
-    <label>Example Mod</label> <!-- This is what displays as your mod's name-->    
-    <settings> <!--This is where you define what settings are in the settings menu-->
-        <li Class="XmlExtensions.Setting.Numeric"> <!--Can use any class from XmlExtensions.Setting-->
+    <modId>your.modId</modId>  <!-- Mod identifier, PackageID is standard -->    
+    <label>Example Mod</label> <!-- This is what displays as your mod's name -->    
+    <settings> <!-- This is where you define what settings are in the settings menu -->
+        <li Class="XmlExtensions.Setting.Numeric"> <!-- Can use any class from XmlExtensions.Setting -->
             <key>cost</key>
             <label>Recurve bow research cost</label>
-            <defaultValue>500</defaultValue> <!--You should repeat the defaultValue here to ensure no possible bugs-->
+            <defaultValue>500</defaultValue> <!-- You should repeat the defaultValue here to ensure no possible bugs -->
         </li>
     </settings>
 </XmlExtensions.SettingsMenuDef>
@@ -72,20 +72,20 @@ You can find all available menu components under “Setting” in the reference 
 # Toggleable Patch
 Using [XmlExtensions.OptionalPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.OptionalPatch), it is possible to make toggleable patches. Here is an example of patching if an option is true.
 ```xml
-<!--Add to Patches folder-->
+<!-- Add to Patches folder -->
 <Operation Class="XmlExtensions.OptionalPatch">
     <modId>your.modId</modId>
     <key>toggle</key>
-    <!--By default, apply the patch-->
+    <!-- By default, apply the patch -->
     <defaultValue>true</defaultValue>
     <caseTrue>
         <Operation Class="SomePatchOperation">
         </Operation>
-        <!--As many operations as you want-->
+        <!-- As many operations as you want -->
     </caseTrue>
 </Operation>
 
-<!--Add to Defs folder-->
+<!-- Add to Defs folder -->
 <XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId>
     <label>Example Mod</label>
