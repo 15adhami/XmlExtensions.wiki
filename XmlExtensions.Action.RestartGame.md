@@ -7,7 +7,7 @@
 # Example
 Adding a button which restarts the game when pressed:
 ```xml
-<li Class="XmlExtensions.Setting.ApplyActions">
+<li Class="XmlExtensions.Setting.Button">
     <label>Restart Game</label>
     <actions>
         <li Class="XmlExtensions.Action.RestartGame"/>
