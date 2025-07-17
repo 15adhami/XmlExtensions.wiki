@@ -28,7 +28,7 @@ So you can see that we are Logging three children of the same Def. This is slow 
     <xpath>Defs/ThingDef[defName="SomeDef"]</xpath>
 </Operation>
 ```
-This operation will create a new XML document whose root node is `<ExampleDoc>`, instead of the usual `<Defs>` root node. All the nodes pointed to by the xpath (in this case only the ThingDef we care about), will be added as children to the root node of the document. Now we can apply our patches on this document only, then use `XmlExtensions.MergeDocument` to merge the changes. To apply a patch operation on a different document, you just need to use the `<xmlDoc>` node that every patch operation added by XML Extensions has:
+This operation will create a new XML document whose root node is `<ExampleDoc>`, instead of the usual `<Defs>` root node. All the nodes pointed to by the xpath (in this case only the ThingDef we care about), will be added as children to the root node of the document. Now we can apply our patches to this document, and later use `XmlExtensions.MergeDocument` to merge the changes back into the main game document. To apply a patch operation on a different document, you just need to use the `<xmlDoc>` node that every patch operation added by XML Extensions has:
 ```xml
 <Operation Class="XmlExtensions.Log">
     <xmlDoc>ExampleDoc</xmlDoc>
