@@ -14,7 +14,7 @@
 </XmlExtensions.PatchDef>
 ```
 # Description
-`XmlExtensions.PatchDef` allows you define reusable patch templates in XML — similar to writing functions or methods in a programming language. You can specify parameters, use them as variables inside patch operations, and then invoke your `PatchDef` from anywhere using `XmlExtensions.ApplyPatch`.
+`XmlExtensions.PatchDef` allows you define reusable patch templates in XML — similar to writing functions or methods in a programming language. You can specify parameters, use them as variables inside patch operations, and then invoke your `PatchDef` from anywhere using [XmlExtensions.ApplyPatch](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch).
 
 PatchDefs need to be marked as `Abstract` since they are not meant to be loaded as active game content.
 
