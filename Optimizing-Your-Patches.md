@@ -1,8 +1,14 @@
+XML Extensions include a few features to help you speed up your patches. First off, you should be using [Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching) as much as possible in order to reduce patch count and xpath lookups. 
+
+XML Extensions additionally includes that ability for you to create temporary XML docs in order to reduce the complexity of xpath lookups. This page covers the proper usage of such features.
+
+# XML Documents
+
 If your mod is running many complex patches by using operations such as `ForEach`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
 
 Most mods will not have to worry about this, since patching is already very fast. If you want help optimizing your patches, join the XML Extensions discord.
 
-# Basic Usage
+## Basic Usage
 By using `XmlExtensions.CreateDocument`, you can temporarily create a new XML document to run your patches in. Let's look at an example, assume that we are running the following patches:
 ```xml
 <Operation Class="XmlExtensions.Log">
@@ -59,7 +65,7 @@ Here are some general tips to improve speed:
 * If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
 * All the operations that consider inheritance, such as `ForEachInherited` and `FindNodeInherited`, are slower than their standard counterparts.
 
-# More Examples
+## More Examples
 
 There is a lot versality in how you use custom XML documents. For example, you can quickly load data from many different documents within an `XmlExtensions.AggregateValues`:
 ```xml
