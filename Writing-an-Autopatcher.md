@@ -31,4 +31,4 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
     </apply>
 </Operation>
 ```
-This was a simple example of an autopatcher, but it is possible to create more complex ones. You can also add settings to your SettingsMenuDef dynamically by doing this.
+This was a simple example of an autopatcher, but it is possible to create more complex ones. You can also add settings to your SettingsMenuDef dynamically by doing this. Combine with [HybridPatches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching) and [PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) to make your mod even easy to maintain.
