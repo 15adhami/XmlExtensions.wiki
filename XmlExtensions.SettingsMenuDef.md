@@ -37,9 +37,9 @@ This only creates the settings listed and defines the settings window for your m
 
 * `List<XmlExtensions.Setting> settings`: List of settings you want to appear in your mod settings window. They will appear in the same order you list them, with `defaultSpacing` number of pixels in between each setting.
 
-* `List<ActionContainer> preOpenActions = null`: List of ActionContainers that will be applied when this menu is opened. Can be used to run any patch operations or custom C# code.
+* `List<ActionContainer> preOpenActions = null`: List of ActionContainers that will be applied when this menu is opened. Can be used to run any Actions or custom C# code.
 
-* `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any patch operations or custom C# code.
+* `List<ActionContainer> postCloseActions = null`: List of ActionContainers that will be applied when this menu is closed. Can be used to run any Actions or custom C# code.
 
 * `List<KeyedAction> keyedActions = null`: List of KeyedActions that will be applied when the associated keys are saved. This is used only to allow you to add C# code to your menu.
 
