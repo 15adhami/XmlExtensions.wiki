@@ -10,12 +10,12 @@
         <li>default = 0</li>
     </padColumns>
     <leftCol>
-        <li Class="XmlExtensions.Setting.SomeSetting">
+        <li Class="XmlExtensions.Setting.*">
         </li>
         <!--Settings here-->
     </leftCol>
     <rightCol>
-        <li Class="XmlExtensions.Setting.SomeSetting">
+        <li Class="XmlExtensions.Setting.*">
         </li>
         <!--Settings here-->
     </rightCol>
