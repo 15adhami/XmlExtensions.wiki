@@ -5,19 +5,19 @@
     <label>default = null</label>
     <defaultSpacing>default = 0</defaultSpacing>
     <settings>
-        <!--List of settings here-->
+        <!-- List of settings here -->
         <li Class="XmlExtensions.Setting.*">
-            <!--Setting code here-->
+            <!-- Setting code here -->
         </li>        
     </settings>
     <preOpenActions>
-        <!--Optional: Actions to run before menu opens-->
+        <!-- Optional: Actions to run before menu opens -->
     </preOpenActions>
     <postCloseActions>
-        <!--Optional: Actions to run after menu closes-->
+        <!-- Optional: Actions to run after menu closes -->
     </postCloseActions>
     <keyedActions>
-        <!--Optional: C# hooks triggered when specific settings are saved-->
+        <!-- Optional: C# hooks triggered when specific settings are saved -->
     </keyedActions>
 </XmlExtensions.SettingsMenuDef>
 ```
