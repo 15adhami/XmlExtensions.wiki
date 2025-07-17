@@ -16,5 +16,5 @@
 
 * `string error = null`: If provided, this string will be printed as an error to the Log.
 
-* `string key= null`: If provided, the value associated with the key will be printed to the Log.
+* `string key = null`: If provided, the value associated with the key will be printed to the Log.
 
