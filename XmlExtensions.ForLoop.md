@@ -33,9 +33,9 @@ Here is a generic example of how to use this operation:
     <from>0</from>
     <to>4</to>
     <apply>
-        <Operation Class="SomePatchOperation">
+        <Operation Class="XmlExtensions.Log">
+            <text>{i}</text>
         </Operation>
-        <!--All occurrences of {i} will be replaced by the current value-->
     </apply>
 </Operation>
 ```
