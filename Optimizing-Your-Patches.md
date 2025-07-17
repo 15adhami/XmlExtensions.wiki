@@ -95,3 +95,32 @@ There is a lot versality in how you use custom XML documents. For example, you c
     </apply>
 </Operation>
 ```
+
+However, if you put the `<xmlDoc>` node in the parent operation, then it will automatically apply to all operations within it, unless you override it with a different one:
+
+```xml
+<Operation Class="XmlExtensions.AggregateValues">
+    <xmlDoc>Doc1<xmlDoc>
+    <valueOperations>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>Doc1/ThingDef/nodeA</value> <!--Will automatically use Doc1-->
+            <fromXml>true</fromXml>
+            <storeIn>val1</storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <value>Doc2/ThingDef/nodeB</value>
+            <fromXml>true</fromXml>
+            <storeIn>val2</storeIn>
+        </Operation>
+        <Operation Class="XmlExtensions.CreateVariable">
+            <xmlDoc>Doc2</xmlDoc> <!--Overriding to Doc2-->
+            <value>Doc3/ThingDef/nodeC</value>
+            <fromXml>true</fromXml>
+            <storeIn>val3</storeIn>
+        </Operation>
+    </valueOperations>
+    <apply>
+        <!--Operations here, same rules apply-->
+    </apply>
+</Operation>
+```
