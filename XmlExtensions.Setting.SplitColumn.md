@@ -35,7 +35,7 @@ The height of this setting is equal to the maximum of the heights of both column
 
 * `bool drawLine = false`: If this is true, then a vertical line will be drawn in between the two columns.
 
-* `Anchor anchor = Top`: How to position the content of the shorter column, relative to the taller one. Can be `Top`, `Middle`, `Bottom`, or `Aligned`. If `Aligned`, then settings are drawn row-by-row, aligned by their centers. (See example below, another example is located in `Setting.SplitColumns`)
+* `Anchor anchor = Top`: How to position the content of the shorter column, relative to the taller one. Can be `Top`, `Middle`, `Bottom`, or `Aligned`. If `Aligned`, then settings are drawn row-by-row, aligned by their centers. `Setting.Group` can help you align settings better. (See example below, another example is located in `Setting.SplitColumns`)
 
 * `List<float> padColumns = [0, 0]`: If provided, then padding will be added to the top of all columns. Takes place after positioning via Anchor (see example below). The first value corresponds to the padding of the left column, the second value is the padding for the right column. If skipped, then no padding will be applied.
 
