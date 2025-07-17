@@ -40,7 +40,7 @@
 
 * `List<float> widths = null`: Same as above, but it is defined in terms of number of pixels rather than ratios.
 
-* `List<Anchor> anchors = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, `Bottom`, or `Aligned`. If using `Aligned`, at least two columns must be set to `Aligned`. (See `Setting.SplitColumn` for an example of `Aligned`)
+* `List<Anchor> anchors = { Top }`: How to position each column relative to the tallest one. Number of elements needs to be equal to the number of columns, but will default to `Top` if not provided. Each element can be `Top`, `Middle`, `Bottom`, or `Aligned`. If using `Aligned`, at least two columns must be set to `Aligned`. `Setting.Group` can help you align settings better. (See `Setting.SplitColumn` for an example of `Aligned`)
 
 * `List<float> padColumns = [0]`: If provided, then padding will be added to the top of all columns. Takes place after positioning via Anchor. The first value corresponds to the padding of the first column, the second value is the padding for the second column, etc. If skipped, then no padding will be applied. (See `Setting.SplitColumn` for an example)
 
