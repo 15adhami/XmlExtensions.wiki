@@ -3,7 +3,7 @@
     <text>default = null</text>
     <warning>default = null</warning>
     <error>default = null</error>
-    <xpath>default = null</xpath>
+    <key>default = null</key>
 </Operation>
 ```
 # Description
@@ -16,5 +16,5 @@
 
 * `string error = null`: If provided, this string will be printed as an error to the Log.
 
-* `string xpath = null`: If provided, all the nodes this xpath is pointing to will be printed to the Log.
+* `string key= null`: If provided, the value associated with the key will be printed to the Log.
 
