@@ -32,10 +32,10 @@ You must call your PatchDef using the `XmlExtensions.ApplyPatch` operation. Here
 
 ```xml
 <Operation Class="XmlExtensions.ApplyPatch">
-    <defName>MyPatch</defName>
+    <defName>MyPatch</defName> <!-- Name of patch -->
     <arguments>
-        <li>value1</li>
-        <li>value2</li>
+        <li>value1</li> <!-- Input for param1 -->
+        <li>value2</li> <!-- Input for param2 -->
     </arguments>
 </Operation>
 ```
