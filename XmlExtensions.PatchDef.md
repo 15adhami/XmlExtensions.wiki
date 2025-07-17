@@ -26,7 +26,7 @@ Combine with `Safe` patch operations (`SafeAdd`, `AddOrReplace`, etc) to write g
 * `XmlContainer apply`: The operations to run after parameter substitution. Variables will be replaced with the arguments provided by the `ApplyPatch` operation.
 
 # Example
-Read "Custom Patches Using PatchDefs"
+Read [Custom Patches Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs)
 
 You must call your PatchDef using the XmlExtensions.ApplyPatch operation. Here's an example:
 
