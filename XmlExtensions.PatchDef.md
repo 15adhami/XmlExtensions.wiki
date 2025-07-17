@@ -1,29 +1,41 @@
 ```xml
-<XmlExtensions.PatchDef Name="PatchName" Abstract="True">
+<XmlExtensions.PatchDef Name="MyPatch" Abstract="True">
     <parameters>
         <li>param1</li>
-        <!--As many parameters as you want-->
+        <li>param2</li>
+        <!-- As many parameters as you need -->
     </parameters>
     <apply>
-        <Operation Class="SomePatchOperation">
+        <Operation Class="PatchOperation*">
+            <!-- You can use {param1}, {param2}, etc. here -->
         </Operation>
-        <!--As many operations as you want-->
+        <!-- As many operations as you want -->
     </apply>
 </XmlExtensions.PatchDef>
 ```
 # Description
-`XmlExtensions.PatchDef` is a type of Def that allows you to write your own custom "helper patches". These are equivalent to methods/functions from other programming languages. You may define a list of parameters that you may use within `<apply>` as variables. You may then call the PatchDef with any arguments you want using `XmlExtensions.ApplyPatch`.
+`XmlExtensions.PatchDef` allows you define reusable patch templates in XML — similar to writing functions or methods in a programming language. You can specify parameters, use them as variables inside patch operations, and then invoke your `PatchDef` from anywhere using `XmlExtensions.ApplyPatch`.
 
-PatchDefs need to be Abstract because there is no point in them existing in the DefDatabase after the game finishes applying patches.
+PatchDefs need to be marked as `Abstract` since they are not meant to be loaded as active game content.
 
-Using the `Safe` patch operations from XML Extensions will allow you to easily generalize your PatchDefs.
+Combine with `Safe` patch operations (`SafeAdd`, `AddOrReplace`, etc) to write generic patches that won't error if the target is missing.
  
 # Parameters
 * `List<string> parameters`: The list of parameters to use in the PatchDef.
 
-* `XmlContainer apply`: All occurrences of the parameters will be replaced by the values given as arguments in `XmlExtensions.ApplyPatch`. Then every operation defined in this container is applied.
+* `XmlContainer apply`: The operations to run after parameter substitution. Variables will be replaced with the arguments provided by the `ApplyPatch` operation.
 
 # Example
 Read "Custom Patches Using PatchDefs"
 
-See [here](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ApplyPatch#example) for a mod that makes good use of PatchDefs.
+You must call your PatchDef using the XmlExtensions.ApplyPatch operation. Here's an example:
+
+```xml
+<Operation Class="XmlExtensions.ApplyPatch">
+    <defName>MyPatch</defName>
+    <arguments>
+        <li>value1</li>
+        <li>value2</li>
+    </arguments>
+</Operation>
+```
