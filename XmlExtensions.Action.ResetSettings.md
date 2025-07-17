@@ -16,7 +16,7 @@
 Adding a button which resets all settings when pressed:
 ```xml
 <li Class="XmlExtensions.Setting.Button">
-    <label>Restart Game</label>
+    <label>Reset Settings</label>
     <actions>
         <li Class="XmlExtensions.Action.ResetSettings"/>
     </actions>
@@ -26,7 +26,7 @@ Adding a button which resets all settings when pressed:
 Adding a button which sets a few settings to specific values when pressed:
 ```xml
 <li Class="XmlExtensions.Setting.Button">
-    <label>Restart Game</label>
+    <label>Preset 1</label>
     <actions>
         <li Class="XmlExtensions.Action.ResetSettings">
             <keys>
