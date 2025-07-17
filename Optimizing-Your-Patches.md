@@ -100,7 +100,7 @@ However, if you put the `<xmlDoc>` node in the parent operation, then it will au
 
 ```xml
 <Operation Class="XmlExtensions.AggregateValues">
-    <xmlDoc>Doc1<xmlDoc>
+    <xmlDoc>Doc1</xmlDoc>
     <valueOperations>
         <Operation Class="XmlExtensions.CreateVariable">
             <value>Doc1/ThingDef/nodeA</value> <!--Will automatically use Doc1-->
