@@ -33,7 +33,6 @@ However, let's say that this list is too long for our liking and now we want to 
 ```xml
 <XmlExtensions.SettingsMenuDef>
     <modId>exampleMod</modId>
-    <defName>exampleMod</defName>
     <label>Example Mod</label>
     <settings>
         <li Class="XmlExtensions.Setting.SplitColumn">
