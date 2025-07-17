@@ -1,4 +1,4 @@
-Normally, XML patching is stateless: each operation runs independently. But with SlateDef, you can store temporary state across patch operations — like writing on a chalkboard while you work.
+Normally, XML patching is stateless: each operation runs independently. But with a `SlateDef`, you can store temporary state across patch operations — like writing on a chalkboard while you work.
 
 SlateDefs are particularly useful when you're building up dynamic structures across loops or conditionals, and need to track context between steps.
 
