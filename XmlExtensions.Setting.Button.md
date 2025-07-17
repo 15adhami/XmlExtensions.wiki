@@ -2,7 +2,7 @@
 <li Class="XmlExtensions.Setting.Button">
     <label>default = Apply/label>
     <height>default = 30</height>
-    <confirm>default = true</confirm>
+    <confirm>default = false</confirm>
     <message>default = null</message>
     <tKeyMessage>default = null</tKeyMessage>
     <tooltip>default = null</tooltip>
@@ -20,7 +20,7 @@
 
 * `float height = 30`: The height of the button.
 
-* `bool confirm = true`: If this is true, a confirmation dialog will appear when the button is pressed.
+* `bool confirm = false`: If this is true, a confirmation dialog will appear when the button is pressed.
 
 * `string message = null`: This is the message that will be displayed in the confirmation dialogue. If not provided, the default message will be "Are you sure?"
 
