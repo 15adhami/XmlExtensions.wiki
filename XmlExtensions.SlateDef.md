@@ -1,6 +1,6 @@
 ```xml
 <XmlExtensions.SlateDef Name="SlateName" Abstract="True">
-    <!--Any nodes you want-->
+    <!-- Any nodes you want -->
 </XmlExtensions.SlateDef>
 ```
 # Description
