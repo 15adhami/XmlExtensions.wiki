@@ -47,7 +47,7 @@ The code:
             <li Class="XmlExtensions.Setting.ColorEntry">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
                 <key>colorKey1</key>
-                <defaultValue>(255,255,255)</defaultValue>
+                <defaultValue>(0,255,255)</defaultValue>
             </li>
             <li Class="XmlExtensions.Setting.Gap">
                 <spacing>8</spacing>
@@ -63,7 +63,7 @@ The code:
             <li Class="XmlExtensions.Setting.ColorWheel">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
                 <key>colorKey1</key>
-                <defaultValue>(255,255,255)</defaultValue>
+                <defaultValue>(0,255,255)</defaultValue>
             </li>
         </li>
 
@@ -72,7 +72,7 @@ The code:
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
                 <key>colorKey1</key>
                 <anchor>Left</anchor>
-                <defaultValue>(255,255,255)</defaultValue>
+                <defaultValue>(0,255,255)</defaultValue>
                 <colors>
                     <li>
                         <li>(255, 255, 255)</li>
