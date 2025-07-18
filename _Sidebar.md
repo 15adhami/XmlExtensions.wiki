@@ -81,8 +81,8 @@ C#:<br>
 [Conditional](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Conditional)<br>
 [ConditionalInherited](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ConditionalInherited)<br>
 [FindMod](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.FindMod)<br>
-[ForEach](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEach)<br>
 [ForEachDescendant](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEachDescendant)<br>
+[ForEachLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForEachLoop)<br>
 [ForLoop](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.ForLoop)<br>
 [IfStatement](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.IfStatement)<br>
 [PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase)<br><!---[SetRoot](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetRoot)<br>-->
@@ -176,7 +176,10 @@ C#:<br>
 <details close>
 <summary>Action</summary>
 
+[Action.ChangeKey](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ChangeKey)<br>
+[Action.CloseMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.CloseMenu)<br>
 [Action.DisplayWindow](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.DisplayWindow)<br>
+[Action.FloatMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.FloatMenu)<br>
 [Action.Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.Log)<br>
 [Action.OpenURL](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.OpenURL)<br>
 [Action.ResetSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ResetSettings)<br>
