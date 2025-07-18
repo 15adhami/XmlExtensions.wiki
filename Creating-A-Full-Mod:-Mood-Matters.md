@@ -1,4 +1,4 @@
-In this tutorial, we will show how to create the mod [Mood Matters](https://steamcommunity.com/sharedfiles/filedetails/?id=2581603685). We will go step-by-step and slowly add features until we end up with the final mod.
+In this tutorial, we will show how to create the mod [Mood Matters](https://steamcommunity.com/sharedfiles/filedetails/?id=2581603685). We will go step-by-step and slowly add features until we end up with the final mod. It is recommended to read [How to Create Mod Settings](https://github.com/15adhami/XmlExtensions/wiki/How-to-Create-Mod-Settings) first.
 
 This tutorial will use many features that XML Extensions offers, and is a good way to get acquainted with this framework.
 
