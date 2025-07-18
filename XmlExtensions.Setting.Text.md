@@ -49,7 +49,7 @@ The height of this setting depends on `font` and how many lines the text will be
 2. An example of printing the values of a key in real-time:
 ```xml
 <li Class="XmlExtensions.Setting.Text">
-    <text>This is the value of key1: {key}</text> <!-- Use {key} if using <key> -->
+    <text>This is the value: {key}</text> <!-- Use {key} if using <key> -->
     <key>key1</key>
 </li>
 ```
