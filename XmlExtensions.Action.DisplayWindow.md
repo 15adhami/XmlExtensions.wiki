@@ -35,3 +35,15 @@
 
 * `List<SettingContainer> settings`: The list of settings to display in the window. Ignored if you provided a defName in `menu`.
 
+# Example
+Adding a button which opens a new window when pressed:
+```xml
+<li Class="XmlExtensions.Setting.Button">
+    <label>Extra settings</label>
+    <actions>
+        <li Class="XmlExtensions.Action.DisplayWindow">
+            <menu>TextMod_ExtraSettingsWindow</menu>
+        </li>
+    </actions>
+</li>
+```
