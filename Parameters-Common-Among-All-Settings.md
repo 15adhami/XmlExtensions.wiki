@@ -33,8 +33,8 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 A basic example of using padding to easily resize and position a button to our liking:
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
-    <padRight>700</padRight>
-    <padBelow>6</padBelow> <!-- Added padding here -->
+    <padRight>700</padRight> <!-- Added padding -->
+    <padBelow>6</padBelow>   <!-- Added padding -->
 </li>
 <li Class="XmlExtensions.Setting.Section">
     <settings>
