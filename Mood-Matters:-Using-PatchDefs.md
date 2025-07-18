@@ -196,7 +196,7 @@ So we now have a PatchDef that will actually patch the stat, and another PatchDe
         <li>defaultMax</li> <!-- Default max modifier -->
     </parameters>
     <apply>
-        <!--Apply the patch-->
+        <!-- Apply the patch -->
         <Operation Class="XmlExtensions.ApplyPatch">
             <patchName>MoodMattersExample_PatchStat</patchName>
             <arguments>
@@ -207,7 +207,7 @@ So we now have a PatchDef that will actually patch the stat, and another PatchDe
             </arguments>
         </Operation>
     
-        <!--Inject settings to the menu-->
+        <!-- Inject settings to the menu -->
         <Operation Class="XmlExtensions.ApplyPatch">
             <patchName>MoodMattersExample_InjectSettings</patchName>
             <arguments>
