@@ -89,7 +89,7 @@ So which values should become input parameters in our PatchDef? We need to abstr
                             <operation>/</operation>
                             <storeIn>{stat}max</storeIn>
                         </Operation>
-                        <!--Convert min mood modifier to a multiplier-->
+                        <!-- Convert min mood modifier to a multiplier -->
                         <Operation Class="XmlExtensions.CreateVariable">
                             <value>{{stat}minpercent}</value>
                             <value2>100</value2>
