@@ -26,7 +26,7 @@ As a modder, your job is very simple. First create the settings window however y
 	<li Class="XmlExtensions.Setting.Slider">
 	    <key>testFloat</key>
 	    <defaultValue>1.5</defaultValue>
-	    <label>Selected value: {testFloat}</label>
+	    <label>Selected value: {key}</label>
 	    <min>0</min>
 	    <max>6</max>
             <tKey>exampleMod_sliderText</tKey>
