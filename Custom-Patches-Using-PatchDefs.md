@@ -76,10 +76,10 @@ Finally, we call the PatchDef like so:
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>ExampleMod_Psycast_Patch</patchName>
     <arguments>
-        <li>Stun</li>
-        <li>16</li>
-        <li>0.02</li>
-        <li>4</li>
+        <li>Stun</li> <!-- The defName -->
+        <li>16</li>   <!-- Ability_EntropyGain value -->
+        <li>0.02</li> <!-- Ability_PsyfocusCost value -->
+        <li>4</li>    <!-- Ability_Duration value -->
     </arguments>
 </Operation>
 ```
