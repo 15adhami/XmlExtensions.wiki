@@ -85,16 +85,12 @@ The height of this setting is equal to the maximum of the heights of both column
     </padColumns>
     <leftCol>
 	<li Class="XmlExtensions.Setting.Text">
-	    <text>The value you have selected is: {someKey1}</text>
-	    <keys>
-		<li>someKey1</li>
-	    </keys>
+	    <text>The value you have selected is: {key}</text>
+	    <key>someKey1</key>
 	</li>
 	<li Class="XmlExtensions.Setting.Text">
-	    <text>The value you have selected is: {someKey2}</text>
-	    <keys>
-		<li>someKey2</li>
-	    </keys>
+	    <text>The value you have selected is: {key}</text>
+	    <key>someKey2</key>
 	</li>	
     </leftCol>
     <rightCol>
