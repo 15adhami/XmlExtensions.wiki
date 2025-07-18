@@ -6,7 +6,13 @@
 
 # Example
 Adding a button which restarts the game when pressed:
+
+![image](https://github.com/user-attachments/assets/51cbd418-807e-4fc8-bccb-43a6c8f0984a)
+
 ```xml
+<li Class="XmlExtensions.Setting.SetColor">
+    <color>(255,80,80)</color>
+</li>
 <li Class="XmlExtensions.Setting.Button">
     <label>Restart Game</label>
     <confirm>true</confirm>
@@ -15,4 +21,5 @@ Adding a button which restarts the game when pressed:
         <li Class="XmlExtensions.Action.RestartGame"/>
     </actions>
 </li>
+<li Class="XmlExtensions.Setting.SetColor"/>
 ```
