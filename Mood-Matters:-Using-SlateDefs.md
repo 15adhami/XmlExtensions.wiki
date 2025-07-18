@@ -21,10 +21,10 @@ This SlateDef only stores information about which column should be injected to n
         <li Class="XmlExtensions.Setting.SplitColumn">
             <tag>injectHere</tag>
             <leftCol>
-                <!--Will inject settings here-->
+                <!-- Will inject settings here -->
             </leftCol>
             <rightCol>
-                <!--Will inject settings here-->
+                <!-- Will inject settings here -->
             </rightCol>
         </li>
         <li Class="XmlExtensions.Setting.ResetSettings"/>
@@ -35,13 +35,13 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_InjectSettings" Abstract="True">
     <parameters>
-        <li>stat</li> <!--Name of stat (no spaces)-->
-        <li>label</li> <!--Label for settings menu-->
-        <li>defaultMin</li> <!--Default min modifier-->
-        <li>defaultMax</li> <!--Default max modifier-->
+        <li>stat</li>       <!-- Name of stat (no spaces) -->
+        <li>label</li>      <!-- Label for settings menu -->
+        <li>defaultMin</li> <!-- Default min modifier -->
+        <li>defaultMax</li> <!-- Default max modifier -->
     </parameters>
     <apply>
-        <!--Load the <column> value from the SlateDef-->
+        <!-- Load the <column> value from the SlateDef -->
         <Operation Class="XmlExtensions.CreateVariable">
             <value>Defs/XmlExtensions.SlateDef[@Name="MoodMattersExample_Slate"]/column</value>
             <fromXml>true</fromXml>
@@ -51,7 +51,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                     <value>{column}</value>
                     <cases>
                         <li>
-                            <!--leftCol case-->
+                            <!-- leftCol case -->
                             <value>left</value>
                             <apply>
                                 <Operation Class="PatchOperationAdd">
@@ -78,7 +78,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                                         </li>
                                     </value>
                                 </Operation>
-                                <!--Inject into rightCol next time-->
+                                <!-- Inject into rightCol next time -->
                                 <Operation Class="PatchOperationReplace">
                                     <xpath>Defs/XmlExtensions.SlateDef[@Name="MoodMattersExample_Slate"]/column</xpath>
                                     <value>
@@ -88,7 +88,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                             </apply>
                         </li>
                         <li>
-                            <!--RightCol case-->
+                            <!-- RightCol case -->
                             <value>right</value>
                             <apply>
                                 <Operation Class="PatchOperationAdd">
@@ -115,7 +115,7 @@ You can see that all we did was replace the Setting.Group with a Setting.SplitCo
                                         </li>
                                     </value>
                                 </Operation>
-                                <!--Insert into leftCol next time-->
+                                <!-- Insert into leftCol next time -->
                                 <Operation Class="PatchOperationReplace">
                                     <xpath>Defs/XmlExtensions.SlateDef[@Name="MoodMattersExample_Slate"]/column</xpath>
                                     <value>
