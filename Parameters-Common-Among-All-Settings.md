@@ -27,7 +27,7 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 
 * `showDimensions = false`: If set to `true`, then an outline will be drawn of the `Rect` that the setting is contained in, along with any padding that you may have added, and displays the dimensions. Used to help align settings in your menu.
 
-* `string tag = null`: This parameter is used to name settings for later reference. It's main use is that it makes it easier to target specific settings via xpath for patching.
+* `string tag = null`: This parameter is used to name settings for later reference. It's main use is that it makes it easier to target specific settings via xpath for patching, or to reference in [Action.ChangeKey](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Action.ChangeKey).
 
 # Example
 A basic example of using padding to easily resize and position a button to our liking:
@@ -41,14 +41,14 @@ A basic example of using padding to easily resize and position a button to our l
         <li Class="XmlExtensions.Setting.Slider">
             <key>someKey1</key>
             <defaultValue>1.5</defaultValue>
-            <label>You have chosen: {someKey1}</label>
+            <label>You have chosen: {key}</label>
             <min>0</min>
             <max>3</max>
         </li>
         <li Class="XmlExtensions.Setting.Slider">
             <key>someKey2</key>
             <defaultValue>1.0</defaultValue>
-            <label>You have chosen: {someKey2}</label>
+            <label>You have chosen: {key}</label>
             <min>0</min>
             <max>3</max>
         </li>
@@ -67,14 +67,14 @@ For comparison, this is how it looks like with the padding removed:
         <li Class="XmlExtensions.Setting.Slider">
             <key>someKey1</key>
             <defaultValue>1.5</defaultValue>
-            <label>You have chosen: {someKey1}</label>
+            <label>You have chosen: {key}</label>
             <min>0</min>
             <max>3</max>
         </li>
         <li Class="XmlExtensions.Setting.Slider">
             <key>someKey2</key>
             <defaultValue>1.0</defaultValue>
-            <label>You have chosen: {someKey2}</label>
+            <label>You have chosen: {key}</label>
             <min>0</min>
             <max>3</max>
         </li>
