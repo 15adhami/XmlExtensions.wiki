@@ -4,7 +4,7 @@ XML Extensions additionally includes that ability for you to create temporary XM
 
 # XML Documents
 
-If your mod is running many complex patches by using operations such as `ForEach`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
+If your mod is running many complex patches by using operations such as `ForEachLoop`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
 
 Most mods will not have to worry about this, since patching is already very fast. If you want help optimizing your patches, join the XML Extensions discord.
 
@@ -65,7 +65,7 @@ Here are some general tips to improve speed:
 * Use a HybridPatch whenever you are applying more than one patch to the same Def
 * In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
 * If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
-* All the operations that consider inheritance, such as `ForEachInherited` and `FindNodeInherited`, are slower than their standard counterparts.
+* All the operations that consider inheritance, such as `ForEachDescendant` and `FindNodeInherited`, are slower than their standard counterparts.
 
 ## More Examples
 
