@@ -8,7 +8,13 @@
 </li>
 ```
 # Description
-`XmlExtensions.Action.ChangeKey` is an Action which changes the associated key of a given list of Settings. It is used to allow you to re-use the same Settings for multiple keys. (See example)
+`XmlExtensions.Action.ChangeKey` is an Action which allows you to dynamically reassign the key used by one or more settings at runtime. This lets you reuse the same setting elements (such as color pickers or sliders) to control different saved values depending on user interaction.
+
+This is especially useful when:
+
+* You want a single UI panel (e.g. a color picker) to edit multiple values
+
+* You want to avoid duplicating UI code for similar settings
 
 # Parameters
 * `string key`: This is the key you want to assign to the Setting(s).
@@ -18,7 +24,7 @@
 * `list<string> tags` The list of tags of the Settings that you want to reassign. If multiple Settings are associated with the same tag, then they will all have their keys changed.
 
 # Example
-In this example, we will take the same color selection panel that is in the example for [ColorWheel](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorWheel) and [ColorPalette](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorPalette), and make it so that it can be used to assign multiple colors. We will make it so that we can select two different colors with the same panel by clicking the colors we want to change:
+In this example, we will take the same color selection panel that is in the example for [ColorWheel](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorWheel) and [ColorPalette](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ColorPalette), and make it so that it can be used to assign multiple colors. We will make it so that we can select two different colors with the same panel by clicking one of two colors we want to change:
 
 ![image](https://github.com/user-attachments/assets/fbfd3228-d245-4f42-b971-09be64c95c95)
 
@@ -40,7 +46,7 @@ The code:
         <li>
             <li Class="XmlExtensions.Setting.ColorEntry">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
-                <key>colorKey</key>
+                <key>colorKey1</key>
                 <defaultValue>(255,255,255)</defaultValue>
             </li>
             <li Class="XmlExtensions.Setting.Gap">
@@ -48,7 +54,7 @@ The code:
             </li>
             <li Class="XmlExtensions.Setting.DrawColor">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
-                <key>colorKey</key>
+                <key>colorKey1</key>
                 <tooltip>Selected Color</tooltip>
             </li>
         </li>
@@ -56,7 +62,7 @@ The code:
         <li>
             <li Class="XmlExtensions.Setting.ColorWheel">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
-                <key>colorKey</key>
+                <key>colorKey1</key>
                 <defaultValue>(255,255,255)</defaultValue>
             </li>
         </li>
@@ -64,7 +70,7 @@ The code:
         <li>
             <li Class="XmlExtensions.Setting.ColorPalette">
                 <tag>colorPanel</tag> <!-- Assign the colorPanel tag -->
-                <key>colorKey</key>
+                <key>colorKey1</key>
                 <anchor>Left</anchor>
                 <defaultValue>(255,255,255)</defaultValue>
                 <colors>
