@@ -156,7 +156,7 @@ Here is an image of a mod settings window and the xml code required to produce i
 	<li Class="XmlExtensions.Setting.Slider">
 	    <key>testFloat</key>
 	    <defaultValue>1.5</defaultValue>
-	    <label>Selected value: {testFloat}</label>
+	    <label>Selected value: {key}</label>
 	    <min>0</min>
 	    <max>6</max>
 	</li>
