@@ -57,10 +57,10 @@ So which values should become input parameters in our PatchDef? We need to abstr
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_PatchStat" Abstract="True">
     <parameters>
-        <li>stat</li> <!--Name of stat (no spaces)-->
-        <li>defName</li> <!--defName of stat-->
-        <li>defaultMin</li> <!--Default min modifier-->
-        <li>defaultMax</li> <!--Default max modifier-->
+        <li>stat</li>       <!-- Name of stat (no spaces) -->
+        <li>defName</li>    <!-- defName of stat -->
+        <li>defaultMin</li> <!-- Default min modifier -->
+        <li>defaultMax</li> <!-- Default max modifier -->
     </parameters>
     <apply>
         <Operation Class="XmlExtensions.OptionalPatch">
@@ -70,19 +70,19 @@ So which values should become input parameters in our PatchDef? We need to abstr
             <caseTrue>
                 <Operation Class="XmlExtensions.AggregateValues">
                     <valueOperations>
-                        <!--Load the max mood modifier-->
+                        <!-- Load the max mood modifier -->
                         <Operation Class="XmlExtensions.UseSetting">
                             <modId>steamname.moodmattersexample</modId>
                             <key>{stat}maxpercent</key>
                             <defaultValue>{defaultMax}</defaultValue>
                         </Operation>
-                        <!--Load the min mood modifier-->
+                        <!-- Load the min mood modifier -->
                         <Operation Class="XmlExtensions.UseSetting">
                             <modId>steamname.moodmattersexample</modId>
                             <key>{stat}minpercent</key>
                             <defaultValue>{defaultMin}</defaultValue>
                         </Operation>
-                        <!--Convert max mood modifier to a multiplier-->
+                        <!-- Convert max mood modifier to a multiplier -->
                         <Operation Class="XmlExtensions.CreateVariable">
                             <value>{{stat}maxpercent}</value>
                             <value2>100</value2>
@@ -98,7 +98,7 @@ So which values should become input parameters in our PatchDef? We need to abstr
                         </Operation>
                     </valueOperations>
                     <apply>
-                        <!--Some stats already have a <parts> node, so using SafeAdd instead-->
+                        <!-- Some stats already have a <parts> node, so using SafeAdd instead -->
                         <Operation Class="XmlExtensions.PatchOperationSafeAdd">
                             <xpath>Defs/StatDef[defName="{defName}"]</xpath>
                             <safetyDepth>1</safetyDepth>
@@ -139,7 +139,7 @@ Next, we will write a PatchDef that injects the settings into our settings menu 
         <li Class="XmlExtensions.Setting.Group">
             <tag>injectHere</tag>
             <settings>
-                <!--Will inject settings here-->
+                <!-- Will inject settings here -->
             </settings>
         </li>
         <li Class="XmlExtensions.Setting.ResetSettings"/>
@@ -152,10 +152,10 @@ Now we will write the PatchDef that will inject the settings. Add this PatchDef 
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_InjectSettings" Abstract="True">
     <parameters>
-        <li>stat</li> <!--Name of stat (no spaces)-->
-        <li>label</li> <!--Label for Checkbox-->
-        <li>defaultMin</li> <!--Default min modifier-->
-        <li>defaultMax</li> <!--Default max modifier-->
+        <li>stat</li>       <!-- Name of stat (no spaces) -->
+        <li>label</li>      <!-- Label for Checkbox -->
+        <li>defaultMin</li> <!-- Default min modifier -->
+        <li>defaultMax</li> <!-- Default max modifier -->
     </parameters>
     <apply>
         <Operation Class="PatchOperationAdd">
@@ -189,11 +189,11 @@ So we now have a PatchDef that will actually patch the stat, and another PatchDe
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_FullPatch" Abstract="True">
     <parameters>
-        <li>stat</li> <!--Name of stat (no spaces)-->
-        <li>label</li> <!--Label for settings menu-->
-        <li>defName</li> <!--defname of the StatDef-->
-        <li>defaultMin</li> <!--Default min modifier-->
-        <li>defaultMax</li> <!--Default max modifier-->
+        <li>stat</li>       <!-- Name of stat (no spaces) -->
+        <li>label</li>      <!-- Label for settings menu -->
+        <li>defName</li>    <!-- defname of the StatDef -->
+        <li>defaultMin</li> <!-- Default min modifier -->
+        <li>defaultMax</li> <!-- Default max modifier -->
     </parameters>
     <apply>
         <!--Apply the patch-->
@@ -225,11 +225,11 @@ Now we have a single PatchDef that will patch a given stat, and create settings 
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>MoodMattersExample_FullPatch</patchName>
     <arguments>
-	<li>movespeed</li> <!--Name of stat (no spaces)-->
-	<li>Move Speed</li> <!--Label for settings menu-->
-	<li>MoveSpeed</li> <!--defname of the StatDef-->
-	<li>90</li> <!--Default min modifier-->
-	<li>110</li> <!--Default max modifier-->
+	<li>movespeed</li>  <!-- Name of stat (no spaces) -->
+	<li>Move Speed</li> <!-- Label for settings menu -->
+	<li>MoveSpeed</li>  <!-- defname of the StatDef -->
+	<li>90</li>         <!-- Default min modifier -->
+	<li>110</li>        <!-- Default max modifier -->
     </arguments>
 </Operation>
 ```
