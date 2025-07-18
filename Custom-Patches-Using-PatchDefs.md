@@ -46,10 +46,10 @@ Instead, you can create a PatchDef that defines a reusable patch template once. 
     </parameters>
     <apply>
         <Operation Class="XmlExtensions.PatchOperationAddOrReplace">
-            <!--Substituting {def} into the xpath-->
+            <!-- Substituting {def} into the xpath -->
             <xpath>Defs/AbilityDef[defName="{def}"]/statBases</xpath>
             <value>
-                <!--Using the parameter's value-->
+                <!-- Using the parameter's value -->
                 <Ability_EntropyGain>{entropygain}</Ability_EntropyGain>
             </value>
         </Operation>
@@ -119,7 +119,7 @@ Here’s an example that prints the Fibonacci sequence:
 			    <value>{val1}</value>
 			    <value2>{val2}</value2>
 			    <operation>+</operation>
-			    <storeIn>sum</storeIn>    <!--Compute the sum of the previous two numbers-->
+			    <storeIn>sum</storeIn>    <!-- Compute the sum of the previous two numbers -->
 			</Operation>
 			<Operation Class="XmlExtensions.CreateVariable">
 			    <value>{num}</value>
