@@ -23,7 +23,6 @@ Adding a button which resets all settings when pressed:
 </li>
 ```
 
-# Example
 Adding a button which sets a few settings to specific values when pressed:
 ```xml
 <li Class="XmlExtensions.Setting.Button">
