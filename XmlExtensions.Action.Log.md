@@ -18,3 +18,16 @@
 
 * `string key = null`: If provided, the value associated with the key will be printed to the Log.
 
+# Example
+
+Adding a button which logs some text when pressed:
+```xml
+<li Class="XmlExtensions.Setting.Button">
+    <label>Log Text</label>
+    <actions>
+        <li Class="XmlExtensions.Action.Log">
+            <text>Some text</text>
+        </li>
+    </actions>
+</li>
+```
