@@ -45,7 +45,7 @@
 We can also change the color of the section and remove the border to use it as a background:
 ```xml
 <li Class="XmlExtensions.Setting.SetColor">
-    <color>(120,120,120)</color>
+    <color>(120,120,120)</color> <!-- Using a dark background -->
 </li>
 <li Class="XmlExtensions.Setting.Section">
     <drawBorder>false</drawBorder>
