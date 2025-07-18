@@ -34,7 +34,7 @@ A basic example of using padding to easily resize and position a button to our l
 ```xml
 <li Class="XmlExtensions.Setting.ResetSettings">
     <padRight>700</padRight>
-    <padBelow>6</padBelow>
+    <padBelow>6</padBelow> <!-- Added padding here -->
 </li>
 <li Class="XmlExtensions.Setting.Section">
     <settings>
@@ -61,7 +61,7 @@ A basic example of using padding to easily resize and position a button to our l
 
 For comparison, this is how it looks like with the padding removed:
 ```xml
-<li Class="XmlExtensions.Setting.ResetSettings"/>
+<li Class="XmlExtensions.Setting.ResetSettings"/> <!-- No padding -->
 <li Class="XmlExtensions.Setting.Section">
     <settings>
         <li Class="XmlExtensions.Setting.Slider">
