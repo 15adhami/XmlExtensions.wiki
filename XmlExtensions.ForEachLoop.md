@@ -32,7 +32,7 @@ This operation is useful for writing auto-patchers or for reducing lines of redu
 * `Mode mode = XPath`: How the operation should operate. Can be one of the following:<br>
 `XPath`: Stores the xpath of each node into the variable.<br>
 `InnerText`: Stores the inner text of the node.<br>
-`Node`: Stores the entire node into the variable (useful for copy/pasting/logging).<br>
+`Node`: Stores the entire node into the variable (useful for copy/pasting).<br>
 `LocalPatch`: Directly applies the `<apply>` block to each node. This is much faster and is recommended to be used wherever possible. (`<storeIn>` not used)
 
 * `string storeIn = value`: Name of the variable that holds the current item in the loop.
