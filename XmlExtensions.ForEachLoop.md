@@ -59,11 +59,11 @@ Assume you are calling the same PatchDef many times, but with just using a diffe
 Here is an example of logging the defName of every AbilityDef (It is important to try to `<mode>LocalPatch</mode>` wherever possible:
 ```xml
 <Operation Class="XmlExtensions.ForEachLoop">
-    <xpath>Defs/AbilityDef[defName]</xpath> <!-- Iterate over every AbilityDef with a defName -->
+    <xpath>Defs/AbilityDef/defName</xpath> <!-- Iterate over every AbilityDef with a defName -->
     <mode>LocalPatch</mode>
     <apply> 
 	<Operation Class="XmlExtensions.Log">
-	    <xpath>AbilityDef/defName</xpath> <!-- The xpath is now relative to the AbilityDef -->
+	    <xpath>defName</xpath> <!-- The xpath is now relative to the defName node itself -->
 	</Operation>
     </apply>
 </Operation>
