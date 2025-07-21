@@ -32,3 +32,26 @@ In this case, we need to iterate through every Neolithic ResearchProjectDef and 
 </Operation>
 ```
 This was a simple example of an autopatcher, but it is possible to create more complex ones. You can also add settings to your SettingsMenuDef dynamically by doing this. Combine with [HybridPatches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching) and [PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Custom-Patches-Using-PatchDefs) to make your mod even more easy to maintain.
+
+## Speeding Up the Patch
+
+Although the above patch works, it is slow. In general, doing xpath lookups is slow, so we want to minimize the number of XPath lookups we do. We can use the `<mode>` parameter in the `ForEachLoop` to automatically extract the `defName`, allowing us to skip the `CreateVariable` and the additional XPath lookup:
+
+```xml
+<Operation Class="XmlExtensions.ForEachLoop">
+    <xpath>Defs/ResearchProjectDef[techLevel="Neolithic"]/defName</xpath>
+    <mode>InnerText</mode>  <!-- Store in InnerText of the node rather than the path -->
+    <storeIn>name</storeIn> <!-- Store the defName in {name} -->
+    <apply>
+        <Operation Class="PatchOperationAdd">
+            <xpath>Defs/ScenarioDef[defName="ExampleScenario"]/scenario/parts</xpath>
+            <value>
+                <li Class="ScenPart_StartingResearch">
+                    <def>StartingResearch</def>
+                    <project>{name}</project> <!-- Use the stored defName -->
+                </li>
+            </value>
+        </Operation>
+    </apply>
+</Operation>
+```
