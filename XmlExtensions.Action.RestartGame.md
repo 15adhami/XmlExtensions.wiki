@@ -2,7 +2,7 @@
 <Operation Class="XmlExtensions.Action.RestartGame"/>
 ```
 # Description
-`XmlExtensions.Action.RestartGame` is an Action that restarts the game.
+`XmlExtensions.Action.RestartGame` is an Action that restarts the game. It is recommended to add a confirmation to the button.
 
 # Example
 Adding a button which restarts the game when pressed:
