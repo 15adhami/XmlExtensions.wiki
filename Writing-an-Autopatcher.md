@@ -35,7 +35,7 @@ This was a simple example of an autopatcher, but it is possible to create more c
 
 ## Speeding Up the Patch
 
-Although the above patch works, it is slow. In general, doing xpath lookups is slow, so we want to minimize the number of XPath lookups we do. We can use the `<mode>` parameter in the `ForEachLoop` to automatically extract the `defName`, allowing us to skip the `CreateVariable` and the additional XPath lookup:
+Although the above patch works, it is a bit slow. In general, doing xpath lookups is slow, so we want to minimize the number of XPath lookups we do. We can use the `<mode>` parameter in the `ForEachLoop` to automatically extract the `defName`, allowing us to skip the `CreateVariable` and the additional XPath lookup:
 
 ```xml
 <Operation Class="XmlExtensions.ForEachLoop">
