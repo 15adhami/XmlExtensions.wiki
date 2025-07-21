@@ -11,7 +11,7 @@
     </apply>
 </Operation>
 ```
-Warning: Depending on how its used, this operation may have an impact on loading times. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact if needed.
+Warning: Depending on how its used, this operation may have an impact on loading times. Use `mode=LocalPatch` wherever possible. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact if needed.
 
 # Description
 `XmlExtensions.ForEachLoop` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the node into a variable for use in other patch operations.
@@ -29,11 +29,11 @@ This operation is useful for writing auto-patchers or for reducing lines of redu
 `XPath`: Stores the xpath of each node into the variable.<br>
 `InnerText`: Stores the inner text of the node (useful for copy/pasting/logging).<br>
 `Node`: Stores the entire node into the variable (useful for copy/pasting/logging).<br>
-`LocalPatch`: Performs patch operations to each node. This is much faster and is recommended to be used wherever possible.
+`LocalPatch`: Directly applies the `<apply>` block to the current node. This is much faster and is recommended to be used wherever possible. (`<storeIn>` not used)
 
-* `string storeIn = value`: Name of the variable to store the current item. If using `xpath`, it stores the XPath to the current node. If using `values`, it stores the current value.
+* `string storeIn = value`: Name of the variable that holds the current item in the loop.
 
-* `XmlContainer apply`: The patch operations in this container will be run at every iteration of the loop. The variable is substituted with the corresponding value.
+* `XmlContainer apply`: Block of operations to apply per item.
 
 # Example
 Assume you are calling the same PatchDef many times, but with just using a different input each time. Instead of copy/pasting the same patch every time, we can use a loop:
