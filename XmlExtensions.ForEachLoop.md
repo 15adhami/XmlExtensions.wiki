@@ -14,9 +14,13 @@
 Warning: Depending on how its used, this operation may have an impact on loading times. Use `mode=LocalPatch` wherever possible. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact if needed.
 
 # Description
-`XmlExtensions.ForEachLoop` is a patch operation that is meant to imitate the foreach loop that is standard in most programming languages. It takes an xpath as input, and for each of the nodes returned by that xpath, it executes an operation while storing the xpath of the node into a variable for use in other patch operations.
+`XmlExtensions.ForEachLoop` is a patch operation that mimics a `foreach` loop from programming languages. It allows you to iterate over:
 
-It may also instead be given a list of values, which it will iterate over instead of the nodes in the xpath. In this case, it will simply iterate over the given list, and store each value into a variable.
+* Each node matched by an XPath query, or
+
+* A list of string values.
+
+For every iteration, it applies the contents of the `<apply>` block with the current value stored in a variable you can reference (`{value}` by default).
 
 This operation is useful for writing auto-patchers or for reducing lines of redundant XML code.
 
@@ -59,7 +63,7 @@ Assume you are calling the same PatchDef many times, but with just using a diffe
 Here is an example of logging the defName of every AbilityDef (It is important to try to `<mode>LocalPatch</mode>` wherever possible:
 ```xml
 <Operation Class="XmlExtensions.ForEachLoop">
-    <xpath>Defs/AbilityDef/defName</xpath> <!-- Iterate over every AbilityDef with a defName -->
+    <xpath>Defs/AbilityDef/defName</xpath> <!-- Iterate over the defName of every AbilityDef -->
     <mode>LocalPatch</mode>
     <apply> 
 	<Operation Class="XmlExtensions.Log">
