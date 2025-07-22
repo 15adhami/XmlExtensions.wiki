@@ -4,6 +4,7 @@
     <padBelow>default = 0</padBelow>
     <padLeft>default = 0</padLeft>
     <padRight>default = 0</padRight>
+    <translateX>default = </translateX>
     <addDefaultSpacing>default = true</addDefaultSpacing>
     <showDimensions>default = false</showDimensions>
     <tag>default = null</tag>
@@ -22,6 +23,8 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 * `float padLeft = 0`: The number of pixels to pad from the left of the setting.
 
 * `float padRight = 0`: The number of pixels to pad from the right of the setting.
+
+* `float translateX = 0`: The amount of pixels to translate the setting horizontally. Positive numbers move towards the right. (TranslateY still in development, scrollViews and other such settings make the implementation a bit more tricky)
 
 * `bool addDefaultSpacing = true`: If `true`, then the default spacing will added below the setting. However, by default each SettingsMenuDef has `defaultSpacing = 0`. So this is useful if you want to add spacing between all settings except a few.
 
