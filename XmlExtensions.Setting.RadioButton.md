@@ -30,20 +30,37 @@ The default height of each button, not including any extra spacing, is 28px.
 
 # Example
 ```xml
-<li Class="XmlExtensions.Setting.RadioButton">
-    <key>somekey</key>
-    <defaultValue>value1</defaultValue>
-    <value>value1</value>
-    <label>option 1</label>
-</li>
-<li Class="XmlExtensions.Setting.RadioButton">
-    <key>somekey</key>
-    <value>value2</value>
-    <label>option 2</label>
-</li>
-<li Class="XmlExtensions.Setting.RadioButton">
-    <key>somekey</key>
-    <value>value3</value>
-    <label>option 3</label>
+<li Class="XmlExtensions.Setting.SplitColumn">
+    <anchor>Aligned</anchor>
+    <leftCol>
+        <li Class="XmlExtensions.Setting.RadioButton">
+            <key>keyRadio</key>
+            <defaultValue>1</defaultValue>
+            <value>1</value>
+        </li>
+        <li Class="XmlExtensions.Setting.RadioButton">
+            <key>keyRadio</key>
+            <value>2</value>
+        </li>
+        <li Class="XmlExtensions.Setting.RadioButton">
+            <key>keyRadio</key>
+            <value>3</value>
+        </li>
+    </leftCol>
+    <rightCol>
+        <li Class="XmlExtensions.Setting.DrawImage">
+            <texPath>Things/Item/Artifact/PsychicAnimalPulser</texPath>
+            <anchor>Left</anchor>
+        </li>
+        <li Class="XmlExtensions.Setting.DrawImage">
+            <texPath>Things/Item/Artifact/PsychicSoothePulser</texPath>
+            <anchor>Left</anchor>
+        </li>
+        <li Class="XmlExtensions.Setting.DrawImage">
+            <texPath>Things/Item/Resource/Milk</texPath>
+            <anchor>Left</anchor>
+        </li>
+    </rightCol>
 </li>
 ```
+![image](https://github.com/user-attachments/assets/4203a714-7565-4a47-99ea-553e67133eeb)
