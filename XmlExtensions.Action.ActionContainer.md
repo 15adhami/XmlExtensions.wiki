@@ -3,7 +3,7 @@ public abstract class ActionContainer
 {
     // Add any fields that you would like    
 
-    protected virtual bool Init(); <!-- Optional -->
+    protected virtual bool Init(); // Optional
 
     protected virtual bool ApplyAction();
 }
