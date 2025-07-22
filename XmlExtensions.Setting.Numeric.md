@@ -5,8 +5,8 @@
     <defaultValue>default = null</defaultValue>
     <decimals>default = 0</decimals>
     <percent>default = false</percent>
-    <min></min>
-    <max></max>
+    <min>default = null</min>
+    <max>default = null</max>
 </li>
 ```
 # Description
@@ -25,9 +25,9 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `bool percent = false`: Set to true to display a percent symbol after the textbox.
 
-* `float min`: The minimum value the value can be.
+* `float min = null`: The minimum value the value can be.
 
-* `float max`: The maximum value the value can be.
+* `float max = null`: The maximum value the value can be.
 
 # Example
 ```xml
