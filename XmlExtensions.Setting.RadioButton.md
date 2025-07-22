@@ -1,11 +1,12 @@
 ```xml
 <li Class="XmlExtensions.Setting.RadioButton">
     <key></key>
-    <defaultValue>default = null</defaultValue>
-    <label></label>
     <value></value>
+    <defaultValue>default = null</defaultValue>
+    <label>default = null</label>
     <tooltip>default = null</tooltip>
     <highlight>default = true</highlight>
+    <anchor>default = Middle</anchor>
 </li>
 ```
 # Description
@@ -18,15 +19,17 @@ The default height of each button, not including any extra spacing, is 28px.
 # Parameters
 * `string key`: This is the key of the setting that will be associated with the radio button.
 
+* `string value`: The value that the key will be set to if the button is selected.
+
 * `string defaultValue = null`: The default value of this setting. You only need to define this tag for one of the radio buttons associated with the key.
 
-* `string label`: The label that will be printed to the settings menu.
-
-* `string value`: The value that the key will be set to if the button is selected.
+* `string label = null`: The label that will be printed to the settings menu.
 
 * `string tooltip = null`: The string that will appear when the user hovers their mouse over the button.
 
 * `bool highlight = true`: Whether or not the button should be highlighted when the mouse is hovered over it.
+
+* `Anchor anchor = Middle`: Only used if `label` is null. Determines the position of the radio button within the `Rect` it is contained in.
 
 # Example
 ```xml
