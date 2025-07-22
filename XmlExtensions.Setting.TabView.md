@@ -18,6 +18,8 @@
 # Description
 `XmlExtensions.Setting.TabView` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It creates a bar of tabs, and displays settings under each of them depending on which tab is currently selected. Each tab has a label and a list of settings that will be associated with it.
 
+[Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu) is useful to allow you to define each tab within its own XML file.
+
 The total height is 31 times the number of rows.
 
 # Parameters
