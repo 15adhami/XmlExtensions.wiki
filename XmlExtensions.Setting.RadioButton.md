@@ -32,6 +32,8 @@ The default height of each button, not including any extra spacing, is 28px.
 * `Anchor anchor = Middle`: Only used if `label` is null. Determines the position of the radio button within the `Rect` it is contained in.
 
 # Example
+![image](https://github.com/user-attachments/assets/4203a714-7565-4a47-99ea-553e67133eeb)
+
 ```xml
 <li Class="XmlExtensions.Setting.SplitColumn">
     <anchor>Aligned</anchor>
@@ -69,4 +71,3 @@ The default height of each button, not including any extra spacing, is 28px.
     </rightCol>
 </li>
 ```
-![image](https://github.com/user-attachments/assets/4203a714-7565-4a47-99ea-553e67133eeb)
