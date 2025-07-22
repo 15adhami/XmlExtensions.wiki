@@ -4,7 +4,7 @@
     <padBelow>default = 0</padBelow>
     <padLeft>default = 0</padLeft>
     <padRight>default = 0</padRight>
-    <translateX>default = </translateX>
+    <translateX>default = 0</translateX>
     <addDefaultSpacing>default = true</addDefaultSpacing>
     <showDimensions>default = false</showDimensions>
     <tag>default = null</tag>
