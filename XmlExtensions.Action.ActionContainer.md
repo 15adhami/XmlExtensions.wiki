@@ -3,11 +3,13 @@ public abstract class ActionContainer
 {
     // Add any fields that you would like    
 
+    protected virtual bool Init(); <!-- Optional -->
+
     protected virtual bool ApplyAction();
 }
 ```
 # Description
-`XmlExtensions.Action.ActionContainer` is a class that you may inherit from in order to add C# actions to your menu, or to run C# during the patching phase. You may override the `ApplyAction()` method and run any code you would like.
+`XmlExtensions.Action.ActionContainer` is a class that you may inherit from in order to add C# actions to your menu, or to run C# during the patching phase. You may override the `ApplyAction()` method and run any code you would like. The `Init()` method will be run exactly once, after XML patching.
 
 You can add as many fields as you want, which you may then give values in the XML. This allows you to create input parameters for yourself.
 
