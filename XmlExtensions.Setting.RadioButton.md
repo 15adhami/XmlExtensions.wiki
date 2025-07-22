@@ -14,7 +14,7 @@
 
 If you want to apply a different patch depending on the button that is selected, [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) will be useful.
 
-The default height of each button, not including any extra spacing, is 28px.
+The default height of each button, not including any extra spacing, is 22px.
 
 # Parameters
 * `string key`: This is the key of the setting that will be associated with the radio button.
