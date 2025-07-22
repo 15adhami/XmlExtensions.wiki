@@ -40,14 +40,17 @@ The default height of each button, not including any extra spacing, is 28px.
             <key>keyRadio</key>
             <defaultValue>1</defaultValue>
             <value>1</value>
+            <anchor>Right</anchor>
         </li>
         <li Class="XmlExtensions.Setting.RadioButton">
             <key>keyRadio</key>
             <value>2</value>
+            <anchor>Right</anchor>
         </li>
         <li Class="XmlExtensions.Setting.RadioButton">
             <key>keyRadio</key>
             <value>3</value>
+            <anchor>Right</anchor>
         </li>
     </leftCol>
     <rightCol>
