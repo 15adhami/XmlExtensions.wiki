@@ -28,4 +28,4 @@ The default height of this setting, not including any extra spacing, is 22px.
     <defaultValue>Some text</defaultValue>
 </li>
 ```
-![image](https://user-images.githubusercontent.com/35755361/132083777-23cc0993-af91-42dc-8dca-0354a589de5c.png)
+![image](https://github.com/user-attachments/assets/701821f0-5252-4df5-8190-563cf3cbef6a)
