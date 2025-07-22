@@ -39,4 +39,4 @@ The default height of this setting, not including any extra spacing, is 22px.
     <max>10</max>
 </li>
 ```
-![image](https://user-images.githubusercontent.com/35755361/132069171-74da7656-8189-4096-8bc7-37075c3aa09e.png)
+![image](https://github.com/user-attachments/assets/0902132f-ac24-46f0-977b-15f76622a3bd)
