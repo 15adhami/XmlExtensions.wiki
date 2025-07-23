@@ -30,8 +30,7 @@ The total height is 31 times the number of rows.
 * `List<Tab> tabs`: The list of tabs that will be displayed.
 
 # Example
-Here is a simple example of showing two tabs that display the current tab that is selected.
-
+1. Here is a simple example of showing two tabs that display the current tab that is selected.
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
     <tabs>
@@ -56,7 +55,7 @@ Here is a simple example of showing two tabs that display the current tab that i
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132083599-b3b41efe-5ef1-49fd-afaf-69fa3d6f16b7.png)
 
-Using `EmbedMenu` to allow us to define each tab within its own SettingsMenuDef:
+2. Using `EmbedMenu` to allow us to define each tab within its own SettingsMenuDef:
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
     <tabs>
