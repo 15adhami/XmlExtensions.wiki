@@ -55,3 +55,27 @@ Here is a simple example of showing two tabs that display the current tab that i
 </li>
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132083599-b3b41efe-5ef1-49fd-afaf-69fa3d6f16b7.png)
+
+Using `EmbedMenu` to allow us to define each tab within its own SettingsMenuDef:
+```xml
+<li Class="XmlExtensions.Setting.TabView">
+    <tabs>
+        <li>
+            <label>Tab 1</label>
+            <settings>
+                <li Class="XmlExtensions.Setting.EmbedMenu">
+                    <menu>ExampleModTab1</menu> <!-- defName of the SettingsMenuDef for tab 1 -->
+                </li>
+            </settings>
+        </li>
+        <li>
+            <label>Tab 2</label>
+            <settings>
+                <li Class="XmlExtensions.Setting.EmbedMenu">
+                    <menu>ExampleModTab2</menu> <!-- defName of the SettingsMenuDef for tab 2 -->
+                </li>
+            </settings>
+        </li>
+    </tabs>
+</li>
+```
