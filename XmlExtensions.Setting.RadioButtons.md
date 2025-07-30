@@ -3,6 +3,8 @@
     <key></key>
     <defaultValue>default = null</defaultValue>
     <spacing>default = -1</spacing>
+    <style>default = RadioButton</style>
+    <height>default = 30</height>
     <buttons>
         <li>
             <label></label>
@@ -27,6 +29,10 @@ The default height of each button, not including any extra spacing, is 28px.
 * `string defaultValue = null`: The default value of this setting.
 
 * `int spacing = -1`: The number of pixels between each radio button. If negative, will default to the value defined in the SettingsMenuDef.
+
+* `Style style = RadioButton`: The visual style of the radio buttons. Can be `RadioButton`, `UIButton`, `OptionButton`, or `MainButton`. (See examples)
+
+* `float height = 30`: The height of each button. Only applies if style is `UIButton`, `OptionButton`, or `MainButton`.
 
 * `List<RadioButton> buttons`: The list of radio buttons.
 
@@ -58,3 +64,15 @@ Each radio button has these parameters:
 </li>
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132069427-a3558dac-8d6d-491b-9967-0671c8255f6d.png)
+
+The `RadioButton` style:<br>
+![image](https://github.com/user-attachments/assets/1677e13f-0852-44e6-ab9c-05fcd29a6a9f)
+
+The `UIButton` style:<br>
+![image](https://github.com/user-attachments/assets/59b3f6eb-dfc8-4412-a8c8-61c01bc9c4db)
+
+The `OptionButton` style:<br>
+![image](https://github.com/user-attachments/assets/2afa6da6-a02e-416d-98ff-5a0080d750d3)
+
+The `MainButton` style:<br>
+![image](https://github.com/user-attachments/assets/58c20698-ac9d-4a0e-ac02-76b203ec8299)
