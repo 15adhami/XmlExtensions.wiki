@@ -5,7 +5,7 @@
     <defaultValue>default = null</defaultValue>
     <tooltip>default = null</tooltip>
     <highlight>default = true</highlight>
-    <style>default = RadioButton</style>
+    <style>default = Checkbox</style>
     <height>default = 30</height>
 </li>
 ```
@@ -25,7 +25,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it.
 
-* `Style style = RadioButton`: The visual style of the radio buttons. Can be `Checkbox`, `UIButton`, `OptionButton`, or `MainButton`. (See examples)
+* `Style style = Checkbox`: The visual style of the radio buttons. Can be `Checkbox`, `UIButton`, `OptionButton`, or `MainButton`. (See examples)
 
 * `float height = 30`: The height of each button. Only applies if style is `UIButton`, `OptionButton`, or `MainButton`.
 
