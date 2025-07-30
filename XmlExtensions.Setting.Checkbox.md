@@ -45,18 +45,14 @@ The default height of this setting, not including any extra spacing, is 22px.
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132068357-00ac75b8-5797-4de5-9fa8-e089987324c1.png)
 
-The `Checkbox` style:
-
+The `Checkbox` style:<br>
 ![image](https://github.com/user-attachments/assets/a4591144-8916-4512-b7f2-ae2b81b00f17)
 
-The `UIButton` style:
-
+The `UIButton` style:<br>
 ![image](https://github.com/user-attachments/assets/2f4644fb-c05c-487d-a073-78fdd216e6fd)
 
-The `OptionButton` style:
-
+The `OptionButton` style:<br>
 ![image](https://github.com/user-attachments/assets/0956b163-3459-463b-bbd3-e16398534842)
 
-The `MainButton` style:
-
+The `MainButton` style:<br>
 ![image](https://github.com/user-attachments/assets/4baa9921-afe5-416a-9f02-ac6457e8ee83)
