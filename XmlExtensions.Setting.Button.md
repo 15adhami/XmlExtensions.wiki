@@ -7,6 +7,7 @@
     <tKeyMessage>default = null</tKeyMessage>
     <tooltip>default = null</tooltip>
     <tKeyTip>default = null</tKeyTip>
+    <style>default = RadioButton</style>
     <actions>
         <!--Actions here-->
     </actions>
@@ -30,4 +31,10 @@
 
 * `string tKeyTip = null`: The translation key for the tooltip.
 
+* `Style style = UIButton`: The visual style of the radio buttons. Can be `UIButton`, `OptionButton`, or `MainButton`. (See examples)
+
 * `List<ActionContainer> actions = null`: The actions that will be run when pressed.
+
+# Examples
+The different styles:
+![image](https://github.com/user-attachments/assets/10bb52a2-f191-49ae-a657-df2ee513a76b)
