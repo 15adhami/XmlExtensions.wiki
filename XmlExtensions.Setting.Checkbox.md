@@ -5,6 +5,8 @@
     <defaultValue>default = null</defaultValue>
     <tooltip>default = null</tooltip>
     <highlight>default = true</highlight>
+    <style>default = RadioButton</style>
+    <height>default = 30</height>
 </li>
 ```
 # Description
@@ -23,6 +25,10 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it.
 
+* `Style style = RadioButton`: The visual style of the radio buttons. Can be `Checkbox`, `UIButton`, `OptionButton`, or `MainButton`. (See examples)
+
+* `float height = 30`: The height of each button. Only applies if style is `UIButton`, `OptionButton`, or `MainButton`.
+
 # Example
 1. Creating two checkboxes, one that is true, the other false:
 ```xml
@@ -39,3 +45,14 @@ The default height of this setting, not including any extra spacing, is 22px.
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132068357-00ac75b8-5797-4de5-9fa8-e089987324c1.png)
 
+The `Checkbox` style:
+![image](https://github.com/user-attachments/assets/a4591144-8916-4512-b7f2-ae2b81b00f17)
+
+The `UIButton` style:
+![image](https://github.com/user-attachments/assets/2f4644fb-c05c-487d-a073-78fdd216e6fd)
+
+The `OptionButton` style:
+![image](https://github.com/user-attachments/assets/0956b163-3459-463b-bbd3-e16398534842)
+
+The `MainButton` style:
+![image](https://github.com/user-attachments/assets/4baa9921-afe5-416a-9f02-ac6457e8ee83)
