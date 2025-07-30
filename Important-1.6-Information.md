@@ -1,6 +1,6 @@
 In order to prepare for the 1.6 update, I have rewrote many parts of the code and added many new features. There are many new changes and features, and it may be hard to find all the changes. This page will summarize the most important changes that I have added for the 1.6 version, so you may quickly learn what is new, but there have been many more changes not included here.
 
-Please get in touch with me if you find a bug or have a suggestion, even if it is minor.
+Please get in touch with me (steam comments or over Discord) if you find a bug or have a suggestion, even if it is minor.
 
 # Refactoring
 
