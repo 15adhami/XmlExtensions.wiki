@@ -65,14 +65,14 @@ Each radio button has these parameters:
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132069427-a3558dac-8d6d-491b-9967-0671c8255f6d.png)
 
-The `RadioButton` style:<br>
+`RadioButton` style:<br>
 ![image](https://github.com/user-attachments/assets/1677e13f-0852-44e6-ab9c-05fcd29a6a9f)
 
-The `UIButton` style:<br>
+`UIButton` style:<br>
 ![image](https://github.com/user-attachments/assets/59b3f6eb-dfc8-4412-a8c8-61c01bc9c4db)
 
-The `OptionButton` style:<br>
+`OptionButton` style:<br>
 ![image](https://github.com/user-attachments/assets/2afa6da6-a02e-416d-98ff-5a0080d750d3)
 
-The `MainButton` style:<br>
+`MainButton` style:<br>
 ![image](https://github.com/user-attachments/assets/58c20698-ac9d-4a0e-ac02-76b203ec8299)
