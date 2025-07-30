@@ -23,7 +23,7 @@ The default height of this setting, not including any extra spacing, is 22px.
 
 * `string tooltip = null`: This will be displayed when the user hovers their mouse over this setting.
 
-* `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it.
+* `bool highlight = true`: If this is true, then the setting will be highlighted when the mouse is placed over it. Only applies to `Checkbox` style.
 
 * `Style style = Checkbox`: The visual style of the radio buttons. Can be `Checkbox`, `UIButton`, `OptionButton`, or `MainButton`. (See examples)
 
