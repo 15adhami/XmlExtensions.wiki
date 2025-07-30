@@ -7,6 +7,8 @@
     <tooltip>default = null</tooltip>
     <highlight>default = true</highlight>
     <anchor>default = Middle</anchor>
+    <style>default = RadioButton</style>
+    <height>default = 30</height>
 </li>
 ```
 # Description
@@ -30,6 +32,10 @@ The default height of each button, not including any extra spacing, is 22px.
 * `bool highlight = true`: Whether or not the button should be highlighted when the mouse is hovered over it.
 
 * `Anchor anchor = Middle`: Only used if `label` is null. Determines the position of the radio button within the `Rect` it is contained in.
+
+* `Style style = RadioButton`: The visual style of the radio buttons. Can be `RadioButton`, `UIButton`, `OptionButton`, or `MainButton`. (See `RadioButtons` for examples)
+
+* `float height = 30`: The height of each button. Only applies if style is `UIButton`, `OptionButton`, or `MainButton`.
 
 # Example
 ![image](https://github.com/user-attachments/assets/4203a714-7565-4a47-99ea-553e67133eeb)
