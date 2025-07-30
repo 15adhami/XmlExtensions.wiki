@@ -7,7 +7,7 @@
     <tKeyMessage>default = null</tKeyMessage>
     <tooltip>default = null</tooltip>
     <tKeyTip>default = null</tKeyTip>
-    <style>default = RadioButton</style>
+    <style>default = UIButton</style>
     <actions>
         <!--Actions here-->
     </actions>
