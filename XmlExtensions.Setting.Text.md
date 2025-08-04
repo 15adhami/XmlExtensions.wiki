@@ -46,7 +46,7 @@ The height of this setting depends on `font` and how many lines the text will be
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132083750-218a256c-d7e0-415a-9d24-e3f4c334ed27.png)
 
-2. An example of printing the values of a key in real-time:
+2. An example of printing the value of a key in real-time:
 ```xml
 <li Class="XmlExtensions.Setting.Text">
     <text>This is the value: {key}</text> <!-- Use {key} if using <key> -->
@@ -54,7 +54,7 @@ The height of this setting depends on `font` and how many lines the text will be
 </li>
 ```
 
-3. An example of printing the values of settings in real-time:
+3. An example of printing the values of multiple settings in real-time:
 ```xml
 <li Class="XmlExtensions.Setting.Text">
     <text>This is the value of key1: {key1}, and this is key2: {key2}</text> <!-- Use name of key if using <keys> -->
