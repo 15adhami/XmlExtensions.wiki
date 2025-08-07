@@ -20,9 +20,9 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 
 * `float padBelow = 0`: The number of pixels to pad below the setting. 
 
-* `float padLeft = 0`: The number of pixels to pad from the left of the setting.
+* `float padLeft = 0`: The number of pixels to pad to the left of the setting.
 
-* `float padRight = 0`: The number of pixels to pad from the right of the setting.
+* `float padRight = 0`: The number of pixels to pad to the right of the setting.
 
 * `float translateX = 0`: The amount of pixels to translate the setting horizontally. Positive numbers move towards the right. (`translateY` still in development, scrollViews and other such settings make the implementation a bit more tricky)
 
