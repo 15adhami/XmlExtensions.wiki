@@ -163,6 +163,7 @@ C#:<br>
 [Setting.MiddleColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.MiddleColumn)<br>
 [Setting.ScrollArea](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollArea)<br>
 [Setting.ScrollView](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.ScrollView)<br>
+[Setting.Searchbox](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Searchbox)<br>
 [Setting.Section](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Section)<br>
 [Setting.SetColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SetColor)<br>
 [Setting.SplitColumn](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.SplitColumn)<br>
