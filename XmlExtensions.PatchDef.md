@@ -5,6 +5,7 @@
         <li>param2</li>
         <!-- As many parameters as you need -->
     </parameters>
+    <brackets>default = {}</brackets>
     <apply>
         <Operation Class="PatchOperation*">
             <!-- You can use {param1}, {param2}, etc. here -->
@@ -22,6 +23,8 @@ Combine with `Safe` patch operations (`SafeAdd`, `AddOrReplace`, etc) to write g
  
 # Parameters
 * `List<string> parameters`: The list of parameters to use in the PatchDef.
+
+* `string brackets = {}`: The first character of this string is used as the left bracket in the variable, and the second character of the string is used as the right bracket in the variable. Primarily used when you want to use the value within the name of an XML node itself (example: <(yourKey)></(yourKey)>)
 
 * `XmlContainer apply`: The operations to run after parameter substitution. Variables will be replaced with the arguments provided by the `ApplyPatch` operation.
 
