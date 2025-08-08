@@ -22,5 +22,3 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `bool showCount = true`: If `true`, the number of results will be displayed.
 
 * `Color highlightColor = (255, 255, 255)`: The color of the highlight.
-
-# Example
