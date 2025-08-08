@@ -4,7 +4,7 @@
     <searchTooltips>default = true</searchTooltips>
     <searchTexts>default = true</searchTexts>
     <showCount>default = true</showCount>
-    <hightlightColor>default = (255, 255, 255)</hightlightColor>
+    <highlightColor>default = (255, 255, 255)</highlightColor>
 </li>
 ```
 # Description
