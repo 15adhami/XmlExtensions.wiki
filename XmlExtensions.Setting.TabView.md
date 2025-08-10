@@ -63,7 +63,7 @@ The total height is 31px times the number of rows.
             <label>Tab 1</label>
             <settings>
                 <li Class="XmlExtensions.Setting.EmbedMenu">
-                    <menu>ExampleModTab1</menu> <!-- defName of the SettingsMenuDef for tab 1 -->
+                    <menu>ExampleMod_Tab1</menu> <!-- defName of the SettingsMenuDef for tab 1 -->
                 </li>
             </settings>
         </li>
@@ -71,7 +71,7 @@ The total height is 31px times the number of rows.
             <label>Tab 2</label>
             <settings>
                 <li Class="XmlExtensions.Setting.EmbedMenu">
-                    <menu>ExampleModTab2</menu> <!-- defName of the SettingsMenuDef for tab 2 -->
+                    <menu>ExampleMod_Tab2</menu> <!-- defName of the SettingsMenuDef for tab 2 -->
                 </li>
             </settings>
         </li>
