@@ -20,7 +20,7 @@
 
 [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu) is useful to allow you to define each tab within its own XML file.
 
-The total height is 31 times the number of rows.
+The total height is 31 pixels times the number of rows.
 
 # Parameters
 * `int rows = 1`: The number of rows of tabs.
