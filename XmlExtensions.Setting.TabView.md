@@ -6,7 +6,7 @@
         <li>
             <label>Tab label here</label>
             <settings>
-                <li Class="XmlExtensions.Setting.Something">
+                <li Class="XmlExtensions.Setting.*">
                 </li>
                 <!--As many settings in this tab as you want-->
             </settings>
