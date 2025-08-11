@@ -55,7 +55,7 @@ The total height is 31px times the number of rows.
 ```
 ![image](https://user-images.githubusercontent.com/35755361/132083599-b3b41efe-5ef1-49fd-afaf-69fa3d6f16b7.png)
 
-2. Using `EmbedMenu` to allow us to define each tab within its own SettingsMenuDef:
+2. Using `EmbedMenu` will allow you to define each tab within its own SettingsMenuDef:
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
     <tabs>
