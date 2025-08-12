@@ -19,11 +19,11 @@ We will first optimize the SettingsMenuDef patching. Add these two patches to th
 <Operation Class="XmlExtensions.ApplyPatch">
     <patchName>MoodMattersExample_FullPatch</patchName>
     <arguments>
-	<li>movespeed</li>  <!-- Name of stat (no spaces) -->
-	<li>Move Speed</li> <!-- Label for settings menu -->
-	<li>MoveSpeed</li>  <!-- defname of the StatDef -->
-	<li>90</li>         <!-- Default min modifier -->
-	<li>110</li>        <!-- Default max modifier -->
+        <li>movespeed</li>  <!-- Name of stat (no spaces) -->
+        <li>Move Speed</li> <!-- Label for settings menu -->
+        <li>MoveSpeed</li>  <!-- defname of the StatDef -->
+        <li>90</li>         <!-- Default min modifier -->
+        <li>110</li>        <!-- Default max modifier -->
     </arguments>
 </Operation>
 
