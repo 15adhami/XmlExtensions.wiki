@@ -5,7 +5,7 @@ XML Extensions includes tools to help you reduce the impact of your mod on load 
 The idea is to notice that we are repeatedly patching the same SettingsMenuDef, and are only patching StatDefs. This means we can create a new XML Document  which only contains the SettingsMenuDef, and create a second document which contains all StatDefs. Then when we perform XPath lookups they will be very quick.
 
 ## Creating XML Documents
-We will first optimize the SettingsMenuDef patching. Add these two patches to the top and bottom of the patch file: (If your patches are split across muliple files, you can create a new file called `AAA.xml` which guarantees it will be run first, then another document called `ZZZ.xml` for the final patch)
+We will first optimize the SettingsMenuDef patching. Add these two patches to the top and bottom of the patch file: (If your patches are split across multiple files, you can create a new file called `AAA.xml` which guarantees it will be run first, then another document called `ZZZ.xml` for the final patch)
 
 ```xml
 <!-- Add this to the top of the file -->
