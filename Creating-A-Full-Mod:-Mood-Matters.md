@@ -9,6 +9,8 @@ The main topics that will be covered:
 
 * Creating PatchDefs
 
+* Optimizing the Patches (optional but recommended)
+
 * Using SlateDefs (optional)
 
 The only prerequisites to this tutorial are already knowing how to make an XML-based mod, and understanding basic xpath.
