@@ -94,7 +94,7 @@ Now patching our settings menu will have essentially 0 overhead, because it is t
 </Operation>
 ```
 
-Now update the PatchDef to use this new XML Document:
+Now we update the PatchDef to use this new XML Document. Note that when we apply the `<xmlDoc>` parameter to an operation, all nested operations will also be applied to that document automatically, and we only need to update the XPath.
 ```xml
 <XmlExtensions.PatchDef Name="MoodMattersExample_PatchStat" Abstract="True">
     <parameters>
