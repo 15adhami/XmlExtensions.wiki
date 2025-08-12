@@ -1,4 +1,4 @@
-Although the mod is complete, we can optimize the patches to make them much faster. The slowest part of XML patching in RimWorld is the XPath lookups. Because RimWorld throws all Defs into a single large XML document, everytime an XPath lookup is done, RimWorld searches _every single Def in the game_. This quickly scales in load time as more Defs and more patches are loaded in a modlist. 
+Although the mod is complete, we can optimize the patches to make them much faster. The slowest parts of XML patching in RimWorld are the XPath lookups. Because RimWorld throws all Defs into a single large XML document, everytime an XPath lookup is done, RimWorld searches _every single Def in the game_. This quickly scales in load time as more Defs and more patches are loaded in a modlist. 
 
 XML Extensions includes tools to help you reduce the impact of your mod on load time. Using these tools, your mod can be made to run _very fast_, even if your patches are extremely complex. We will use some of these features in Mood Matters.
 
