@@ -136,4 +136,4 @@ We now have a menu that looks like the one from the workshop (image is slightly 
 
 And this is the full mod Mood Matters! This tutorial covered many of the main features of XML Extensions, however there are still more that this mod doesn't use. For example, it is possible to write auto-patchers by using XmlExtensions.ForEach and other related operations. You can also speedup patches by creating custom XML documents. If you want to add settings to your menu that XML Extensions doesn't support natively, you may embed your own C# code and write custom Settings. Read through the reference to see everything that this framework offers.
 
-[Previous: Using PatchDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-PatchDefs)
+[Previous: Optimizing the Patches](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Optimizing-The-Patches)
