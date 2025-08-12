@@ -166,3 +166,5 @@ Now we update the PatchDef to use this new XML Document. Note that when we apply
 ```
 
 After this, patching StatDefs will be much faster, because we will only be searching StatDefs when doing an XPath lookup; when previously it would search every Def in the game. Additionally, using PatchDefs made it much easier to add this upgrade to our mod.
+
+[Next: Using SlateDefs](https://github.com/15adhami/XmlExtensions/wiki/Mood-Matters:-Using-SlateDefs)<br>
