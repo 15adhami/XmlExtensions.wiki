@@ -1,6 +1,6 @@
 XML Extensions include a few features to help you speed up your patches. First off, you should be using [Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/Hybrid-Patching) as much as possible in order to reduce patch count and xpath lookups. Once you learn the basic syntax, you can use HybridPatch as your primary patch operation for the majority of basic patches — it replaces most of the standard patch operations and reduces your lines of XML code as well.
 
-XML Extensions additionally includes that ability for you to create temporary XML docs in order to reduce the complexity of xpath lookups. This page covers the proper usage of such features.
+XML Extensions additionally includes that ability for you to create temporary XML docs in order to reduce the complexity of xpath lookups. This page covers the proper usage of such features. There is an additional tutorial in [Creating a Full Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-A-Full-Mod:-Mood-Matters).
 
 # XML Documents
 
