@@ -8,7 +8,7 @@
 ```
 
 # Description
-`XmlExtensions.HybridPatch` is a very powerful and flexible patch operation that generalizes many other operations by allowing you to define mixed behavior for individual nodes — all in one XML operation.
+`XmlExtensions.HybridPatch` is a fast and flexible patch operation that generalizes many other operations by allowing you to define mixed behavior for individual nodes — all in one XML operation.
 
 This operation:
 
