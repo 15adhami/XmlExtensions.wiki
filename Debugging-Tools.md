@@ -2,6 +2,8 @@ Note: Avoid using `<success>Always</success>`, it will hide errors and if someth
 
 There is a [standalone version](https://steamcommunity.com/sharedfiles/filedetails/?id=3515858072) of the stack trace feature.
 
+You can use the mod [XmlDocument Viewer](https://steamcommunity.com/sharedfiles/filedetails/?id=3515858072) to view the results of XML patches in-game.
+
 ## General Info
 While XML Extensions is loaded in your mod list, any patch operations that fail will now generate a stack trace, so you may pinpoint specifically which operation failed. If you are using patch operations from XML Extensions, then they will sometimes even tell you in detail which part of the operation failed. It is important to note that only patch operation failure errors will be detected and given a stack trace for. If the error is, for example, adding `<comps>` to a `ResearchProjectDef`, then XML Extensions can't detect those kinds of errors.
 
