@@ -12,7 +12,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.IfStatement` is a patch operation that is meant to imitate the if statement that is standard in most programming languages. It takes a `XmlExtensions.Boolean` as input, and depending what it evaluates to, runs the patches in `caseTrue` or `caseFalse`.
+`XmlExtensions.IfStatement` is a patch operation that is meant to imitate the if statement that is standard in most programming languages. It takes a `XmlExtensions.Boolean` as input, and depending what it evaluates to, runs the patches in either `caseTrue` or `caseFalse`.
 
 If you want to perform different patch operations based on the value of a variable/setting/xml node, then [XmlExtensions.PatchByCase](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchByCase) might be more useful.
 
