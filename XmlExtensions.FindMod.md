@@ -19,7 +19,7 @@
 </Operation>
 ```
 # Description
-`XmlExtensions.FindMod` is an operation to allow you more flexibility in how you deal with compatibility. You can search for mods by name, or by packageId. In addition, you can choose to match all the mods in the list, or just at least one. You do not need to use `PatchOperationSequence`.
+`XmlExtensions.FindMod` is a more flexible version of the standard `PatchOperationFindMod`. You can search for mods by name, or by `PackageId`. In addition, you can choose to match all the mods in the list, or just at least one. You do not need to use `PatchOperationSequence`.
 
 # Parameters
 * `List<string> mods`: The mods you want to check.
