@@ -5,6 +5,8 @@
     <searchTexts>default = true</searchTexts>
     <showCount>default = true</showCount>
     <highlightColor>default = (255, 255, 255)</highlightColor>
+    <highlightThickness>default = 2</highlightThickness>
+    <animate>default = false</animate>
 </li>
 ```
 # Description
@@ -22,3 +24,11 @@ The default height of this setting, not including any extra spacing, is 22px.
 * `bool showCount = true`: If `true`, the number of results will be displayed.
 
 * `Color highlightColor = (255, 255, 255)`: The color of the highlight.
+
+* `int highlightThickness = 2`: The thickness of the highlight border.
+
+* `bool animate = false`: If `true`, then the highlight will be animated.
+
+# Example
+The searchbox will search any nested settings, and highlight the locations of settings contained in tabs in TabViews, CollapsibleSettings, ScrollViews, etc:
+![image](https://github.com/user-attachments/assets/10d3cef6-cd0c-48c6-a3de-18f2023bf102)
