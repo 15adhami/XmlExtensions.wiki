@@ -6,6 +6,7 @@
     <padRight>default = 0</padRight>
     <translateX>default = 0</translateX>
     <color>default = null</color>
+    <minHeight>default = 0</minHeight>
     <allowSearch>default = true</allowSearch>
     <addDefaultSpacing>default = true</addDefaultSpacing>
     <showDimensions>default = false</showDimensions>
@@ -29,6 +30,8 @@ All of these parameters can be applied to any setting, even ones such as `Settin
 * `float translateX = 0`: The amount of pixels to translate the setting horizontally. Positive numbers move towards the right. (`translateY` still in development, scrollViews and other such settings make the implementation a bit more tricky)
 
 * `Color color = null`: If provided, will draw the Setting with the provided color. Will override the current color placed by `Setting.SetColor`. If the Setting contains other Settings (such as `Setting.Group` or `Setting.SplitColumn`), then it will be applied to all contained Settings, unless the Setting also has a `<color>` node defined.
+
+* `float minHeight = 0`: If provided, the minimum height of the setting. An example is to ensure that each `Setting.Section` contained in different tabs in a `Setting.TabView` are always the same height, no matter which settings are contained in them.
 
 * `bool allowSearch = true`: If `false`, then this Setting will excluded from searches from `Setting.Searchbox`.
 
