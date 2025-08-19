@@ -28,7 +28,37 @@
 * `List<SettingContainer> settings`: The list of settings that will be displayed when the collapsible settings is toggled open.
 
 # Example
-An example of using `Setting.CollapsibleSettings` (placed a small `Setting.Gap` in between each `CollapsibleSettings`):
+An example of using `Setting.CollapsibleSettings`. We used a `Setting.Group` along with the `<padLeft>` tag to create an indentation (code provided for Header 3):
+```xml
+<li Class="XmlExtensions.Setting.Gap">
+    <spacing>12</spacing>
+</li>
+<li Class="XmlExtensions.Setting.CollapsibleSettings">
+    <label>Header 3</label>
+    <headerFont>Medium</headerFont>
+    <defaultState>Open</defaultState>
+    <settings>
+        <li Class="XmlExtensions.Setting.Group">
+            <padLeft>24</padLeft>
+            <settings>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Animals</text>
+                </li>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Mechs</text>
+                </li>
+                <li Class="XmlExtensions.Setting.CollapsibleSettings">
+                    <label>More Collapsible Settings</label>
+                    <settings> <!-- Settings here --> </settings>
+                </li>
+            </settings>
+        </li>
+    </settings>
+</li>
+<li Class="XmlExtensions.Setting.Gap">
+    <spacing>12</spacing>
+</li>
+```
 ![image](https://github.com/user-attachments/assets/c01cd15b-5ba4-4642-9599-b4fc440f4429)
 
 Another example of putting each setting in a `Setting.Section`:
