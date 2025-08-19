@@ -49,7 +49,8 @@ An example of using `Setting.CollapsibleSettings`. We used a `Setting.Group` alo
                 </li>
                 <li Class="XmlExtensions.Setting.CollapsibleSettings">
                     <label>More Collapsible Settings</label>
-                    <settings> <!-- Settings here --> </settings>
+                    <settings> <!-- Settings here -->
+                    </settings>
                 </li>
             </settings>
         </li>
