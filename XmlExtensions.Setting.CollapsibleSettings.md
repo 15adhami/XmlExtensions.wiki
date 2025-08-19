@@ -28,7 +28,7 @@
 * `List<SettingContainer> settings`: The list of settings that will be displayed when the collapsible settings is toggled open.
 
 # Example
-An example of using `Setting.CollapsibleSettings`:
+An example of using `Setting.CollapsibleSettings` (placed a small `Setting.Gap` in between each `CollapsibleSettings`:
 ![image](https://github.com/user-attachments/assets/c01cd15b-5ba4-4642-9599-b4fc440f4429)
 
 Another example of putting each setting in a `Setting.Section`:
