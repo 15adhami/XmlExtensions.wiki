@@ -151,6 +151,7 @@ C#:<br>
 
 **UI:**<br>
 [Setting.Button](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.Button)<br>
+[Setting.CollapsibleSettings](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.CollapsibleSettings)<br>
 [Setting.DrawColor](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawColor)<br>
 [Setting.DrawImage](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.DrawImage)<br>
 [Setting.EmbedMenu](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Setting.EmbedMenu)<br>
