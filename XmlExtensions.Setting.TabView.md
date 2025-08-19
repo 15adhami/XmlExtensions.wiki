@@ -1,7 +1,7 @@
 ```xml
 <li Class="XmlExtensions.Setting.TabView">
     <rows>default = 1</rows>
-    <maxTabWidth>default = 200</maxTabWidth>
+    <defaultTab>default = 1</defaultTab>
     <tabs>
         <li>
             <label>Tab label here</label>
@@ -25,7 +25,7 @@ The total height is 31px times the number of rows.
 # Parameters
 * `int rows = 1`: The number of rows of tabs.
 
-* `float maxTabWidth = 200`: The max width of each tab.
+* `int defaultTab = 1`: The index of the default tab to be displayed when the menu is opened. 1-indexed.
 
 * `List<Tab> tabs`: The list of tabs that will be displayed.
 
