@@ -12,9 +12,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Setting.ToggleableSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will check to see whether a setting is true or false, and display settings depending on that value. It is useful, for example, if you want to display the settings for a feature of your mod only if the feature is enabled.
-
-This is a special case of `XmlExtensions.Setting.SwitchSettings`.
+`XmlExtensions.Setting.CollapsibleSettings` is a setting that is meant to only be used in [SettingsMenuDefs](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SettingsMenuDef). It will create a collapsible settings menu which the user can click to open/close a list of settings.
 
 # Parameters
 * `string label`: The label to be displayed as the header.
