@@ -28,7 +28,7 @@
 * `List<SettingContainer> settings`: The list of settings that will be displayed when the collapsible settings is toggled open.
 
 # Example
-An example of using `Setting.CollapsibleSettings`. We used a `Setting.Group` along with the `<padLeft>` tag to create an indentation (code provided for Header 3):
+An example of using `Setting.CollapsibleSettings`. We used a `Setting.Group` along with the `<padLeft>` tag to create an indentation (code provided for Header 3 only):
 ```xml
 <li Class="XmlExtensions.Setting.Gap">
     <spacing>12</spacing>
