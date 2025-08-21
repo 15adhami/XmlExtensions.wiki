@@ -1,6 +1,6 @@
 ```xml
 <li Class="XmlExtensions.Setting.Button">
-    <label>default = Apply/label>
+    <label>default = Apply</label>
     <height>default = 30</height>
     <confirm>default = false</confirm>
     <message>default = null</message>
@@ -31,7 +31,7 @@
 
 * `string tKeyTip = null`: The translation key for the tooltip.
 
-* `Style style = UIButton`: The visual style of the radio buttons. Can be `UIButton`, `OptionButton`, or `MainButton`. (See examples)
+* `Style style = UIButton`: The visual style of the button. Can be `UIButton`, `OptionButton`, or `MainButton`. (See examples)
 
 * `List<ActionContainer> actions = null`: The actions that will be run when pressed.
 
