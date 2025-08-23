@@ -11,7 +11,7 @@
     </apply>
 </Operation>
 ```
-Warning: Depending on how its used, this operation may have an impact on loading times. Use `mode=LocalPatch` wherever possible. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact if needed.
+Warning: Depending on how its used, this operation may have an impact on loading times. Use `<mode>=SetScope` wherever possible. Read [Optimizing Your Patches](https://github.com/15adhami/XmlExtensions/wiki/Optimizing-Your-Patches) to minimize the impact if needed.
 
 # Description
 `XmlExtensions.ForEachLoop` is a patch operation that mimics a `foreach` loop from programming languages. It allows you to iterate over:
@@ -33,7 +33,7 @@ This operation is useful for writing auto-patchers or for reducing lines of redu
 `XPath`: Stores the xpath of each node into the variable.<br>
 `InnerText`: Stores the inner text of the node.<br>
 `Node`: Stores the entire node into the variable (useful for copy/pasting).<br>
-`LocalPatch`: Directly applies the `<apply>` block to each node. This is much faster and is recommended to be used wherever possible. (`<storeIn>` not used)
+`SetScope`: Identical to `XmlExtensions.SetScope`, but applies the patch operations to all nodes found in `<xpath>` (`<storeIn>` not used)
 
 * `string storeIn = value`: Name of the variable that holds the current item in the loop.
 
@@ -60,14 +60,14 @@ Assume you are calling the same PatchDef many times, but with just using a diffe
 </Operation>
 ```
 
-Here is an example of logging the defName of every AbilityDef (It is important to try to `<mode>LocalPatch</mode>` wherever possible:
+Here is an example of logging the defName of every AbilityDef and using `SetScope` to speed up the operation:
 ```xml
 <Operation Class="XmlExtensions.ForEachLoop">
     <xpath>Defs/AbilityDef/defName</xpath> <!-- Iterate over the defName of every AbilityDef -->
-    <mode>LocalPatch</mode>
+    <mode>SetScope</mode>
     <apply> 
 	<Operation Class="XmlExtensions.Log">
-	    <xpath>defName</xpath> <!-- The xpath is now relative to the defName node itself -->
+	    <xpath>defName</xpath> <!-- The xpath is now relative to the defName node -->
 	</Operation>
     </apply>
 </Operation>
