@@ -12,7 +12,7 @@
 
 This operation is identical to creating a temporary xml document using `CreateDocument` on a single node, applying a sequences of patches in that document, then calling `MergeDocument`.
 
-This operation is similar to `HybridPatch` in how it reduces xpath lookups, but it can be used with any patch operation that HybridPatch does not support, such as PatchOperationMatch or CreateVariable, etc; however it does not reduce XML line count.
+This operation is similar to `HybridPatch` in how it reduces xpath lookups, but it can be used with any patch operation that `HybridPatch` does not support, such as `PatchOperationMatch` or `CreateVariable`, etc; however it does not reduce XML line count.
 
 The operation will only apply the operations to the first found node in `<xpath>`. If you want to apply the operations to multiple nodes, use `ForEachLoop` with `<mode>` set to `SetScope`.
 
