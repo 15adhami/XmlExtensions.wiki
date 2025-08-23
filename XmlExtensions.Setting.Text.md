@@ -30,7 +30,7 @@ The height of this setting depends on `font` and how many lines the text will be
 
 * `string xpath = null`: If this is provided, then the text that is displayed will be the text contained in the node that this xpath is pointing to.
 
-* `string key = null`: If this is provided, then all occurrences of "{key}" in `text` are replaced by its value in real-time. Cannot be used with `keys`.
+* `string key = null`: If this is provided, then all occurrences of "{key}" in `text` are replaced by its value in real-time, and all occurrences of `{defaultValue}` will be replaced by its default value. Cannot be used with `keys`.
 
 * `List<string> keys = null`: If this is provided, then all occurrences of each key in `text` are replaced by their values in real-time. Cannot be used with `key`.
 
