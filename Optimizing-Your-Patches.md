@@ -2,6 +2,16 @@ XML Extensions include a few features to help you speed up your patches. First o
 
 XML Extensions additionally includes that ability for you to create temporary XML docs in order to reduce the complexity of xpath lookups. This page covers the proper usage of such features. There is an additional tutorial in [Creating a Full Mod: Mood Matters](https://github.com/15adhami/XmlExtensions/wiki/Creating-A-Full-Mod:-Mood-Matters).
 
+# General Tips
+Here are some general tips to improve speed:
+
+* Every patch operation that has an `<xpath>` parameter also has an additional parameter called `<selectSingleNode>` which, when `true`, restricts the XPath lookup to end as soon as it finds the first node.
+* Use a HybridPatch whenever you are applying more than one patch to the same Def.
+* Use SetScope if HybridPatch does not support all the operations you need to apply.
+* In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
+* If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
+* All the operations that consider inheritance, such as `ForEachDescendant` and `FindNodeInherited`, are slower than their standard counterparts.
+
 # XML Documents
 
 If your mod is running many complex patches by using operations such as `ForEachLoop`, then it may be possible that your mod's patches are running slowly. This is because of all the XML lookups that need to be done. XML Extensions includes a few operations to help you reduce the amount of XML lookups to greatly increase the speed of your patches.
@@ -58,14 +68,6 @@ Only patch operations added by XML Extensions support the `<xmlDoc>` tag. Use `A
 </Operation>
 ```
 It is important that you take advantage of custom XML documents properly. If used correctly, it is possible to make your mod's patches run anywhere from 3-5x faster! 
-
-# General Tips
-Here are some general tips to improve speed:
-
-* Use a HybridPatch whenever you are applying more than one patch to the same Def
-* In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
-* If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
-* All the operations that consider inheritance, such as `ForEachDescendant` and `FindNodeInherited`, are slower than their standard counterparts.
 
 ## More Examples
 
