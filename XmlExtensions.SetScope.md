@@ -19,7 +19,7 @@ The operation will only apply the operations to the first found node in `<xpath>
 # Parameters
 * `string xpath`: The xpath of the node or Def that you want to apply a sequence of patch operations to. Always selects the first found node.
 
-* `XmlContainer apply`: The patch operations to apply in the given scope.
+* `XmlContainer apply`: The patch operations to apply in the given scope. Inside `<apply>`, use relative paths from the selected element; don’t start at `/Defs`.
 
 # Example
 Here is a simple example showing how to use the operation:
