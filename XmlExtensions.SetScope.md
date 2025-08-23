@@ -36,7 +36,7 @@ Here is a simple example showing how to use the operation:
         </Operation>
         <Operation Class="PatchOperationReplace">
             <xpath>ResearchProjectDef/baseCost</xpath>
-            <value> <!-- The inner XPath lookups are extremely fast -->
+            <value> <!-- The inner XPath lookups are very fast -->
                 <baseCost>500</baseCost>
             </value>
         </Operation>
