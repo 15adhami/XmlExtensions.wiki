@@ -26,12 +26,18 @@ Here is a simple example showing how to use the operation:
 
 ```xml
 <Operation Class="XmlExtensions.SetScope">
-    <xpath>Defs/ResearchProjectDef[defName="TestResearch"]</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="ExampleResearch"]</xpath>
     <apply>
         <Operation Class="PatchOperationReplace">
             <xpath>ResearchProjectDef/description</xpath>
             <value> <!-- XPath changes because the root node is now <ResearchProjectDef> -->
-                <description>new desc</description>
+                <description>new description</description>
+            </value>
+        </Operation>
+        <Operation Class="PatchOperationReplace">
+            <xpath>ResearchProjectDef/baseCost</xpath>
+            <value> <!-- The inner XPath lookups are extremely fast -->
+                <baseCost>500</baseCost>
             </value>
         </Operation>
     </apply>
