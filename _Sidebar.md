@@ -96,6 +96,7 @@ C#:<br>
 [CreateDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.CreateDocument)<br>
 [Log](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.Log)<br>
 [MergeDocument](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.MergeDocument)<br>
+[SetScope](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.SetScope)<br>
 [StopwatchPause](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchPause)<br>
 [StopwatchResume](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchResume)<br>
 [StopwatchStart](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.StopwatchStart)<br>
