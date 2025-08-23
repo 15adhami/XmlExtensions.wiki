@@ -8,7 +8,7 @@ Here are some general tips to improve speed:
 * Every patch operation that has an `<xpath>` parameter also has an additional parameter called `<selectSingleNode>` which, when `true`, restricts the XPath lookup to end as soon as it finds the first node.
 * Use a HybridPatch whenever you are applying more than one patch to the same Def.
 * Use SetScope if HybridPatch does not support all the operations you need to apply.
-* In general, it is probably a good idea to load all of your SlateDef's into a custom XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of SlateDefs.
+* In general, it is a good idea to load all of your `SlateDef`s into a new XML document so you can instantly access them whenever they are needed; essentially removing all overhead from the use of `SlateDef`s.
 * If you are running many patch operations on your menu, you might want to temporarily move your entire menu into a separate document.
 * All the operations that consider inheritance, such as `ForEachDescendant` and `FindNodeInherited`, are slower than their standard counterparts.
 
