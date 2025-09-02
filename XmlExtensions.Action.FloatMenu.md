@@ -13,7 +13,7 @@
 </li>
 ```
 # Description
-`XmlExtensions.Action.ChangeKey` is an Action which opens a floating menu at the mouse location. The clicked option will then be used to reassign the given key.
+`XmlExtensions.Action.FloatMenu` is an Action which opens a floating menu at the mouse location. The clicked option will then be used to reassign the given key.
 
 # Parameters
 * `string key`: This is the key you want to assign to the FloatMenu.
