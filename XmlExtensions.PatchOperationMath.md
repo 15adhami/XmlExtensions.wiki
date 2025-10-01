@@ -20,9 +20,9 @@ This patch operation computes a binary operation between the value in the xpath 
 
 * `bool fromXml = false`: If `true`, then the string stored in `value` will be interpreted as the xpath to a node instead.
 
-* `rangeMin = null`: Used when the node being operated on is a range value. This node accepts the tags `value`, `operation`, and `fromXml`. When the node being operated on is a range, then minimum value will use these values instead. See examples.
+* `rangeMin = null`: Used to define an operation to apply to the minimum value of a range. This node accepts the inner nodes: `value`, `operation`, and `fromXml`. If provided, the operation will be applied to the minimum value of the range. See examples.
 
-* `rangeMax = null`: Identical to above, but applies to the maximum value of the range.
+* `rangeMax = null`: Identical to above, but defines an operation to apply to the maximum value of the range.
 
 ### Possible operations:
 * `negate`: the node the xpath points to becomes true if it was false, and false it was true.
@@ -75,10 +75,11 @@ This patch operation computes a binary operation between the value in the xpath 
 ```xml
 <Operation Class="XmlExtensions.PatchOperationMath">
     <xpath>Defs/SomeDef/SomeRange</xpath>
-    <value>2</value> <!--Default to adding 2-->
-    <operation>+</operation>
+    <value>2</value> <!-- Default to adding 2 -->
+    <operation>+</operation> <!-- Default to applying addition -->
     <rangeMax>
-        <value>4</value> <!--For the upper value add 4 instead-->
+        <value>4</value> <!-- For the upper value add 4 instead -->
+        <!-- <operation> node will default to the one given above -->
     </rangeMax>
 </Operation>
 ```
