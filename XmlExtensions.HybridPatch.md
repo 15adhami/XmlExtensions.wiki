@@ -88,7 +88,7 @@ Read [How to Use Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/
 ```
 
 3. Using `Condition` to apply a patch based on Mod Settings.
-```
+```xml
 <Operation Class="XmlExtensions.UseSettings">
     <modId>...</modId>
     <keys>
