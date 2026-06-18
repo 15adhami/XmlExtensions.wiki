@@ -44,6 +44,8 @@ Read [How to Use Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/
 
 * `CheckAttributes`: Whether attributes must match when comparing. Can be used in the same Operations as `Compare`. Can be `True` or `False`. By default it will be `False`.
 
+* `Condition`: If `True`, the operation will be applied to the node. If `False`, the operation is skipped. Useful for applying operations conditioned on Mod Settings. (See Example).
+
 * `XPathLocal`: Limits comparison scope to a sub-node inside the target. Useful for deep comparisons. Can be used in the same Operations as `Compare`. (see Example 3).
 
 # Example
@@ -85,7 +87,28 @@ Read [How to Use Hybrid Patches](https://github.com/15adhami/XmlExtensions/wiki/
 </Operation>
 ```
 
-3. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular nested `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
+3. Using `Condition` to apply a patch based on Mod Settings.
+```
+<Operation Class="XmlExtensions.UseSettings">
+    <modId>...</modId>
+    <keys>
+        <li>CheckboxKey</li>
+    </keys>
+    <defaultValues>
+        <li>false</li>
+    </defaultValues>
+    <apply>
+        <Operation Class="XmlExtensions.HybridPatch">
+            <xpath>...</xpath>
+            <value>
+                <NodeA Condition="{CheckBoxKey}" Operation="...">...</NodeA>
+            </value>
+        </Operation>
+    </apply>
+</Operation
+```
+
+4. In this example, we show how to use the `XPathLocal` attribute. In this case, we want to replace the `value` node in a `li` with a particular nested `label`. We will first add the node `someList` if it does not exist yet. Then we will only add a new `li` node if one does not already exist which contains a `label` node whose inner text is `someLabel`. After making sure only one `li` node exists in the list with the given label, then the corresponding `value` node will be replaced with 4.
 ```xml
 <Operation Class="XmlExtensions.HybridPatch">
     <xpath>path/to/node</xpath>
